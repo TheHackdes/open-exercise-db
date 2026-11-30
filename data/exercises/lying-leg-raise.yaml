@@ -1,0 +1,32 @@
+id: lying-leg-raise
+status: proposed
+categories: [core]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: hip_flexion
+  force: pull
+  # only the hips move; the lower back is held flat
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: supine
+  joints: [hip]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [iliopsoas, rectus_femoris]
+  secondary: []
+  # the abdominals work isometrically to keep the lower back from arching
+  stabilizers: [rectus_abdominis, transversus_abdominis, external_oblique, internal_oblique]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

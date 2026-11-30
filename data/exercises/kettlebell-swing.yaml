@@ -1,0 +1,31 @@
+id: kettlebell-swing
+status: proposed
+categories: [kettlebell_training, functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, lumbar_spine, shoulder]
+equipment:
+  - {id: kettlebell, role: primary}
+environment: []
+muscles:
+  # a ballistic hip hinge: same hip extensors as barbell-deadlift
+  primary: [gluteus_maximus, biceps_femoris_long_head, semitendinosus, semimembranosus]
+  secondary: [erector_spinae, adductor_magnus]
+  # the arms only guide the bell; shoulders, lats and grip keep it on its path
+  stabilizers: [abdominals, latissimus_dorsi, deltoid_anterior, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

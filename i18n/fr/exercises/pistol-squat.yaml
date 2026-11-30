@@ -1,0 +1,21 @@
+name: Pistol squat
+aliases:
+- Squat sur une jambe
+- Pistol
+description: Un squat complet sur une jambe, l'autre tendue devant soi. Il demande de la force, de l'équilibre et de la mobilité
+  de hanche et de cheville.
+instructions:
+- Tenez-vous sur une jambe, l'autre légèrement levée devant vous.
+- Tendez les bras vers l'avant pour vous équilibrer.
+- Fléchissez genou et hanche d'appui pour descendre le plus bas possible, en levant la jambe libre.
+- Gardez le talon d'appui au sol et le genou dans l'axe du pied.
+- Poussez sur tout le pied pour remonter.
+tips:
+- Entraînez-vous d'abord en vous asseyant sur une box ou un banc, puis baissez la hauteur peu à peu.
+- Tenir une charge légère devant vous peut faciliter l'équilibre.
+common_mistakes:
+- Décoller le talon du pied d'appui.
+- Laisser le genou rentrer vers l'intérieur.
+- Relâcher la tension et s'effondrer en bas.
+status: draft
+based_on: "c582efa2"

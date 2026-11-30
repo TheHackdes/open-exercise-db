@@ -1,0 +1,30 @@
+id: dumbbell-wrist-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: wrist_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [wrist]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_flat, role: secondary}   # forearms rest on the bench or on the thighs
+environment: []
+muscles:
+  primary: [wrist_flexors]
+  secondary: []
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

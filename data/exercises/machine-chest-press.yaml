@@ -1,0 +1,30 @@
+id: machine-chest-press
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [transverse, sagittal]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: chest_press_machine, role: primary}
+environment: []
+muscles:
+  primary: [pectoralis_major]
+  secondary: [deltoid_anterior, triceps_brachii]
+  # fixed path and back support: little stabilisation demand
+  stabilizers: []
+variant_of: barbell-bench-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

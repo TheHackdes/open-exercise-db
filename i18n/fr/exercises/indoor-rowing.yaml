@@ -1,0 +1,24 @@
+name: Rameur
+aliases:
+- Rameur ergomètre
+- Aviron en salle
+- Ergomètre d'aviron
+description: Sur un rameur, on pousse avec les jambes, puis on bascule légèrement le buste en arrière et on tire
+  la poignée vers le bas des côtes, en un mouvement fluide et répété. Un exercice cardio sans impact qui fait travailler
+  jambes, dos et bras.
+instructions:
+- Asseyez-vous, attachez les pieds et tenez la poignée bras tendus.
+- Avancez jusqu'à avoir les tibias à peu près verticaux, buste légèrement penché en avant.
+- Poussez d'abord avec les jambes, puis basculez un peu le buste en arrière, puis tirez la poignée vers le bas des
+  côtes.
+- 'Revenez dans l''ordre inverse : bras vers l''avant, buste vers l''avant, puis fléchissez les genoux.'
+- Répétez à cadence régulière pendant la durée ou la distance prévue.
+tips:
+- Pensez jambes, buste, bras à la poussée et bras, buste, jambes au retour.
+- Prenez plus de temps au retour qu'à la poussée.
+common_mistakes:
+- Tirer avec les bras avant d'avoir poussé avec les jambes.
+- Arrondir le bas du dos en position avant.
+- Plier les genoux au retour avant que la poignée ne les ait dépassés.
+status: draft
+based_on: "87492954"

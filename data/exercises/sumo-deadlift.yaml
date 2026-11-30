@@ -1,0 +1,31 @@
+id: sumo-deadlift
+status: proposed
+categories: [strength, powerlifting]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle, lumbar_spine]
+equipment:
+  - {id: barbell, role: primary}
+environment: []
+muscles:
+  # wide stance and upright torso: more knee extension and adductor work than the conventional deadlift
+  primary: [gluteus_maximus, quadriceps_femoris, adductor_magnus]
+  # hamstrings and back extensors still work, but with a shorter lever than in the conventional pull
+  secondary: [biceps_femoris_long_head, semitendinosus, semimembranosus, erector_spinae]
+  stabilizers: [trapezius, latissimus_dorsi, wrist_flexors, abdominals]
+variant_of: barbell-deadlift
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

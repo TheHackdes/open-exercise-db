@@ -1,0 +1,19 @@
+name: Burpee
+aliases:
+- Burpees
+description: Depuis la position debout, on descend au sol en position de pompe, on ramène les pieds et on saute.
+  Un exercice de conditionnement au poids du corps qui fait bouger tout le corps.
+instructions:
+- Tenez-vous debout, pieds à largeur de hanches.
+- Accroupissez-vous et posez les mains au sol devant les pieds.
+- Lancez les pieds en arrière en planche et descendez la poitrine jusqu'au sol.
+- Repoussez le sol, ramenez les pieds sous les hanches d'un saut et redressez-vous.
+- Sautez bras au-dessus de la tête, puis enchaînez la répétition suivante.
+tips:
+- Gardez un rythme régulier que vous pouvez tenir toute la série.
+- Gainez le tronc en arrivant en planche.
+common_mistakes:
+- Laisser les hanches s'affaisser en planche.
+- Ramener les pieds trop loin des mains, ce qui rend le relevé difficile.
+status: draft
+based_on: "0f20b5d7"

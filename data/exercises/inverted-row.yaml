@@ -1,0 +1,32 @@
+id: inverted-row
+status: proposed
+categories: [calisthenics, strength]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: horizontal_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  # hanging face up under the bar, heels on the floor
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  # any fixed bar at hip height works, including a barbell set in a power rack
+  - {id: smith_machine, role: primary, alternatives: [suspension_trainer, gymnastic_rings]}
+environment: []
+muscles:
+  primary: [latissimus_dorsi, trapezius_middle, rhomboids]
+  secondary: [teres_major, deltoid_posterior, biceps_brachii, brachialis, brachioradialis]
+  # the body is held straight like a reverse plank
+  stabilizers: [gluteus_maximus, erector_spinae, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

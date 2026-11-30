@@ -1,0 +1,20 @@
+name: Oiseau à la machine
+aliases:
+- Pec deck inversé
+- Reverse fly à la machine
+- Écarté inversé à la machine
+description: Assis face au dossier d'une machine pec deck, on ramène les poignées vers l'arrière et sur les côtés, bras
+  presque tendus. Un exercice d'isolation guidé pour les deltoïdes postérieurs.
+instructions:
+- Placez les poignées en position arrière et réglez le siège pour qu'elles soient à hauteur d'épaules.
+- Asseyez-vous face au dossier, la poitrine contre l'appui, et saisissez les poignées bras tendus devant vous.
+- Ouvrez les bras vers l'arrière et sur les côtés jusqu'à ce qu'ils soient dans l'alignement des épaules.
+- Revenez lentement à la position de départ.
+tips:
+- Une prise neutre (paumes face à face) est souvent plus confortable pour les épaules.
+common_mistakes:
+- Décoller la poitrine de l'appui pour déplacer la charge.
+- Serrer les omoplates si fort que les deltoïdes postérieurs font peu du travail.
+- Plier les coudes pendant le mouvement.
+status: draft
+based_on: "74f8362f"

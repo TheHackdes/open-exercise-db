@@ -1,0 +1,32 @@
+id: pallof-press
+status: proposed
+categories: [core, functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: anti_rotation
+  # the arms press out, but the trunk task is to stay still against the side pull
+  force: static
+  mechanics: compound
+  # both arms press together; the set is repeated facing the other way
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [isometric]
+  planes: [transverse]
+  body_position: standing
+  joints: [lumbar_spine, hip, shoulder]
+equipment:
+  - {id: cable_station, role: primary, alternatives: [resistance_band]}
+  - {id: cable_handle, role: secondary}
+environment: []
+muscles:
+  primary: [external_oblique, internal_oblique]
+  secondary: [transversus_abdominis, rectus_abdominis]
+  stabilizers: [erector_spinae, gluteus_medius, deltoid_anterior, serratus_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

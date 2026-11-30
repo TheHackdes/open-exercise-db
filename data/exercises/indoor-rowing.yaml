@@ -1,0 +1,30 @@
+id: indoor-rowing
+status: proposed
+categories: [cardio]
+difficulty: beginner
+tracking: [duration, distance]
+biomechanics:
+  movement_pattern: locomotion
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [hip, knee, ankle, lumbar_spine, shoulder, elbow]
+equipment:
+  - {id: rowing_machine, role: primary}
+environment: []
+muscles:
+  # the leg drive produces most of the power of the stroke
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [latissimus_dorsi, biceps_femoris_long_head, semitendinosus, semimembranosus, rhomboids, biceps_brachii]
+  stabilizers: [erector_spinae, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

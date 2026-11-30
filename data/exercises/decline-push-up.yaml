@@ -1,0 +1,31 @@
+id: decline-push-up
+status: proposed
+categories: [calisthenics, strength]
+difficulty: intermediate
+tracking: [reps, added_weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [transverse, sagittal]
+  body_position: front_plank
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: bench_flat, role: secondary, alternatives: [plyo_box]}   # to raise the feet
+environment: [floor]
+muscles:
+  # feet raised: the pressing angle resembles an incline press, which favours the clavicular head
+  primary: [pectoralis_major_clavicular]
+  secondary: [pectoralis_major_sternocostal, deltoid_anterior, triceps_brachii, serratus_anterior]
+  stabilizers: [abdominals, rotator_cuff]
+variant_of: push-up
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,31 @@
+id: half-kneeling-hip-flexor-stretch
+status: proposed
+categories: [stretching]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: stretch
+  mechanics: isolation
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: none
+  planes: [sagittal]
+  body_position: half_kneeling
+  joints: [hip]
+equipment:
+  - {id: none, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  # stretch: primary = muscles being stretched (hip flexors of the back leg)
+  primary: [iliopsoas]
+  # stretched more when the back knee is bent further (foot pulled up)
+  secondary: [rectus_femoris]
+  # the glute squeeze tucks the pelvis and keeps the lower back from arching
+  stabilizers: [gluteus_maximus, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

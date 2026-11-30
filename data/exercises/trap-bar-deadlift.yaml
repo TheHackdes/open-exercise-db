@@ -1,0 +1,31 @@
+id: trap-bar-deadlift
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle, lumbar_spine]
+equipment:
+  - {id: trap_bar, role: primary}
+environment: []
+muscles:
+  # the load sits beside the body, allowing more knee bend: quadriceps work more than in the straight-bar deadlift
+  primary: [gluteus_maximus, quadriceps_femoris]
+  secondary: [biceps_femoris_long_head, semitendinosus, semimembranosus, adductor_magnus, erector_spinae]
+  # latissimus dorsi not listed: no need to keep a bar against the legs
+  stabilizers: [trapezius, wrist_flexors, abdominals]
+variant_of: barbell-deadlift
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

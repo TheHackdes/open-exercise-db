@@ -1,0 +1,33 @@
+id: landmine-press
+status: proposed
+categories: [strength, functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  # the bar travels up and forward at roughly 45°; classified with the vertical pushes as an overhead-press alternative
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: landmine, role: primary}
+  - {id: barbell, role: secondary}
+environment: []
+muscles:
+  # the angled path sits between an incline press and an overhead press
+  primary: [deltoid_anterior, pectoralis_major_clavicular]
+  secondary: [triceps_brachii, serratus_anterior]
+  # one-arm loading: the trunk resists rotation and side bending
+  stabilizers: [rotator_cuff, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,35 @@
+id: barbell-hip-thrust
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hip_extension
+  force: push
+  # only the hip moves, but the knee is actively held: classified as compound, like the plank
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  # upper back on a bench, feet on the floor
+  body_position: supine
+  joints: [hip]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: bench_flat, role: secondary}
+  - {id: exercise_mat, role: optional}  # pad under the bar
+environment: []
+muscles:
+  primary: [gluteus_maximus]
+  # with the knees bent the hamstrings are shortened and help less than in a hinge
+  secondary: [adductor_magnus, biceps_femoris_long_head, semitendinosus, semimembranosus]
+  # quadriceps hold the knee angle without moving it
+  stabilizers: [quadriceps_femoris, gluteus_medius, abdominals, erector_spinae]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,22 @@
+name: Jeté poussé
+aliases:
+- Push jerk
+- Jeté en puissance
+description: Depuis la position d'épaulé, une courte flexion et une poussée des jambes lancent la barre au-dessus
+  de la tête, puis on s'abaisse légèrement pour la recevoir bras tendus. On monte ainsi plus lourd qu'avec un développé
+  strict.
+instructions:
+- Tenez la barre sur l'avant des épaules, pieds à largeur de hanches.
+- Fléchissez un peu les genoux, buste droit, poids sur les talons.
+- Poussez fort avec les jambes pour lancer la barre depuis les épaules.
+- Passez sous la barre et verrouillez les bras en arrivant en quart de squat.
+- Redressez-vous barre au-dessus de la tête, puis ramenez-la sur les épaules.
+tips:
+- Gardez une flexion courte et verticale.
+- Reculez légèrement la tête pour laisser passer la barre en ligne droite.
+common_mistakes:
+- Pencher la poitrine vers l'avant pendant la flexion.
+- Pousser la barre avec les bras au lieu des jambes.
+- Recevoir la barre devant la tête.
+status: draft
+based_on: "bfb6c754"

@@ -1,0 +1,18 @@
+name: Treadmill running
+aliases:
+- Treadmill run
+- Running on a treadmill
+description: Running on a motorised belt at a chosen speed and incline. A cardio exercise that lets you control
+  the pace precisely indoors.
+instructions:
+- Stand on the side rails, start the belt at a slow speed and step on.
+- Walk for a few minutes to warm up, then raise the speed gradually.
+- Run with an upright posture, short relaxed strides and your feet landing under your body.
+- Lower the speed at the end to cool down before stopping the belt.
+tips:
+- A 1 % incline gives an effort closer to running outdoors.
+- Clip the safety key to your clothing.
+common_mistakes:
+- Holding the handrails while running.
+- Overstriding with the heel landing far in front of the body.
+status: draft

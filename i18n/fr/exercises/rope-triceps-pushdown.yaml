@@ -1,0 +1,18 @@
+name: Extension triceps à la corde
+aliases:
+- Pushdown corde
+- Extension triceps poulie corde
+description: Une extension triceps à la poulie avec une corde à la place de la barre. La corde permet d'écarter les mains
+  en bas pour une extension complète.
+instructions:
+- Fixez une corde à la poulie haute et tenez une extrémité dans chaque main, paumes face à face.
+- Placez-vous près de la machine, coudes collés au corps.
+- Poussez la corde vers le bas et écartez les extrémités en bas, bras tendus.
+- Laissez remonter la corde en contrôlant jusqu'à ce que les avant-bras soient à peu près parallèles au sol.
+tips:
+- Marquez un bref temps d'arrêt en bas, bras complètement tendus.
+common_mistakes:
+- Laisser les coudes s'écarter du corps.
+- Prendre une charge trop lourde pour tendre complètement les bras.
+status: draft
+based_on: "087f756e"

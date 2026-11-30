@@ -1,0 +1,33 @@
+id: hanging-leg-raise
+status: proposed
+categories: [core, calisthenics]
+difficulty: intermediate
+tracking: [reps]
+biomechanics:
+  # the legs are lifted by hip flexion; the spine curls only in the last part of the range
+  movement_pattern: hip_flexion
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  # the legs are the moving segment and are free
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: hanging
+  joints: [hip, lumbar_spine]
+equipment:
+  - {id: pull_up_bar, role: primary, alternatives: [gymnastic_rings, stall_bars]}
+environment: []
+muscles:
+  # hip flexors lift the straight legs; rectus abdominis braces the pelvis and curls it up
+  # at the top (posterior tilt), which this version asks for (legs above horizontal)
+  primary: [iliopsoas, rectus_femoris, rectus_abdominis]
+  secondary: [external_oblique, internal_oblique]
+  stabilizers: [wrist_flexors, latissimus_dorsi, transversus_abdominis]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

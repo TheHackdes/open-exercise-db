@@ -1,0 +1,30 @@
+id: rope-skipping
+status: proposed
+categories: [cardio]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: jump
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [ankle, knee, wrist]
+equipment:
+  - {id: jump_rope, role: primary}
+environment: []
+muscles:
+  primary: [gastrocnemius, soleus]
+  # the rope is turned by small wrist circles, not by the shoulders
+  secondary: [wrist_flexors, wrist_extensors]
+  stabilizers: [quadriceps_femoris, tibialis_anterior, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

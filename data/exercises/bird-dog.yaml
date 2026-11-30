@@ -1,0 +1,33 @@
+id: bird-dog
+status: proposed
+categories: [core]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  # lifting opposite arm and leg tries to twist and arch the trunk; the main task is resisting rotation
+  movement_pattern: anti_rotation
+  force: static
+  mechanics: compound
+  laterality: alternating
+  # the body rests on one hand and one knee
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [transverse, sagittal]
+  body_position: quadruped
+  joints: [lumbar_spine, hip, shoulder]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [erector_spinae, multifidus]
+  # they lift the leg and the arm
+  secondary: [gluteus_maximus, deltoid_anterior]
+  stabilizers: [abdominals, gluteus_medius, serratus_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

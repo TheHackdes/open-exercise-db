@@ -1,0 +1,30 @@
+id: concentration-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: elbow_flexion
+  force: pull
+  mechanics: isolation
+  laterality: unilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_flat, role: secondary}
+environment: []
+muscles:
+  primary: [biceps_brachii, brachialis]
+  secondary: [brachioradialis]
+  stabilizers: [wrist_flexors]
+variant_of: dumbbell-curl
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

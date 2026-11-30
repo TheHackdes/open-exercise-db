@@ -1,0 +1,33 @@
+id: nordic-hamstring-curl
+status: proposed
+categories: [strength, calisthenics]
+difficulty: advanced
+tracking: [reps]
+biomechanics:
+  movement_pattern: knee_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  # ankles are anchored (partner, bar or pad) and the body moves around the knee
+  kinetic_chain: closed
+  resistance: bodyweight
+  # usually performed as a slow lowering; the hands push back up
+  contraction: [eccentric]
+  planes: [sagittal]
+  body_position: kneeling
+  joints: [knee]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}  # under the knees
+environment: [floor]
+muscles:
+  primary: [biceps_femoris, semitendinosus, semimembranosus]
+  secondary: [gastrocnemius]
+  # glutes and back keep the hips extended so the body stays straight
+  stabilizers: [gluteus_maximus, erector_spinae, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,30 @@
+id: pistol-squat
+status: proposed
+categories: [calisthenics, strength]
+difficulty: advanced
+tracking: [reps, added_weight]
+biomechanics:
+  movement_pattern: squat
+  force: push
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: bodyweight, role: primary}
+environment: []
+muscles:
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [adductor_magnus, soleus]
+  # iliopsoas holds the free leg off the floor; tibialis anterior pulls the body forward over the foot for balance
+  stabilizers: [gluteus_medius, iliopsoas, tibialis_anterior, abdominals]
+variant_of: bodyweight-squat
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

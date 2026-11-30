@@ -1,0 +1,30 @@
+id: band-pull-apart
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: shoulder_horizontal_abduction
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: elastic
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: standing
+  joints: [shoulder, scapulothoracic]
+equipment:
+  - {id: resistance_band, role: primary}
+environment: []
+muscles:
+  # retraction of the shoulder blades is a large part of the movement, but the rear deltoid remains the main mover
+  primary: [deltoid_posterior]
+  secondary: [trapezius_middle, rhomboids, infraspinatus, teres_minor]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

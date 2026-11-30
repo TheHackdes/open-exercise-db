@@ -1,0 +1,31 @@
+id: medicine-ball-slam
+status: proposed
+categories: [functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: throw
+  # the ball is lifted overhead, then driven down
+  force: mixed
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [shoulder, elbow, lumbar_spine, hip, knee]
+equipment:
+  - {id: slam_ball, role: primary, alternatives: [medicine_ball]}
+environment: [floor]
+muscles:
+  # the slam is a forceful shoulder extension combined with trunk flexion
+  primary: [latissimus_dorsi, rectus_abdominis]
+  secondary: [teres_major, triceps_brachii, external_oblique, internal_oblique]
+  stabilizers: [gluteus_maximus, quadriceps_femoris, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,18 @@
+name: Curl incliné aux haltères
+aliases:
+- Curl incliné
+- Curl haltères sur banc incliné
+description: Assis contre un banc incliné, on monte des haltères avec les bras qui pendent derrière le buste. Cette position
+  étire le biceps au début de chaque répétition.
+instructions:
+- Réglez un banc à environ 45 à 60° et asseyez-vous dos contre le dossier, un haltère dans chaque main.
+- Laissez pendre les bras tendus, paumes vers l'avant.
+- Montez les haltères sans avancer les bras.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Prenez des haltères plus légers que pour un curl debout.
+common_mistakes:
+- Avancer les coudes pendant la montée.
+- Décoller la tête et les épaules du dossier.
+status: draft
+based_on: "653b728d"

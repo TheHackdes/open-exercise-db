@@ -1,0 +1,33 @@
+id: chin-up
+status: proposed
+categories: [calisthenics, strength]
+difficulty: intermediate
+tracking: [reps, added_weight, assistance_weight]
+biomechanics:
+  movement_pattern: vertical_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  # underhand shoulder-width grip: shoulder extension in the sagittal plane
+  planes: [sagittal]
+  body_position: hanging
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: pull_up_bar, role: primary, alternatives: [gymnastic_rings]}
+  - {id: dip_belt, role: optional}          # to add weight
+  - {id: resistance_band, role: optional}   # for assistance
+environment: []
+muscles:
+  # the supinated grip puts the biceps in a strong position: it is a prime mover with the lats
+  primary: [latissimus_dorsi, biceps_brachii]
+  secondary: [teres_major, brachialis, brachioradialis, trapezius_lower, rhomboids, deltoid_posterior]
+  stabilizers: [wrist_flexors, abdominals]
+variant_of: pull-up
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

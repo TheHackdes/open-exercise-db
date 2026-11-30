@@ -1,0 +1,21 @@
+name: Indoor rowing
+aliases:
+- Rowing machine
+- Ergometer rowing
+- Erg rowing
+description: On a rowing machine, you push with the legs, then lean back and pull the handle to the lower ribs,
+  in a smooth repeated stroke. A low-impact cardio exercise that uses the legs, back and arms.
+instructions:
+- Sit on the seat, strap your feet in and hold the handle with straight arms.
+- Slide forward until your shins are about vertical, trunk leaning slightly forward.
+- Push with your legs first, then swing the trunk back slightly, then pull the handle to your lower ribs.
+- 'Return in reverse order: arms forward, trunk forward, then bend the knees.'
+- Repeat at a steady stroke rate for the planned time or distance.
+tips:
+- Think legs, trunk, arms on the drive and arms, trunk, legs on the return.
+- Spend more time on the return than on the drive.
+common_mistakes:
+- Pulling with the arms before the legs have pushed.
+- Rounding the lower back at the catch.
+- Bending the knees before the handle has passed them on the return.
+status: draft

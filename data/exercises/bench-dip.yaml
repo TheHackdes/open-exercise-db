@@ -1,0 +1,31 @@
+id: bench-dip
+status: proposed
+categories: [calisthenics, strength]
+difficulty: beginner
+tracking: [reps, added_weight]
+biomechanics:
+  # the arms press down along the body, as in the parallel bar dip: classified as a vertical push
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: arm_support
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: bench_flat, role: primary}
+  - {id: weight_plate, role: optional}   # placed on the thighs to add load
+environment: []
+muscles:
+  primary: [triceps_brachii]
+  secondary: [deltoid_anterior, pectoralis_major]
+  stabilizers: [rotator_cuff, trapezius_lower]
+variant_of: dip
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

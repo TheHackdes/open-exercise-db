@@ -1,0 +1,21 @@
+name: Squat au poids du corps
+aliases:
+- Air squat
+- Squat sans charge
+description: 'Un squat sans charge : on s''assoit entre ses talons puis on se relève. Un exercice de base pour les jambes
+  et un échauffement courant.'
+instructions:
+- Tenez-vous pieds à peu près à largeur d'épaules, pointes légèrement ouvertes.
+- Tendez les bras devant vous ou croisez-les sur la poitrine.
+- Fléchissez hanches et genoux ensemble pour vous asseoir entre les talons.
+- Descendez aussi bas que possible, talons au sol et dos neutre.
+- Poussez sur les pieds pour vous relever complètement.
+tips:
+- Répartissez le poids sur tout le pied.
+- 'Gardez un rythme régulier : la vitesse viendra quand la position sera solide.'
+common_mistakes:
+- Laisser les genoux rentrer vers l'intérieur.
+- Décoller les talons.
+- Plier seulement les genoux sans reculer les hanches.
+status: draft
+based_on: "21aa78d9"

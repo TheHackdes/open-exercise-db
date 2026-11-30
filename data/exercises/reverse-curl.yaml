@@ -1,0 +1,31 @@
+id: reverse-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: elbow_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [elbow]
+equipment:
+  - {id: barbell, role: primary, alternatives: [ez_bar]}
+environment: []
+muscles:
+  # overhand grip: the forearm is pronated, which puts the biceps at a mechanical disadvantage
+  primary: [brachioradialis, brachialis]
+  secondary: [biceps_brachii]
+  # the wrist extensors keep the wrist straight against the load
+  stabilizers: [wrist_extensors, deltoid_anterior]
+variant_of: barbell-curl
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

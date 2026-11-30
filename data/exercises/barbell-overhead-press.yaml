@@ -1,0 +1,31 @@
+id: barbell-overhead-press
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: power_rack, role: optional}   # to take the bar from shoulder height
+environment: []
+muscles:
+  primary: [deltoid_anterior]
+  # upper trapezius and serratus anterior rotate the shoulder blade upward as the bar goes overhead
+  secondary: [deltoid_lateral, triceps_brachii, pectoralis_major_clavicular, trapezius_upper, serratus_anterior]
+  stabilizers: [rotator_cuff, abdominals, erector_spinae]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

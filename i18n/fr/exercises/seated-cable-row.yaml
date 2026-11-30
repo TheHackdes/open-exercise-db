@@ -1,0 +1,19 @@
+name: Tirage horizontal à la poulie basse
+aliases:
+- Tirage horizontal
+- Rowing assis à la poulie
+description: Assis à un poste de poulie basse, pieds sur la plateforme, on tire une poignée vers le ventre. Un tirage horizontal
+  contrôlé pour le milieu du dos, avec une charge constante.
+instructions:
+- Asseyez-vous les pieds sur la plateforme, genoux légèrement fléchis, et saisissez la poignée bras tendus.
+- Redressez-vous, poitrine sortie et buste droit.
+- Tirez la poignée vers le ventre, coudes près du corps, en serrant les omoplates.
+- Laissez revenir la poignée en contrôlant jusqu'à bras tendus, omoplates écartées.
+tips:
+- 'Gardez le buste immobile : le mouvement vient des bras et des omoplates.'
+common_mistakes:
+- Balancer le buste d'avant en arrière pour déplacer la charge.
+- Arrondir le dos en allant vers l'avant.
+- Hausser les épaules en fin de tirage.
+status: draft
+based_on: "760d27ee"

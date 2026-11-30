@@ -1,0 +1,29 @@
+id: standing-hamstring-stretch
+status: proposed
+categories: [stretching]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: stretch
+  mechanics: isolation
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: none
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee]
+equipment:
+  - {id: none, role: primary}
+environment: []
+muscles:
+  # stretch: primary = muscles being stretched (hamstrings of the front leg)
+  primary: [biceps_femoris, semitendinosus, semimembranosus]
+  # only if the toes are pulled up towards the shin
+  secondary: [gastrocnemius]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

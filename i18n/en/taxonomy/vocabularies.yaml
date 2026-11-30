@@ -166,6 +166,12 @@ body_position:
     name: Front plank
   side_plank:
     name: Side plank
+  squatting:
+    name: Squatting
+  pike:
+    name: Pike
+  inverted:
+    name: Inverted (handstand)
 joint:
   shoulder:
     name: Shoulder
@@ -196,6 +202,8 @@ environment:
     name: Overhead anchor
   door_anchor:
     name: Door anchor
+  doorway:
+    name: Doorway
   open_space:
     name: Open space
   stairs:

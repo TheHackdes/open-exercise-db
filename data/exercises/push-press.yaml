@@ -1,0 +1,31 @@
+id: push-press
+status: proposed
+categories: [strength, olympic_weightlifting]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic, elbow, hip, knee, ankle]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: power_rack, role: optional}
+environment: []
+muscles:
+  primary: [deltoid_anterior, triceps_brachii]
+  # the short dip and drive of the legs starts the bar moving; the arms finish the press
+  secondary: [quadriceps_femoris, gluteus_maximus, deltoid_lateral, trapezius_upper, serratus_anterior]
+  stabilizers: [rotator_cuff, abdominals, erector_spinae]
+variant_of: barbell-overhead-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

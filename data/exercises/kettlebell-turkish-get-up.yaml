@@ -1,0 +1,33 @@
+id: kettlebell-turkish-get-up
+status: proposed
+categories: [kettlebell_training, functional_training]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  # no ground-to-standing pattern in the vocabulary; the last phase is a lunge
+  movement_pattern: lunge
+  force: mixed
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric, isometric]
+  planes: [sagittal, frontal, transverse]
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow, thoracic_spine, lumbar_spine, hip, knee]
+equipment:
+  - {id: kettlebell, role: primary, alternatives: [dumbbell]}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  # obliques roll the trunk up to the elbow; glutes lift the hips into the bridge; legs stand up from the lunge
+  primary: [external_oblique, internal_oblique, gluteus_maximus, quadriceps_femoris]
+  secondary: [rectus_abdominis, deltoid_anterior, triceps_brachii, gluteus_medius]
+  # the arm holding the bell is kept vertical and locked during the whole movement
+  stabilizers: [rotator_cuff, serratus_anterior, trapezius, transversus_abdominis]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

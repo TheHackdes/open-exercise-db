@@ -1,0 +1,19 @@
+name: Curl pupitre
+aliases:
+- Curl au pupitre
+- Curl Larry Scott
+- Curl pupitre barre EZ
+description: Assis à un pupitre, on monte une barre avec l'arrière des bras posé sur le coussin incliné. Le pupitre empêche
+  de tricher et garde le travail sur les fléchisseurs du coude.
+instructions:
+- Réglez le siège pour que les aisselles arrivent en haut du coussin.
+- Tenez la barre en supination, l'arrière des bras bien à plat sur le coussin.
+- Montez la barre jusqu'à ce que les avant-bras soient presque verticaux.
+- Redescendez lentement jusqu'à ce que les bras soient presque tendus.
+tips:
+- 'Descendez lentement : c''est en bas du mouvement que la tension est la plus forte.'
+common_mistakes:
+- Décoller les coudes ou les épaules du coussin.
+- Laisser tomber la barre en bas jusqu'à verrouiller brutalement le coude.
+status: draft
+based_on: "de58c3ad"

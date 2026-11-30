@@ -1,0 +1,32 @@
+id: cable-pull-through
+status: proposed
+categories: [strength, functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  # knees stay softly bent; the movement comes from the hip
+  joints: [hip, lumbar_spine]
+equipment:
+  - {id: cable_low_pulley, role: primary}
+  - {id: cable_rope, role: secondary}
+environment: []
+muscles:
+  primary: [gluteus_maximus]
+  # the backward pull of the cable puts most of the load on the glutes at lockout
+  secondary: [biceps_femoris_long_head, semitendinosus, semimembranosus, adductor_magnus]
+  stabilizers: [erector_spinae, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

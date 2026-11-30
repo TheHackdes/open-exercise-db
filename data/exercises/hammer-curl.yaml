@@ -1,0 +1,30 @@
+id: hammer-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: elbow_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+environment: []
+muscles:
+  # neutral grip (thumbs up): brachialis and brachioradialis take a larger share than the biceps
+  primary: [brachialis, brachioradialis]
+  secondary: [biceps_brachii]
+  stabilizers: [deltoid_anterior, wrist_flexors]
+variant_of: dumbbell-curl
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

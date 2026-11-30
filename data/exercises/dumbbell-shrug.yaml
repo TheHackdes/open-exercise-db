@@ -1,0 +1,29 @@
+id: dumbbell-shrug
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: scapular_elevation
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: standing
+  joints: [scapulothoracic]
+equipment:
+  - {id: dumbbell, role: primary}
+environment: []
+muscles:
+  primary: [trapezius_upper]
+  secondary: [levator_scapulae]
+  stabilizers: [wrist_flexors, erector_spinae]
+variant_of: barbell-shrug
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,32 @@
+id: kettlebell-snatch
+status: proposed
+categories: [kettlebell_training, functional_training]
+difficulty: advanced
+tracking: [reps, weight]
+biomechanics:
+  # derived from the swing, the hip snap is a hinge rather than a full Olympic triple extension
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, lumbar_spine, shoulder, scapulothoracic, elbow, wrist]
+equipment:
+  - {id: kettlebell, role: primary}
+environment: []
+muscles:
+  primary: [gluteus_maximus, biceps_femoris_long_head, semitendinosus, semimembranosus]
+  secondary: [erector_spinae, adductor_magnus, trapezius_upper, deltoid_anterior]
+  # the overhead lockout is held by the shoulder girdle and a straight elbow
+  stabilizers: [abdominals, rotator_cuff, serratus_anterior, triceps_brachii, wrist_flexors]
+# same swing-derived path as the clean, finished overhead instead of in the rack
+variant_of: kettlebell-clean
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

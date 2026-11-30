@@ -1,0 +1,21 @@
+name: Saut sur box
+aliases:
+- Box jump
+- Saut sur caisse
+description: Depuis la position debout, on saute sur une box stable et on se réceptionne en douceur dessus. Un exercice
+  pliométrique qui développe la puissance des jambes tout en limitant l'impact à la réception.
+instructions:
+- Placez-vous face à la box à une petite distance, pieds à largeur de hanches.
+- Lancez les bras en arrière et fléchissez rapidement hanches et genoux.
+- Sautez en ramenant les bras vers l'avant et en étendant les jambes.
+- Réceptionnez-vous en douceur, les deux pieds à plat sur la box, genoux fléchis.
+- Redressez-vous complètement, puis redescendez en marchant plutôt qu'en sautant.
+tips:
+- Choisissez une hauteur de box que vous franchissez facilement.
+- Récupérez entre les répétitions pour que chaque saut reste explosif.
+common_mistakes:
+- Prendre une box si haute qu'on arrive en squat profond.
+- Laisser les genoux rentrer vers l'intérieur à la réception.
+- Redescendre en sautant à chaque fois, ce qui sollicite fortement les tendons d'Achille.
+status: draft
+based_on: "82c723b5"

@@ -1,0 +1,32 @@
+id: cable-external-rotation
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_external_rotation
+  mechanics: isolation
+  laterality: unilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # elbow at the side, forearm moving outward around the vertical axis of the arm
+  planes: [transverse]
+  body_position: standing
+  joints: [shoulder]
+equipment:
+  # pulley set at elbow height
+  - {id: cable_station, role: primary}
+  - {id: cable_handle, role: secondary}
+environment: []
+muscles:
+  primary: [infraspinatus, teres_minor]
+  secondary: [deltoid_posterior]
+  # scapular retractors keep the shoulder blade still against the rotation
+  stabilizers: [trapezius_middle, rhomboids]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

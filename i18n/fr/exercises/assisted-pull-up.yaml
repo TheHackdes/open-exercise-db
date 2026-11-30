@@ -1,0 +1,18 @@
+name: Traction assistée à la machine
+aliases:
+- Traction assistée
+- Machine à tractions assistées
+description: Une traction sur une machine dont le repose-genoux vous pousse vers le haut grâce à un contrepoids réglable.
+  Elle permet aux débutants de pratiquer le mouvement complet.
+instructions:
+- 'Choisissez l''assistance sur la pile de poids : plus la charge est lourde, plus l''aide est importante.'
+- Saisissez les poignées en pronation, un peu plus large que les épaules, et posez les genoux sur le repose-genoux.
+- Abaissez les omoplates, puis hissez-vous jusqu'à ce que le menton dépasse les poignées.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Réduisez l'assistance petit à petit au fil des semaines jusqu'à réussir des tractions sans aide.
+common_mistakes:
+- Mettre tellement d'assistance que la série devient trop facile.
+- Raccourcir l'amplitude en bas du mouvement.
+status: draft
+based_on: "02ebba6c"

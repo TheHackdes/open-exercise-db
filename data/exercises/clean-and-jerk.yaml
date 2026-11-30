@@ -1,0 +1,30 @@
+id: clean-and-jerk
+status: proposed
+categories: [olympic_weightlifting]
+difficulty: advanced
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: triple_extension
+  # a pull (clean) followed by a push (jerk)
+  force: mixed
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle, shoulder, scapulothoracic, elbow, wrist]
+equipment:
+  - {id: barbell, role: primary}
+environment: []
+muscles:
+  primary: [gluteus_maximus, biceps_femoris_long_head, semitendinosus, semimembranosus, quadriceps_femoris]
+  secondary: [deltoid_anterior, triceps_brachii, trapezius_upper, erector_spinae, adductor_magnus, gastrocnemius, soleus]
+  stabilizers: [abdominals, rotator_cuff, latissimus_dorsi, rhomboids, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

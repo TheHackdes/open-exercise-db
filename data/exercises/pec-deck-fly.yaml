@@ -1,0 +1,29 @@
+id: pec-deck-fly
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_horizontal_adduction
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: seated
+  joints: [shoulder]
+equipment:
+  - {id: pec_deck_machine, role: primary}
+environment: []
+muscles:
+  primary: [pectoralis_major]
+  secondary: [deltoid_anterior]
+  # the machine guides the path, so little stabilisation is needed
+  stabilizers: []
+variant_of: dumbbell-fly
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

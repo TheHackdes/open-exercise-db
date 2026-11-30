@@ -1,0 +1,31 @@
+id: smith-machine-squat
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: squat
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: smith_machine, role: primary}
+environment: []
+muscles:
+  primary: [quadriceps_femoris, gluteus_maximus]
+  # soleus not listed: feet are often placed forward, which reduces ankle bending
+  secondary: [adductor_magnus]
+  # the guided bar removes most of the balance demand
+  stabilizers: [erector_spinae, abdominals]
+variant_of: barbell-back-squat
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

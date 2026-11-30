@@ -1,0 +1,19 @@
+name: Saut en longueur sans élan
+aliases:
+- Broad jump
+- Saut en longueur pieds joints
+description: Sans élan, on saute pieds joints le plus loin possible vers l'avant et on se réceptionne en équilibre.
+  Un saut pliométrique horizontal pour la puissance des hanches et des jambes.
+instructions:
+- Placez-vous derrière une ligne, pieds à largeur de hanches.
+- Lancez les bras en arrière en fléchissant hanches et genoux.
+- Projetez les bras vers l'avant et sautez le plus loin possible.
+- Réceptionnez-vous sur les deux pieds, genoux fléchis, et tenez la position un instant.
+tips:
+- Visez vers l'avant et légèrement vers le haut, pas uniquement vers l'avant.
+- Stabilisez chaque réception avant le saut suivant.
+common_mistakes:
+- Se réceptionner jambes raides.
+- Tomber vers l'avant ou vers l'arrière à la réception.
+status: draft
+based_on: "2645bf78"

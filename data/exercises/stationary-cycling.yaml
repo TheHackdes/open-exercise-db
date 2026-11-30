@@ -1,0 +1,30 @@
+id: stationary-cycling
+status: proposed
+categories: [cardio]
+difficulty: beginner
+tracking: [duration, distance]
+biomechanics:
+  movement_pattern: locomotion
+  force: push
+  mechanics: compound
+  laterality: alternating
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: stationary_bike, role: primary}
+environment: []
+muscles:
+  # the downstroke (knee and hip extension) produces most of the power
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [gastrocnemius, soleus, biceps_femoris_long_head, semitendinosus, semimembranosus]
+  stabilizers: [abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

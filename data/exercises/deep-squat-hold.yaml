@@ -1,0 +1,30 @@
+id: deep-squat-hold
+status: proposed
+categories: [mobility]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: mobility_drill
+  force: static
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [sagittal]
+  body_position: squatting
+  joints: [hip, knee, ankle, lumbar_spine]
+equipment:
+  - {id: bodyweight, role: primary}
+environment: []
+muscles:
+  # mobility hold: primary = muscles lengthened at the bottom of the squat
+  primary: [gluteus_maximus, adductor_magnus, soleus]
+  secondary: []
+  stabilizers: [quadriceps_femoris, erector_spinae, tibialis_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

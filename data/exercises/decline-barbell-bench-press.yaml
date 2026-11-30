@@ -1,0 +1,32 @@
+id: decline-barbell-bench-press
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # the decline adds some shoulder extension/adduction towards the hips (sagittal)
+  planes: [transverse, sagittal]
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: bench_decline, role: secondary, alternatives: [bench_adjustable]}
+environment: []
+muscles:
+  # the decline is the classic case said to bias the lower fibres; the clavicular head and front deltoid work less
+  primary: [pectoralis_major_sternocostal, pectoralis_major_abdominal]
+  secondary: [triceps_brachii, deltoid_anterior]
+  stabilizers: [rotator_cuff]
+variant_of: barbell-bench-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,20 @@
+name: Leg extension
+aliases:
+- Extension des jambes
+- Extension des quadriceps à la machine
+description: Assis dans une machine, on tend les genoux contre un boudin rembourré. Il isole les quadriceps.
+instructions:
+- Réglez le siège pour que vos genoux soient alignés avec l'axe de la machine.
+- Placez le boudin sur le bas des tibias, juste au-dessus des chevilles.
+- Tenez les poignées et gardez le dos contre le dossier.
+- Tendez les genoux jusqu'à ce que les jambes soient presque complètement étendues.
+- Redescendez la charge lentement jusqu'au départ.
+tips:
+- Marquez un court temps d'arrêt en haut.
+- Choisissez une charge que vous pouvez monter sans décoller le bassin du siège.
+common_mistakes:
+- Lancer la charge avec de l'élan.
+- Laisser retomber la charge à la descente.
+- Décoller le bassin du siège.
+status: draft
+based_on: "fa34eeab"

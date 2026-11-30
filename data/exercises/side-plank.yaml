@@ -1,0 +1,33 @@
+id: side-plank
+status: proposed
+categories: [core, calisthenics]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: anti_lateral_flexion
+  force: static
+  # no joint moves, but several joints are held: classified as compound (like the front plank)
+  mechanics: compound
+  # one side at a time: the set is repeated on the other side
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [frontal]
+  body_position: side_plank
+  joints: [lumbar_spine, hip, shoulder]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [external_oblique, internal_oblique]
+  # the hip abductors of the lower leg keep the pelvis from dropping
+  secondary: [quadratus_lumborum, gluteus_medius, transversus_abdominis]
+  stabilizers: [rectus_abdominis, erector_spinae, serratus_anterior, rotator_cuff]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

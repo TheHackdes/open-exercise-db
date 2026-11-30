@@ -1,0 +1,31 @@
+id: power-snatch
+status: proposed
+categories: [olympic_weightlifting]
+difficulty: advanced
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: triple_extension
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle, shoulder, scapulothoracic, elbow, wrist]
+equipment:
+  - {id: barbell, role: primary}
+environment: []
+muscles:
+  primary: [gluteus_maximus, biceps_femoris_long_head, semitendinosus, semimembranosus, quadriceps_femoris]
+  # the arms and upper trapezius pull the body under the bar after the hip extension
+  secondary: [trapezius_upper, deltoid_anterior, erector_spinae, adductor_magnus, gastrocnemius, soleus]
+  # the overhead catch is held by the shoulder girdle and locked elbows
+  stabilizers: [abdominals, rotator_cuff, trapezius_lower, serratus_anterior, triceps_brachii, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

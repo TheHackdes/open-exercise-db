@@ -1,0 +1,31 @@
+id: seated-dumbbell-shoulder-press
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # elbows usually somewhat out to the sides: part abduction (frontal), part flexion (sagittal)
+  planes: [frontal, sagittal]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_adjustable, role: secondary}
+environment: []
+muscles:
+  primary: [deltoid_anterior]
+  secondary: [deltoid_lateral, triceps_brachii, trapezius_upper, serratus_anterior]
+  stabilizers: [rotator_cuff]
+variant_of: barbell-overhead-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

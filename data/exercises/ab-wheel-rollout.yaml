@@ -1,0 +1,32 @@
+id: ab-wheel-rollout
+status: proposed
+categories: [core]
+difficulty: intermediate
+tracking: [reps]
+biomechanics:
+  movement_pattern: anti_extension
+  # the return is driven by shoulder extension, a pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  # the shoulders move while the trunk is held straight
+  contraction: [concentric, eccentric, isometric]
+  planes: [sagittal]
+  body_position: kneeling
+  joints: [shoulder, lumbar_spine, hip]
+equipment:
+  - {id: ab_wheel, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [rectus_abdominis]
+  secondary: [external_oblique, internal_oblique, latissimus_dorsi, teres_major]
+  stabilizers: [transversus_abdominis, serratus_anterior, triceps_brachii, gluteus_maximus]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

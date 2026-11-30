@@ -1,0 +1,19 @@
+name: Extension triceps à la poulie
+aliases:
+- Pushdown triceps
+- Extension triceps poulie haute
+- Triceps à la poulie barre
+description: Debout face à une poulie haute, on pousse une barre vers le bas en tendant les coudes. Un exercice d'isolation
+  simple pour les triceps.
+instructions:
+- Fixez une barre droite à la poulie haute et saisissez-la en pronation, mains à largeur d'épaules environ.
+- Placez-vous près de la machine, coudes collés au corps et pliés à environ 90°.
+- Poussez la barre vers le bas jusqu'à avoir les bras complètement tendus.
+- Laissez remonter la barre en contrôlant jusqu'à ce que les avant-bras soient à peu près parallèles au sol.
+tips:
+- 'Gardez les bras immobiles : seuls les avant-bras bougent.'
+common_mistakes:
+- Laisser les coudes avancer et s'écarter du corps.
+- Se pencher sur la barre pour pousser avec le poids du corps.
+status: draft
+based_on: "b92ab8ed"

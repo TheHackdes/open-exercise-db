@@ -1,0 +1,20 @@
+name: L-sit
+aliases:
+- Équerre
+- Équerre aux parallettes
+description: En appui sur les bras tendus, on maintient les jambes tendues devant soi pour que le corps forme un L. Une
+  position exigeante pour les fléchisseurs de hanche, le tronc et les épaules.
+instructions:
+- Posez les mains sur des parallettes ou des barres parallèles et tendez les bras.
+- Abaissez les épaules loin des oreilles pour soulever le corps.
+- Levez les jambes tendues devant vous jusqu'à l'horizontale.
+- Tenez la position, genoux verrouillés et pointes de pieds tendues.
+tips:
+- Commencez avec une seule jambe tendue, ou les deux genoux repliés, puis progressez.
+- Avancez légèrement les épaules au-dessus des mains pour trouver l'équilibre.
+common_mistakes:
+- Hausser les épaules vers les oreilles.
+- Plier les genoux ou laisser descendre les jambes.
+- Plier les coudes.
+status: draft
+based_on: "8b8e9db7"

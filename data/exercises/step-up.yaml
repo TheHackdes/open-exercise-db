@@ -1,0 +1,31 @@
+id: step-up
+status: proposed
+categories: [strength, functional_training]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  # single-leg pattern classified with lunges (no dedicated id)
+  movement_pattern: lunge
+  force: push
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: plyo_box, role: primary, alternatives: [bench_flat]}
+  - {id: dumbbell, role: optional}  # to add load
+environment: []
+muscles:
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [adductor_magnus, soleus]
+  stabilizers: [gluteus_medius, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

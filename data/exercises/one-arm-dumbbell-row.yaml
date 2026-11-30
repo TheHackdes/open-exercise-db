@@ -1,0 +1,32 @@
+id: one-arm-dumbbell-row
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_pull
+  force: pull
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: bent_over
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_flat, role: secondary}   # one hand and one knee rest on it
+environment: []
+muscles:
+  # elbow kept close to the body: shoulder extension, mainly the lats
+  primary: [latissimus_dorsi]
+  secondary: [teres_major, trapezius_middle, rhomboids, deltoid_posterior, biceps_brachii, brachialis, brachioradialis]
+  # the trunk resists rotation towards the loaded side
+  stabilizers: [erector_spinae, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

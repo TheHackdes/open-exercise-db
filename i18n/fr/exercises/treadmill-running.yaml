@@ -1,0 +1,19 @@
+name: Course sur tapis
+aliases:
+- Tapis de course
+- Course sur tapis roulant
+description: On court sur un tapis motorisé à une vitesse et une inclinaison choisies. Un exercice cardio qui permet
+  de contrôler précisément l'allure en intérieur.
+instructions:
+- Placez-vous sur les bords du tapis, démarrez à vitesse lente et montez sur la bande.
+- Marchez quelques minutes pour vous échauffer, puis augmentez progressivement la vitesse.
+- Courez le buste droit, à petites foulées relâchées, en posant les pieds sous le corps.
+- Réduisez la vitesse à la fin pour récupérer avant d'arrêter le tapis.
+tips:
+- Une inclinaison de 1 % donne un effort plus proche de la course en extérieur.
+- Attachez la clé de sécurité à vos vêtements.
+common_mistakes:
+- Se tenir aux barres en courant.
+- Faire des foulées trop longues avec le talon posé loin devant le corps.
+status: draft
+based_on: "21e5ae54"

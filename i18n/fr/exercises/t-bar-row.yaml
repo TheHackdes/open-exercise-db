@@ -1,0 +1,19 @@
+name: Rowing T-bar
+aliases:
+- Rowing barre T
+- Rowing landmine
+description: Un rowing buste penché où une extrémité de la barre est fixée au sol et où l'on tire l'extrémité chargée avec
+  une poignée serrée. La trajectoire guidée facilite le contrôle de charges lourdes.
+instructions:
+- Placez une extrémité de la barre dans un landmine, chargez l'autre et glissez une poignée en V sous la barre, près des disques.
+- Placez-vous à cheval sur la barre, genoux légèrement fléchis, et penchez-vous en avant dos plat.
+- Saisissez la poignée bras tendus.
+- Tirez les disques vers la poitrine en ramenant les coudes vers l'arrière.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Utilisez des disques de petit diamètre pour que la barre monte plus haut avant de toucher la poitrine.
+common_mistakes:
+- Arrondir le bas du dos.
+- Donner un coup de jambes et de hanches pour monter la charge.
+status: draft
+based_on: "4c64e5da"

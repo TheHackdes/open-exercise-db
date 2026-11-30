@@ -1,0 +1,31 @@
+id: barbell-upright-row
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  # the bar is pulled straight up along the body: classified as a vertical pull
+  movement_pattern: vertical_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary, alternatives: [ez_bar]}
+environment: []
+muscles:
+  # shoulder abduction (lateral deltoid) plus scapular elevation/upward rotation (upper trapezius)
+  primary: [deltoid_lateral, trapezius_upper]
+  secondary: [deltoid_anterior, supraspinatus, serratus_anterior, biceps_brachii, brachialis]
+  stabilizers: [wrist_flexors, erector_spinae]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

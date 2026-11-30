@@ -1,0 +1,33 @@
+id: back-extension
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, added_weight]
+biomechanics:
+  # on a 45° bench the movement is mostly hip extension; rolling the spine down and up
+  # shifts it towards spinal extension (see tips)
+  movement_pattern: hip_extension
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: prone
+  joints: [hip, lumbar_spine]
+equipment:
+  - {id: hyperextension_bench, role: primary}
+  - {id: weight_plate, role: optional}   # held against the chest to add load
+environment: []
+muscles:
+  primary: [erector_spinae, gluteus_maximus]
+  # only the hamstring heads that cross the hip are cited
+  secondary: [biceps_femoris_long_head, semitendinosus, semimembranosus, adductor_magnus]
+  stabilizers: [multifidus]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

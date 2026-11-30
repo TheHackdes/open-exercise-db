@@ -1,0 +1,31 @@
+id: jumping-jack
+status: proposed
+categories: [cardio]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: jump
+  force: mixed
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: standing
+  joints: [shoulder, hip, ankle]
+equipment:
+  - {id: bodyweight, role: primary}
+environment: []
+muscles:
+  # small repeated hops on the balls of the feet
+  primary: [gastrocnemius, soleus]
+  # legs open and close (hip abduction and adduction), arms rise sideways; all with very light load
+  secondary: [gluteus_medius, adductor_longus, deltoid_lateral]
+  stabilizers: [quadriceps_femoris, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

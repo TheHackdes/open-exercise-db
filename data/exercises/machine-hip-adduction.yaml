@@ -1,0 +1,30 @@
+id: machine-hip-adduction
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hip_adduction
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # hips flexed at about 90°: the thighs close in the transverse plane rather than the frontal plane
+  planes: [transverse]
+  body_position: seated
+  joints: [hip]
+equipment:
+  - {id: hip_abduction_machine, role: primary}  # same machine set for adduction
+environment: []
+muscles:
+  primary: [adductor_magnus, adductor_longus, adductor_brevis]
+  secondary: [gracilis, pectineus]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

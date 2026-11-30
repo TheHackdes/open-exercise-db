@@ -1,0 +1,32 @@
+id: l-sit
+status: proposed
+categories: [calisthenics, gymnastics, core]
+difficulty: intermediate
+tracking: [duration]
+biomechanics:
+  # a static hold of hip flexion while supported on straight arms
+  movement_pattern: hip_flexion
+  force: static
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [sagittal]
+  body_position: arm_support
+  joints: [hip, knee, shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: parallettes, role: primary, alternatives: [parallel_bars, dip_station]}
+environment: []
+muscles:
+  primary: [iliopsoas, rectus_femoris]
+  # the other quadriceps portions lock the knees straight (rectus_femoris is already primary)
+  secondary: [rectus_abdominis, vastus_lateralis, vastus_medialis, vastus_intermedius]
+  # shoulder depression and locked elbows hold the body up
+  stabilizers: [triceps_brachii, latissimus_dorsi, trapezius_lower, pectoralis_minor, serratus_anterior, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

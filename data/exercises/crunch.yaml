@@ -1,0 +1,32 @@
+id: crunch
+status: proposed
+categories: [core]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: spinal_flexion
+  # trunk flexion is classified as a pull, as for the other flexion exercises
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  # the upper trunk is the moving segment and is free
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: supine
+  joints: [thoracic_spine, lumbar_spine]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [rectus_abdominis]
+  secondary: [external_oblique, internal_oblique]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

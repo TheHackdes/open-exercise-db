@@ -23,6 +23,8 @@ medicine_ball:
   - Med ball
 sandbag:
   name: Sandbag
+slam_ball:
+  name: Slam ball
 machine:
   name: Machine
 machine_selectorized:
@@ -134,6 +136,8 @@ sled:
   name: Sled
 parallettes:
   name: Parallettes
+dowel:
+  name: Dowel / PVC pipe
 treadmill:
   name: Treadmill
 stationary_bike:

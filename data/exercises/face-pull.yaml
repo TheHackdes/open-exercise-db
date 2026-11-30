@@ -1,0 +1,33 @@
+id: face-pull
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  # elbow flexion + horizontal abduction + external rotation + scapular retraction: treated as a horizontal pull
+  movement_pattern: horizontal_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: standing
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  # pulley set at about face height (high pulley is also common)
+  - {id: cable_station, role: primary}
+  - {id: cable_rope, role: secondary}
+environment: []
+muscles:
+  primary: [deltoid_posterior]
+  # external rotators are prime movers of the final rotation, so they are cited individually
+  secondary: [infraspinatus, teres_minor, trapezius_middle, trapezius_lower, rhomboids]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

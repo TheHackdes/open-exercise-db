@@ -1,0 +1,18 @@
+name: Curl barre
+aliases:
+- Curl à la barre droite
+- Curl biceps barre
+description: Debout, on monte une barre des cuisses aux épaules, paumes vers le haut. La barre droite permet des charges plus
+  lourdes qu'avec des haltères pour les fléchisseurs du coude.
+instructions:
+- Tenez-vous debout, barre en supination, mains à largeur d'épaules, bras tendus.
+- Gardez les coudes le long du corps.
+- Fléchissez les coudes pour monter la barre vers les épaules.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Si la barre droite gêne vos poignets, essayez la barre EZ.
+common_mistakes:
+- Balancer les hanches et se pencher en arrière.
+- Laisser les coudes avancer en haut du mouvement.
+status: draft
+based_on: "e3c5634d"

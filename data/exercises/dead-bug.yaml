@@ -1,0 +1,32 @@
+id: dead-bug
+status: proposed
+categories: [core]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: anti_extension
+  # the trunk stays still while the unloaded limbs move
+  force: static
+  mechanics: compound
+  laterality: alternating
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [sagittal]
+  body_position: supine
+  joints: [lumbar_spine, hip, shoulder]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [transversus_abdominis, rectus_abdominis]
+  # the hip flexors hold and lower the weight of the moving leg
+  secondary: [external_oblique, internal_oblique, iliopsoas]
+  stabilizers: [deltoid_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

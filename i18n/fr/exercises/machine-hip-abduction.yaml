@@ -1,0 +1,21 @@
+name: Abducteurs à la machine
+aliases:
+- Machine à abducteurs
+- Abduction de hanche à la machine
+description: Assis dans une machine, on écarte les genoux contre des appuis rembourrés. Il travaille les muscles du côté de
+  la hanche, surtout le moyen fessier.
+instructions:
+- Asseyez-vous dos contre le dossier, appuis sur l'extérieur des genoux.
+- Tenez les poignées et réglez le départ pour avoir les jambes rapprochées.
+- Écartez les genoux le plus loin possible en contrôlant.
+- Marquez un court temps d'arrêt en position la plus ouverte.
+- Ramenez lentement les jambes sans laisser les plaques se toucher.
+tips:
+- Pencher légèrement le buste vers l'avant fait davantage travailler les fessiers.
+- Gardez un mouvement fluide du début à la fin.
+common_mistakes:
+- Laisser la charge refermer brutalement les jambes.
+- Balancer le buste pour déplacer la charge.
+- Prendre une charge trop lourde pour l'amplitude complète.
+status: draft
+based_on: "dbc0e7d3"

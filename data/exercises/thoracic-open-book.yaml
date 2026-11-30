@@ -1,0 +1,33 @@
+id: thoracic-open-book
+status: proposed
+categories: [mobility]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: mobility_drill
+  mechanics: compound
+  laterality: unilateral
+  # the top arm sweeps freely
+  kinetic_chain: open
+  resistance: none
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: side_lying
+  joints: [thoracic_spine, shoulder]
+equipment:
+  - {id: none, role: primary}
+  - {id: exercise_mat, role: optional}
+  - {id: foam_roller, role: optional}   # under the top knee
+environment: [floor]
+muscles:
+  # mobility drill: the chest of the opening arm is stretched at end range
+  primary: [pectoralis_major]
+  # the obliques both turn the upper trunk and are stretched by the rotation
+  secondary: [external_oblique, internal_oblique]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

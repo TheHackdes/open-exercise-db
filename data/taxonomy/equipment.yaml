@@ -27,6 +27,9 @@
   category: free_weight
 - id: sandbag
   category: free_weight
+- id: slam_ball
+  category: free_weight
+  note: Non-bouncing weighted ball made to be thrown on the floor.
 
 # ---------------------------------------------------------------- machines
 - id: machine
@@ -172,6 +175,9 @@
   category: accessory
 - id: parallettes
   category: accessory
+- id: dowel
+  category: accessory
+  note: Light stick or PVC pipe for mobility drills and technique.
 
 # ---------------------------------------------------------------- cardio machines
 - id: treadmill

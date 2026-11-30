@@ -1,0 +1,21 @@
+name: Adducteurs à la machine
+aliases:
+- Machine à adducteurs
+- Adduction de hanche à la machine
+description: Assis dans une machine, on serre les genoux contre des appuis rembourrés. Il travaille les adducteurs, à l'intérieur
+  des cuisses.
+instructions:
+- Asseyez-vous dos contre le dossier, appuis contre l'intérieur des genoux.
+- Réglez le départ sur un écartement que vous contrôlez.
+- Rapprochez les genoux en serrant l'intérieur des cuisses.
+- Marquez un court temps d'arrêt quand les appuis se touchent.
+- Rouvrez lentement les jambes jusqu'au départ.
+tips:
+- Ne réglez pas un départ plus écarté que ce que permet votre souplesse.
+- Gardez le bassin bien posé sur le siège.
+common_mistakes:
+- Partir avec les jambes trop écartées.
+- Laisser la charge ouvrir les jambes rapidement.
+- Balancer le buste pour aider le mouvement.
+status: draft
+based_on: "6e86ee1d"

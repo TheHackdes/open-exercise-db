@@ -1,0 +1,22 @@
+name: Développé militaire
+aliases:
+- Développé militaire debout
+- Développé militaire à la barre
+- Overhead press
+description: Debout, on pousse une barre depuis l'avant des épaules jusqu'à bras tendus au-dessus de la tête. La poussée
+  verticale de référence pour les épaules et les triceps, qui demande aussi un tronc solide.
+instructions:
+- Tenez la barre sur l'avant des épaules, mains juste plus larges que les épaules, coudes légèrement devant la barre.
+- Placez les pieds à largeur de hanches et serrez les fessiers et les abdominaux.
+- Poussez la barre à la verticale en reculant légèrement la tête pour la laisser passer.
+- Une fois la barre au-dessus du front, ramenez la tête sous la barre et verrouillez les bras.
+- Redescendez la barre en contrôlant jusqu'à l'avant des épaules.
+tips:
+- En haut, la barre doit se trouver au-dessus du milieu des pieds.
+- Gardez les côtes basses pour ne pas cambrer le bas du dos.
+common_mistakes:
+- Se pencher en arrière au point de faire un développé incliné.
+- Contourner le visage en poussant la barre vers l'avant au lieu de la monter droit.
+- Fléchir les genoux pour aider la barre à monter.
+status: draft
+based_on: "b87e8e3e"

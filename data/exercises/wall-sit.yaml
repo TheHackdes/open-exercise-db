@@ -1,0 +1,32 @@
+id: wall-sit
+status: proposed
+categories: [strength, calisthenics]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: squat
+  force: static
+  # no joint moves, but hip and knee are held: classified as compound, like the plank
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [sagittal]
+  # the feet carry the weight; the back only leans on the wall
+  body_position: standing
+  joints: [hip, knee]
+equipment:
+  - {id: bodyweight, role: primary}
+environment: [wall]
+muscles:
+  primary: [quadriceps_femoris]
+  secondary: []
+  # the hip stays flexed with little load on its extensors: glutes only help hold the position
+  stabilizers: [gluteus_maximus, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,22 @@
+name: Push press
+aliases:
+- Développé poussé
+- Push press à la barre
+description: Développé au-dessus de la tête lancé par une courte flexion-extension des jambes. L'impulsion des jambes
+  met la barre en mouvement, ce qui permet des charges plus lourdes qu'un développé strict ; les bras terminent le mouvement
+  au-dessus de la tête.
+instructions:
+- Tenez la barre sur l'avant des épaules, mains juste plus larges que les épaules, pieds à largeur de hanches.
+- Fléchissez les genoux de quelques centimètres en gardant le buste droit.
+- Poussez fort sur les jambes pour les tendre et lancer la barre vers le haut.
+- Terminez la poussée avec les bras jusqu'à les verrouiller au-dessus de la tête.
+- Ramenez la barre sur les épaules en amortissant légèrement avec les genoux.
+tips:
+- La flexion est courte et verticale, ce n'est pas un squat.
+- Gardez le poids au milieu des pieds pendant la flexion.
+common_mistakes:
+- Descendre trop bas ou avancer les genoux en décollant les talons.
+- Pencher le buste vers l'avant pendant la flexion.
+- Marquer un temps d'arrêt entre l'impulsion des jambes et la poussée des bras.
+status: draft
+based_on: "1b8f3af2"

@@ -1,0 +1,30 @@
+id: bent-over-dumbbell-reverse-fly
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_horizontal_abduction
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: bent_over
+  joints: [shoulder, scapulothoracic]
+equipment:
+  - {id: dumbbell, role: primary}
+environment: []
+muscles:
+  primary: [deltoid_posterior]
+  # infraspinatus and teres minor assist horizontal abduction; mid trapezius and rhomboids retract the scapula
+  secondary: [infraspinatus, teres_minor, trapezius_middle, rhomboids]
+  # holding the hinged torso position
+  stabilizers: [erector_spinae]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,30 @@
+id: seated-cable-row
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: seated_cable_row_machine, role: primary}
+  - {id: cable_v_handle, role: secondary}
+environment: []
+muscles:
+  primary: [latissimus_dorsi, trapezius_middle, rhomboids]
+  secondary: [teres_major, deltoid_posterior, trapezius_lower, biceps_brachii, brachialis, brachioradialis]
+  stabilizers: [erector_spinae, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

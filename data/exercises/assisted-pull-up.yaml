@@ -1,0 +1,31 @@
+id: assisted-pull-up
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, assistance_weight]
+biomechanics:
+  movement_pattern: vertical_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  # knees rest on the assistance pad
+  body_position: kneeling
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: assisted_pull_up_machine, role: primary}
+environment: []
+muscles:
+  primary: [latissimus_dorsi]
+  secondary: [teres_major, biceps_brachii, brachialis, brachioradialis, trapezius_lower, trapezius_middle, rhomboids, deltoid_posterior]
+  # the pad steadies the body, so the trunk works less than in a free pull-up
+  stabilizers: [wrist_flexors]
+variant_of: pull-up
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

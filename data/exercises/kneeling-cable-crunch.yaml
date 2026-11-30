@@ -1,0 +1,32 @@
+id: kneeling-cable-crunch
+status: proposed
+categories: [core, strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: spinal_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: kneeling
+  joints: [thoracic_spine, lumbar_spine]
+equipment:
+  - {id: cable_high_pulley, role: primary}
+  - {id: cable_rope, role: secondary}
+  - {id: exercise_mat, role: optional}
+environment: []
+muscles:
+  primary: [rectus_abdominis]
+  secondary: [external_oblique, internal_oblique]
+  # the arms only hold the rope beside the head
+  stabilizers: [latissimus_dorsi, wrist_flexors]
+variant_of: crunch
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

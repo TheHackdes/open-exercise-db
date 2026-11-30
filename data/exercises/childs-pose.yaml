@@ -1,0 +1,30 @@
+id: childs-pose
+status: proposed
+categories: [stretching]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: stretch
+  # hips, knees, ankles, spine and shoulders are all positioned
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: none
+  planes: [sagittal]
+  body_position: kneeling
+  joints: [hip, knee, ankle, lumbar_spine, thoracic_spine, shoulder]
+equipment:
+  - {id: none, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  # stretch: primary = muscles being stretched (spine rounded, arms reaching forward)
+  primary: [erector_spinae, latissimus_dorsi]
+  secondary: [multifidus, gluteus_maximus]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

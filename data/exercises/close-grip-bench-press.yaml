@@ -1,0 +1,33 @@
+id: close-grip-bench-press
+status: proposed
+categories: [strength, powerlifting]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # elbows stay close to the body: shoulder flexion and elbow extension, mostly sagittal
+  planes: [sagittal]
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: bench_flat, role: secondary}
+  - {id: power_rack, role: optional}   # or a bench with uprights / safety arms
+environment: []
+muscles:
+  # the narrow grip increases elbow extension range, making the triceps a prime mover with the chest
+  primary: [triceps_brachii, pectoralis_major]
+  secondary: [deltoid_anterior]
+  stabilizers: [rotator_cuff, wrist_flexors]
+variant_of: barbell-bench-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,21 @@
+name: Développé couché à la Smith machine
+aliases:
+- Développé couché Smith
+- Développé couché à la barre guidée
+- Développé couché guidé
+description: Développé couché réalisé avec la barre fixée sur les rails verticaux d'une Smith machine. La trajectoire
+  guidée évite d'avoir à équilibrer la barre et permet de la raccrocher à tout moment.
+instructions:
+- Placez un banc plat sous la barre de sorte qu'elle descende sur le bas de la poitrine.
+- Allongez-vous, saisissez la barre un peu plus large que les épaules et serrez les omoplates.
+- Tournez la barre pour la libérer des crochets.
+- Descendez la barre en contrôlant jusqu'au bas de la poitrine.
+- Repoussez-la jusqu'à bras tendus, puis tournez-la pour la raccrocher.
+tips:
+- Réglez les butées de sécurité juste sous la hauteur de la poitrine.
+- 'Vérifiez la position du banc avant de charger : la barre ne peut pas avancer ni reculer.'
+common_mistakes:
+- Placer le banc de sorte que la barre descende sur le cou ou le haut de la poitrine.
+- Oublier de raccrocher la barre en fin de série.
+status: draft
+based_on: "cbb955ab"

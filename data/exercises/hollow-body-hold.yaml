@@ -1,0 +1,32 @@
+id: hollow-body-hold
+status: proposed
+categories: [core, calisthenics, gymnastics]
+difficulty: intermediate
+tracking: [duration]
+biomechanics:
+  movement_pattern: anti_extension
+  force: static
+  mechanics: compound
+  laterality: bilateral
+  # hands and feet are free in the air
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [isometric]
+  planes: [sagittal]
+  body_position: supine
+  joints: [lumbar_spine, hip, shoulder]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [rectus_abdominis, transversus_abdominis]
+  # the hip flexors hold the straight legs off the floor
+  secondary: [external_oblique, internal_oblique, iliopsoas, rectus_femoris]
+  stabilizers: [deltoid_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

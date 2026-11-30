@@ -1,0 +1,30 @@
+id: cable-lateral-raise
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_abduction
+  mechanics: isolation
+  laterality: unilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic]
+equipment:
+  - {id: cable_low_pulley, role: primary}
+  - {id: cable_handle, role: secondary}
+environment: []
+muscles:
+  primary: [deltoid_lateral]
+  # same movers as the dumbbell lateral raise; the cable keeps tension at the bottom
+  secondary: [deltoid_anterior, supraspinatus, trapezius_upper, serratus_anterior]
+  stabilizers: []
+variant_of: dumbbell-lateral-raise
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

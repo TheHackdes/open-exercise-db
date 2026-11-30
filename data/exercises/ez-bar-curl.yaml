@@ -1,0 +1,30 @@
+id: ez-bar-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: elbow_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [elbow]
+equipment:
+  - {id: ez_bar, role: primary}
+environment: []
+muscles:
+  # the angled grip is only partly supinated; the muscle balance stays close to the barbell curl
+  primary: [biceps_brachii, brachialis]
+  secondary: [brachioradialis]
+  stabilizers: [deltoid_anterior, wrist_flexors]
+variant_of: barbell-curl
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

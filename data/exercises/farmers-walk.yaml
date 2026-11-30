@@ -1,0 +1,32 @@
+id: farmers-walk
+status: proposed
+categories: [strongman, functional_training]
+difficulty: beginner
+tracking: [weight, distance]
+biomechanics:
+  movement_pattern: carry
+  # the load is held still in the hands while the legs walk
+  force: static
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [isometric, concentric, eccentric]
+  planes: [sagittal, frontal]
+  body_position: standing
+  joints: [wrist, shoulder, scapulothoracic, lumbar_spine, hip, knee, ankle]
+equipment:
+  # dedicated farmer's walk handles are not in the equipment taxonomy
+  - {id: dumbbell, role: primary, alternatives: [kettlebell, trap_bar]}
+environment: [open_space]
+muscles:
+  primary: [wrist_flexors, trapezius_upper]
+  # each step briefly loads one side: lateral trunk and hip stabilisers work hard
+  secondary: [quadratus_lumborum, external_oblique, internal_oblique, gluteus_medius]
+  stabilizers: [erector_spinae, transversus_abdominis, rhomboids, brachioradialis]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

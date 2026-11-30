@@ -1,0 +1,31 @@
+id: straight-arm-pulldown
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_extension
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic]
+equipment:
+  - {id: cable_high_pulley, role: primary}
+  - {id: cable_straight_bar, role: secondary, alternatives: [cable_rope]}
+environment: []
+muscles:
+  primary: [latissimus_dorsi]
+  # the long head of the triceps crosses the shoulder and helps extend it
+  secondary: [teres_major, deltoid_posterior, triceps_brachii_long_head]
+  stabilizers: [abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,20 @@
+name: Montée de corde
+aliases:
+- Grimper de corde
+- Rope climb
+- Corde lisse
+description: On grimpe à une corde suspendue jusqu'à une hauteur donnée à la force des bras, avec ou sans blocage
+  des pieds, puis on redescend en contrôlant. Un exercice de tirage exigeant pour le dos, les bras et la poigne.
+instructions:
+- Saisissez la corde haut avec les deux mains et suspendez-vous bras tendus.
+- Remontez les genoux et coincez la corde entre vos pieds pour la bloquer.
+- Poussez sur les pieds bloqués en montant les mains l'une après l'autre.
+- Recommencez jusqu'à la hauteur visée, puis redescendez main après main en contrôlant.
+tips:
+- Servez-vous le plus possible des jambes pour économiser les bras.
+- Portez des chaussettes hautes ou un pantalon pour protéger vos tibias.
+common_mistakes:
+- Se laisser glisser le long de la corde, ce qui brûle les mains.
+- Grimper uniquement à la force des bras sans en avoir le niveau.
+status: draft
+based_on: "d8cfa924"

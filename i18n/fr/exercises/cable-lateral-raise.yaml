@@ -1,0 +1,20 @@
+name: Élévation latérale à la poulie
+aliases:
+- Élévation latérale poulie basse
+- Élévations latérales à la poulie
+description: Debout à côté d'une poulie basse, on monte la poignée sur le côté avec un bras jusqu'à hauteur d'épaule.
+  Le câble maintient la tension sur le deltoïde latéral même en bas du mouvement, là où un haltère n'en donne presque
+  pas.
+instructions:
+- Réglez la poulie au plus bas et placez-vous de profil par rapport à l'appareil.
+- Prenez la poignée avec la main la plus éloignée de la machine, de sorte que le câble passe devant le corps.
+- Coude légèrement fléchi, montez le bras sur le côté jusqu'à l'horizontale environ.
+- Redescendez lentement jusqu'à ramener la main devant la hanche.
+tips:
+- Tenez-vous à la machine avec la main libre pour garder le buste immobile.
+- Montez en menant avec le coude plutôt qu'avec la main.
+common_mistakes:
+- S'éloigner de la machine en se penchant pour monter la charge.
+- Hausser l'épaule vers l'oreille.
+status: draft
+based_on: "8a5d8dc0"

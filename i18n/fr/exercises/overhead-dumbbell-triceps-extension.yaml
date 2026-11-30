@@ -1,0 +1,19 @@
+name: Extension triceps nuque à l'haltère
+aliases:
+- Extension nuque haltère
+- Extension triceps au-dessus de la tête
+- Triceps nuque
+description: Un haltère tenu à deux mains au-dessus de la tête, on le descend derrière la nuque en pliant les coudes puis
+  on le remonte. La position bras en l'air étire les triceps.
+instructions:
+- Asseyez-vous sur un banc à dossier droit, un haltère tenu à deux mains sous le disque supérieur.
+- Montez-le au-dessus de la tête, bras tendus.
+- En gardant les bras près de la tête, pliez les coudes pour descendre l'haltère derrière la nuque.
+- Tendez les coudes pour le remonter.
+tips:
+- Gainez les abdominaux pour éviter de cambrer le bas du dos.
+common_mistakes:
+- Laisser les coudes s'écarter.
+- Cambrer le bas du dos pour pousser la charge.
+status: draft
+based_on: "dd5fccec"

@@ -1,0 +1,19 @@
+name: Slam ball
+aliases:
+- Medicine ball slam
+- Lancer de médecine-ball au sol
+description: On monte une balle au-dessus de la tête puis on la projette au sol le plus fort possible. Un exercice
+  explosif pour les dorsaux et les abdominaux, très utilisé en circuit.
+instructions:
+- Placez les pieds à largeur d'épaules, la balle tenue à hauteur de la taille.
+- Montez la balle au-dessus de la tête en vous grandissant sur la pointe des pieds, bras tendus.
+- Lancez la balle au sol devant vos pieds de toutes vos forces, en fléchissant hanches et genoux.
+- Ramassez la balle dos plat et recommencez.
+tips:
+- Utilisez une balle prévue pour être lancée au sol, qui ne rebondit pas.
+- Soufflez fort au moment du lancer.
+common_mistakes:
+- Lancer seulement avec les bras, sans engager le tronc.
+- Ramasser la balle le dos rond.
+status: draft
+based_on: "e59b8071"

@@ -1,0 +1,31 @@
+id: triceps-pushdown
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: elbow_extension
+  force: push
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [elbow]
+equipment:
+  - {id: cable_high_pulley, role: primary}
+  - {id: cable_straight_bar, role: secondary, alternatives: [cable_v_handle]}
+environment: []
+muscles:
+  # with the arms at the sides all three heads work; no head is cited on its own
+  primary: [triceps_brachii]
+  secondary: []
+  stabilizers: [latissimus_dorsi, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

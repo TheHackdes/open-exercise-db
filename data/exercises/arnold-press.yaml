@@ -1,0 +1,32 @@
+id: arnold-press
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # the press is combined with a rotation of the arm (transverse) while the elbows open from front to side
+  planes: [sagittal, frontal, transverse]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_adjustable, role: secondary}
+environment: []
+muscles:
+  # the start with elbows in front adds shoulder flexion, hence the clavicular chest
+  primary: [deltoid_anterior]
+  secondary: [deltoid_lateral, triceps_brachii, pectoralis_major_clavicular, trapezius_upper, serratus_anterior]
+  stabilizers: [rotator_cuff]
+variant_of: seated-dumbbell-shoulder-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

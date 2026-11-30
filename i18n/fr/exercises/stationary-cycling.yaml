@@ -1,0 +1,20 @@
+name: Vélo d'appartement
+aliases:
+- Vélo stationnaire
+- Vélo d'intérieur
+- Home trainer
+description: On pédale sur un vélo fixe contre une résistance réglable. Un exercice cardio sans impact, porté surtout
+  par les cuisses et les fessiers.
+instructions:
+- Réglez la selle pour que le genou reste légèrement fléchi en bas du coup de pédale.
+- Asseyez-vous, mains posées légèrement sur le guidon, tronc stable.
+- Pédalez de façon fluide en poussant vers le bas dans la partie avant du cycle.
+- Ajustez la résistance et la cadence selon l'effort prévu, puis ralentissez pour récupérer.
+tips:
+- Gardez les genoux dans l'axe des pieds.
+- Augmentez la résistance plutôt que de pédaler très vite à vide.
+common_mistakes:
+- Régler la selle trop bas, ce qui charge les genoux.
+- Balancer les hanches d'un côté à l'autre sur la selle.
+status: draft
+based_on: "3dc33e9e"

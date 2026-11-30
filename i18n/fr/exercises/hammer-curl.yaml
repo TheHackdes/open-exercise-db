@@ -1,0 +1,18 @@
+name: Curl marteau
+aliases:
+- Curl marteau haltères
+- Curl prise neutre
+description: Un curl aux haltères avec les paumes face à face, pouces vers le haut. La prise neutre fait davantage travailler
+  le brachial et l'avant-bras.
+instructions:
+- Tenez-vous debout, un haltère dans chaque main, bras tendus, paumes face aux cuisses.
+- Coudes collés au corps, fléchissez-les pour monter les haltères vers les épaules.
+- Gardez les pouces vers le haut pendant tout le mouvement.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Vous pouvez alterner les bras pour vous concentrer sur un côté à la fois.
+common_mistakes:
+- Balancer les haltères avec le buste.
+- Tourner les paumes vers le haut pendant la montée.
+status: draft
+based_on: "6df58d54"

@@ -1,0 +1,29 @@
+id: doorway-chest-stretch
+status: proposed
+categories: [stretching]
+difficulty: beginner
+tracking: [duration]
+biomechanics:
+  movement_pattern: stretch
+  mechanics: isolation
+  # both forearms on the door frame
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: none
+  planes: [transverse]
+  body_position: standing
+  joints: [shoulder]
+equipment:
+  - {id: none, role: primary}
+environment: [doorway]
+muscles:
+  # stretch: primary = muscles being stretched
+  primary: [pectoralis_major]
+  secondary: [deltoid_anterior, pectoralis_minor]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

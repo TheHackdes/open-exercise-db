@@ -1,0 +1,21 @@
+name: Développé épaules à la machine
+aliases:
+- Shoulder press machine
+- Presse épaules
+- Développé militaire à la machine
+description: Assis sur une machine de développé épaules, on pousse les poignées depuis la hauteur des épaules jusqu'à
+  bras tendus au-dessus de la tête. Une poussée verticale guidée qui permet de bien charger les épaules sans devoir équilibrer
+  une charge libre.
+instructions:
+- Réglez le siège pour que les poignées partent à peu près à hauteur d'épaules.
+- Asseyez-vous, le dos contre le dossier, et saisissez les poignées.
+- Poussez les poignées vers le haut jusqu'à bras tendus.
+- Redescendez-les en contrôlant jusqu'à hauteur d'épaules.
+tips:
+- Gardez la tête et le dos contre le dossier pendant la poussée.
+common_mistakes:
+- Régler le siège si bas que les poignées partent bien en dessous des épaules.
+- Cambrer le bas du dos en le décollant du dossier.
+- Laisser les plaques de charge claquer entre les répétitions.
+status: draft
+based_on: "41b7012b"

@@ -1,0 +1,18 @@
+name: Jumping jack
+aliases:
+- Jumping jacks
+- Saut écart
+description: En sautillant légèrement et en rythme, on écarte les pieds en levant les bras au-dessus de la tête,
+  puis on les ramène. Un exercice cardio simple, souvent utilisé en échauffement.
+instructions:
+- Tenez-vous debout, pieds joints, bras le long du corps.
+- Écartez les pieds d'un saut en levant les bras sur les côtés jusqu'au-dessus de la tête.
+- Ramenez les pieds d'un saut en baissant les bras.
+- Répétez à rythme régulier en vous réceptionnant en douceur sur l'avant des pieds.
+tips:
+- Gardez les genoux légèrement fléchis à chaque réception.
+common_mistakes:
+- Retomber lourdement sur les talons.
+- Ne faire que des demi-mouvements avec les bras.
+status: draft
+based_on: "9f58ff84"

@@ -106,6 +106,11 @@ body_position:
     note: Body supported on straight arms (dips, support holds).
   - id: front_plank
   - id: side_plank
+  - id: squatting
+  - id: pike
+    note: Hips high, body in an inverted V (pike push-up).
+  - id: inverted
+    note: Upside down, e.g. handstand.
 
 joint:
   - id: shoulder
@@ -124,6 +129,7 @@ environment:
   - id: wall
   - id: overhead_anchor
   - id: door_anchor
+  - id: doorway
   - id: open_space
   - id: stairs
   - id: water

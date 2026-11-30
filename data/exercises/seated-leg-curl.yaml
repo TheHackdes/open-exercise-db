@@ -1,0 +1,30 @@
+id: seated-leg-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: knee_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [knee]
+equipment:
+  - {id: leg_curl_machine, role: primary}
+environment: []
+muscles:
+  # the flexed hip lengthens the hamstrings, which work over a longer range than lying down
+  primary: [biceps_femoris, semitendinosus, semimembranosus]
+  secondary: [gastrocnemius]
+  stabilizers: []
+variant_of: lying-leg-curl
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

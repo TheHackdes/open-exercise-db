@@ -1,0 +1,19 @@
+name: Wall ball
+aliases:
+- Lancer de médecine-ball au mur
+description: Médecine-ball tenu contre la poitrine, on descend en squat puis on lance la balle vers une cible haute
+  sur un mur en se redressant. Un exercice global de conditionnement qui associe squat et lancer.
+instructions:
+- Placez-vous face au mur à environ une longueur de bras, balle à hauteur de poitrine.
+- Descendez en squat poitrine haute jusqu'à ce que les hanches passent sous les genoux.
+- Remontez avec force et lancez la balle vers la cible dans le même mouvement.
+- Rattrapez la balle et enchaînez directement le squat suivant.
+tips:
+- Laissez les jambes faire l'essentiel du lancer.
+- Gardez les coudes sous la balle.
+common_mistakes:
+- Ne pas descendre assez bas.
+- Lancer avec les bras une fois les jambes arrêtées.
+- Se placer trop loin du mur.
+status: draft
+based_on: "9fd07a7e"

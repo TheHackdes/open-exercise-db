@@ -1,0 +1,21 @@
+name: Presse à cuisses
+aliases:
+- Presse à 45°
+- Leg press
+description: Assis dans une machine, on repousse avec les pieds une plateforme chargée. Elle travaille les quadriceps et les
+  fessiers sans charger la colonne comme un squat.
+instructions:
+- Asseyez-vous, dos et bassin bien plaqués contre le siège.
+- Placez les pieds à largeur d'épaules au milieu de la plateforme.
+- Poussez la plateforme pour libérer les poignées de sécurité.
+- Fléchissez les genoux pour ramener la plateforme vers vous, tant que le bas du dos reste collé au siège.
+- Repoussez la plateforme sans verrouiller les genoux.
+tips:
+- Gardez les genoux dans l'axe des pieds tout au long du mouvement.
+- Des pieds hauts sur la plateforme sollicitent plus les fessiers ; bas, plus les quadriceps.
+common_mistakes:
+- Descendre si bas que le bassin décolle du siège.
+- Verrouiller brutalement les genoux en haut.
+- Pousser sur les genoux avec les mains.
+status: draft
+based_on: "9e11a283"

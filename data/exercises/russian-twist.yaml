@@ -1,0 +1,33 @@
+id: russian-twist
+status: proposed
+categories: [core]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: rotation
+  # the trunk turns one way then the other
+  force: mixed
+  mechanics: isolation
+  laterality: alternating
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [transverse]
+  body_position: seated
+  joints: [thoracic_spine, lumbar_spine]
+equipment:
+  - {id: bodyweight, role: primary}
+  - {id: medicine_ball, role: optional, alternatives: [weight_plate, dumbbell]}
+  - {id: exercise_mat, role: optional}
+environment: [floor]
+muscles:
+  primary: [external_oblique, internal_oblique]
+  secondary: []
+  # they hold the leaned-back position isometrically
+  stabilizers: [rectus_abdominis, transversus_abdominis, iliopsoas]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

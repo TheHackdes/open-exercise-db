@@ -1,0 +1,31 @@
+id: hanging-knee-raise
+status: proposed
+categories: [core, calisthenics]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: hip_flexion
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: hanging
+  joints: [hip, lumbar_spine]
+equipment:
+  - {id: pull_up_bar, role: primary, alternatives: [gymnastic_rings, stall_bars]}
+environment: []
+muscles:
+  # bent knees shorten the lever: the hip flexors do the lift and the pelvis curls
+  # only if the knees are brought to the chest, so rectus abdominis is kept secondary
+  primary: [iliopsoas]
+  secondary: [rectus_femoris, rectus_abdominis, external_oblique, internal_oblique]
+  stabilizers: [wrist_flexors, latissimus_dorsi, transversus_abdominis]
+variant_of: hanging-leg-raise
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

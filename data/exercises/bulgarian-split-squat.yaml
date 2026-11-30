@@ -1,0 +1,31 @@
+id: bulgarian-split-squat
+status: proposed
+categories: [strength, functional_training]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: lunge
+  force: push
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: split_stance
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: dumbbell, role: primary, alternatives: [kettlebell]}
+  - {id: bench_flat, role: secondary}
+environment: []
+muscles:
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [adductor_magnus, soleus]
+  # gluteus medius keeps the pelvis level on one leg; forearms hold the dumbbells
+  stabilizers: [gluteus_medius, abdominals, wrist_flexors]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

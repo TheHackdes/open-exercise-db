@@ -1,0 +1,21 @@
+name: Marche du fermier
+aliases:
+- Farmer's walk
+- Farmer walk
+- Porté du fermier
+description: On marche sur une distance ou un temps donnés avec une charge lourde dans chaque main, le long du corps.
+  Un portage simple qui renforce la poigne, le haut du dos et la stabilité du tronc.
+instructions:
+- Placez-vous entre deux haltères lourds ou deux poignées et soulevez-les dos plat.
+- Tenez-vous droit, épaules basses, bras tendus le long du corps.
+- Marchez à petits pas contrôlés en regardant droit devant vous.
+- Au bout de la distance, arrêtez-vous et reposez les charges en fléchissant hanches et genoux.
+tips:
+- Serrez fort les poignées tout du long.
+- Gardez les côtes basses et ne penchez d'aucun côté.
+common_mistakes:
+- Arrondir le dos pour soulever ou reposer les charges.
+- Laisser les épaules s'enrouler vers l'avant.
+- Faire de grands pas précipités qui font balancer les charges.
+status: draft
+based_on: "a385c564"

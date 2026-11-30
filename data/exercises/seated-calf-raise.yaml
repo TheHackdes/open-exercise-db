@@ -1,0 +1,31 @@
+id: seated-calf-raise
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: ankle_plantar_flexion
+  force: push
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [ankle]
+equipment:
+  - {id: calf_raise_machine, role: primary}
+environment: []
+muscles:
+  # bent knee slackens the gastrocnemius, so the soleus does most of the work
+  primary: [soleus]
+  # gastrocnemius still contributes a little
+  secondary: [gastrocnemius]
+  stabilizers: []
+variant_of: standing-calf-raise
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

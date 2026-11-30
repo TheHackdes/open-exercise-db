@@ -1,0 +1,34 @@
+id: good-morning
+status: proposed
+categories: [strength, powerlifting]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  # knees stay slightly bent and do not move
+  joints: [hip, lumbar_spine]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: power_rack, role: optional}
+environment: []
+muscles:
+  # near-straight knees put the hamstrings under a long stretch: they are the main target here;
+  # the short head of biceps femoris does not cross the hip, so only the long head is cited
+  primary: [biceps_femoris_long_head, semitendinosus, semimembranosus]
+  # erector spinae works mostly isometrically to keep the back flat, under a long lever
+  secondary: [gluteus_maximus, erector_spinae, adductor_magnus]
+  stabilizers: [abdominals, trapezius_upper]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

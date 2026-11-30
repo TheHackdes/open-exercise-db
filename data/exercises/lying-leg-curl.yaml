@@ -1,0 +1,31 @@
+id: lying-leg-curl
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: knee_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: prone
+  joints: [knee]
+equipment:
+  - {id: leg_curl_machine, role: primary}
+environment: []
+muscles:
+  # knee flexion works both heads of biceps femoris, so the whole muscle is cited
+  primary: [biceps_femoris, semitendinosus, semimembranosus]
+  # gastrocnemius crosses the knee and assists the curl
+  secondary: [gastrocnemius]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

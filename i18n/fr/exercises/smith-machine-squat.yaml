@@ -1,0 +1,21 @@
+name: Squat à la Smith machine
+aliases:
+- Squat au Smith
+- Squat guidé
+description: Un squat avec une barre guidée par les rails verticaux d'une Smith machine. La trajectoire fixe supprime le besoin
+  d'équilibrer la barre.
+instructions:
+- Réglez la barre à hauteur d'épaules et posez-la sur le haut du dos.
+- Placez les pieds à largeur d'épaules, légèrement en avant de la barre.
+- Décrochez la barre en la faisant pivoter, puis gainez le tronc.
+- Fléchissez hanches et genoux pour descendre aussi bas que possible, dos neutre.
+- Poussez sur les pieds pour remonter, puis raccrochez la barre sur les crochets à la fin de la série.
+tips:
+- Réglez les butées de sécurité juste sous votre position la plus basse.
+- Essayez plusieurs placements de pieds pour trouver celui qui convient à vos genoux et hanches.
+common_mistakes:
+- Placer les pieds juste sous la barre, ce qui pousse les genoux très en avant.
+- Rebondir en bas du mouvement.
+- Oublier de raccrocher la barre sur les crochets.
+status: draft
+based_on: "a3bc88c4"

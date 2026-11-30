@@ -23,6 +23,8 @@ medicine_ball:
   - Medecine ball
 sandbag:
   name: Sac lesté
+slam_ball:
+  name: Slam ball
 machine:
   name: Machine
 machine_selectorized:
@@ -133,6 +135,8 @@ sled:
   name: Traîneau
 parallettes:
   name: Parallettes
+dowel:
+  name: Bâton / tube PVC
 treadmill:
   name: Tapis de course
 stationary_bike:

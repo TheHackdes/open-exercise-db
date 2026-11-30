@@ -1,0 +1,22 @@
+name: Oiseau aux haltères
+aliases:
+- Oiseau
+- Oiseau buste penché
+- Élévations latérales buste penché
+description: Buste penché en avant, on monte les haltères sur les côtés en un large arc. Un exercice d'isolation de l'arrière
+  des épaules et des muscles situés entre les omoplates.
+instructions:
+- Un haltère dans chaque main, fléchissez légèrement les genoux et basculez le buste vers l'avant jusqu'à ce qu'il soit
+  presque parallèle au sol.
+- Laissez pendre les haltères sous les épaules, paumes face à face, coudes légèrement fléchis.
+- Montez les bras sur les côtés jusqu'à ce qu'ils soient dans l'alignement du buste.
+- Redescendez-les en contrôlant.
+tips:
+- Gardez la nuque dans l'alignement du dos en regardant le sol.
+- 'Des haltères légers suffisent : le deltoïde postérieur est un petit muscle.'
+common_mistakes:
+- Arrondir le dos.
+- Redresser le buste pour donner de l'élan.
+- Tirer avec les bras pliés, ce qui en fait un rowing.
+status: draft
+based_on: "229e159f"

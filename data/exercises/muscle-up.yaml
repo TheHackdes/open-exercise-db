@@ -1,0 +1,33 @@
+id: muscle-up
+status: proposed
+categories: [calisthenics, gymnastics]
+difficulty: advanced
+tracking: [reps, added_weight]
+biomechanics:
+  # a high pull followed by a transition and a dip; classified by its pulling phase
+  movement_pattern: vertical_pull
+  force: mixed
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: hanging
+  joints: [shoulder, scapulothoracic, elbow, wrist]
+equipment:
+  - {id: pull_up_bar, role: primary, alternatives: [gymnastic_rings]}
+  - {id: dip_belt, role: optional}
+  - {id: resistance_band, role: optional}   # for assistance
+environment: []
+muscles:
+  # lats drive the pull, triceps finish the press-out above the bar
+  primary: [latissimus_dorsi, triceps_brachii]
+  secondary: [teres_major, biceps_brachii, brachialis, pectoralis_major, deltoid_anterior, trapezius_lower]
+  stabilizers: [wrist_flexors, abdominals, rotator_cuff]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,18 @@
+name: Extension des poignets aux haltères
+aliases:
+- Curl poignets inversé
+- Extension des poignets
+description: Avant-bras posés sur un banc ou sur les cuisses, paumes vers le bas, on monte un haltère en relevant le dos de
+  la main. Il travaille les extenseurs de l'avant-bras.
+instructions:
+- Asseyez-vous et posez les avant-bras sur les cuisses ou sur un banc, paumes vers le bas, poignets dans le vide.
+- Tenez un haltère léger dans chaque main et laissez les poignets descendre vers le sol.
+- Relevez le dos des mains le plus haut possible sans décoller les avant-bras.
+- Redescendez en contrôlant.
+tips:
+- Prenez un haltère bien plus léger que pour la flexion des poignets.
+common_mistakes:
+- Prendre de l'élan avec les avant-bras.
+- Choisir une charge trop lourde qui réduit l'amplitude.
+status: draft
+based_on: "b6daf64a"

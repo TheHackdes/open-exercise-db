@@ -1,0 +1,20 @@
+name: Dead bug
+aliases:
+- Insecte mort
+- Scarabée
+description: Allongé sur le dos, bras et jambes levés, on tend lentement le bras et la jambe opposés en gardant le bas
+  du dos plaqué. Un exercice contrôlé qui apprend au tronc à rester immobile quand les membres bougent.
+instructions:
+- Allongez-vous sur le dos, bras tendus vers le plafond, hanches et genoux fléchis à 90 degrés.
+- Plaquez doucement le bas du dos au sol et contractez les abdominaux.
+- Tendez lentement un bras au-dessus de la tête et la jambe opposée vers l'avant, juste au-dessus du sol.
+- Revenez au départ et recommencez avec l'autre bras et l'autre jambe.
+tips:
+- Soufflez pendant que les membres s'allongent.
+- Allez lentement ; réduisez l'amplitude si le dos se décolle.
+common_mistakes:
+- Laisser le bas du dos se creuser.
+- Bouger le bras et la jambe du même côté.
+- Enchaîner les répétitions trop vite.
+status: draft
+based_on: "b337ffd9"

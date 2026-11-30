@@ -1,0 +1,30 @@
+id: sled-push
+status: proposed
+categories: [strongman, functional_training]
+difficulty: beginner
+tracking: [weight, distance]
+biomechanics:
+  # the legs drive the body forward step by step; the arms only transmit the force to the sled
+  movement_pattern: locomotion
+  force: push
+  mechanics: compound
+  laterality: alternating
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip, knee, ankle]
+equipment:
+  - {id: sled, role: primary}
+environment: [open_space]
+muscles:
+  primary: [quadriceps_femoris, gluteus_maximus]
+  secondary: [gastrocnemius, soleus]
+  stabilizers: [abdominals, triceps_brachii, deltoid_anterior, pectoralis_major, serratus_anterior]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

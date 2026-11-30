@@ -1,0 +1,30 @@
+id: single-leg-romanian-deadlift
+status: proposed
+categories: [strength, functional_training]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: hinge
+  force: pull
+  mechanics: compound
+  laterality: unilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [hip]
+equipment:
+  - {id: dumbbell, role: primary, alternatives: [kettlebell]}
+environment: []
+muscles:
+  primary: [gluteus_maximus, biceps_femoris_long_head, semitendinosus, semimembranosus]
+  secondary: [adductor_magnus]
+  # gluteus medius keeps the pelvis square; the lighter load makes the back extensors stabilizers here
+  stabilizers: [gluteus_medius, erector_spinae, abdominals, wrist_flexors]
+variant_of: romanian-deadlift
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

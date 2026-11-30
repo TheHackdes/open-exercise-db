@@ -1,0 +1,18 @@
+name: Curl inversé
+aliases:
+- Curl pronation
+- Curl barre prise pronation
+description: Un curl à la barre en pronation, paumes vers le bas. Il oriente le travail vers le long supinateur et le brachial
+  et sollicite aussi l'avant-bras.
+instructions:
+- Tenez-vous debout, barre en pronation, mains à largeur d'épaules, bras tendus.
+- Gardez les coudes le long du corps et les poignets droits.
+- Fléchissez les coudes pour monter la barre vers les épaules.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Prenez une charge plus légère que pour un curl classique.
+common_mistakes:
+- Laisser les poignets plier sous la charge.
+- Balancer les hanches pour monter la barre.
+status: draft
+based_on: "9a92797b"
