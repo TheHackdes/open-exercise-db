@@ -93,7 +93,7 @@ def build_site(root: Path, out: Path) -> Path:
     doc = to_document(load_valid(root))
     if out.exists():
         shutil.rmtree(out)
-    shutil.copytree(root / SITE_SRC, out, ignore=shutil.ignore_patterns("tests", "*.md"))
+    shutil.copytree(root / SITE_SRC, out, ignore=shutil.ignore_patterns("tests", "*.md", "package.json"))
     (out / "data").mkdir(exist_ok=True)
     (out / "data" / "catalog.json").write_text(
         json.dumps(build_catalog(doc), ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")
