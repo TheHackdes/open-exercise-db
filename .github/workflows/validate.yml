@@ -1,0 +1,45 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # tags are needed for the id-removal check
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tooling
+        run: pip install -e ".[dev]"
+      - name: Lint the tooling
+        run: ruff check .
+      - name: Validate the data
+        # --baseline: ids published in the latest release must still exist
+        run: |
+          LAST_TAG=$(git describe --tags --abbrev=0 --match 'v*' 2>/dev/null || true)
+          if [ -n "$LAST_TAG" ]; then
+            python -m edb.validate --baseline "$LAST_TAG"
+          else
+            python -m edb.validate
+          fi
+      - name: Tests (schemas, rules, build, JSON/SQLite consistency)
+        run: pytest -q
+      - name: Catalog is up to date
+        run: python -m edb.build --check-catalog
+      - name: Build distribution files
+        run: python -m edb.build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exercise-db-preview
+          path: dist/
+          retention-days: 7

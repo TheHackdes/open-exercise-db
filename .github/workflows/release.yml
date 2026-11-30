@@ -1,0 +1,38 @@
+name: Release
+
+# Push a tag such as v0.2.0 (equal to `version` in data/dataset.yaml) to publish a release with
+# exercise-db.json, exercise-db.sqlite and SHA256SUMS attached.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - name: Tag matches data/dataset.yaml
+        run: |
+          VERSION=$(python -c "from edb import yamlio, ROOT; print(yamlio.read(ROOT/'data/dataset.yaml')['version'])")
+          test "v$VERSION" = "$GITHUB_REF_NAME" || { echo "tag $GITHUB_REF_NAME != v$VERSION"; exit 1; }
+      - name: Validate against the previous release
+        run: |
+          PREVIOUS=$(git describe --tags --abbrev=0 --match 'v*' "$GITHUB_REF_NAME^" 2>/dev/null || true)
+          if [ -n "$PREVIOUS" ]; then python -m edb.validate --baseline "$PREVIOUS"; else python -m edb.validate; fi
+      - run: pytest -q
+      - run: python -m edb.build
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/exercise-db.json dist/exercise-db.sqlite dist/SHA256SUMS \
+            --title "$GITHUB_REF_NAME" --notes "See CHANGELOG.md. Data: CC BY 4.0 — verify with: sha256sum -c SHA256SUMS"

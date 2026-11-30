@@ -1,0 +1,22 @@
+name: "Data error"
+description: "Something is wrong in an exercise: muscles, equipment, text, translation..."
+title: "[fix] "
+labels: ["data error"]
+body:
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise id
+      placeholder: "barbell-back-squat"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources supporting the correction

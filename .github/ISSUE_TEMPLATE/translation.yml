@@ -1,0 +1,30 @@
+name: "Translation"
+description: "Offer or correct the translation of exercises or labels in a language."
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language (ISO code)
+      placeholder: "de, es, it, pt-BR..."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to translate or correct?
+      description: "Exercise ids (e.g. barbell-bench-press), taxonomy labels, or the whole dataset."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed text
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: My translation is my own work and I agree to publish it under CC BY 4.0.
+          required: true

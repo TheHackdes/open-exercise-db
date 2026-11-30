@@ -1,0 +1,78 @@
+name: "New exercise"
+description: "Propose an exercise without touching any file. A maintainer (or you, later) turns it into a pull request."
+title: "[exercise] "
+labels: ["new exercise", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Fill in what you know; leave a field empty if you are unsure.
+        Use your own words: do not paste text from a website, an app or a book.
+        Prefer to open a pull request directly? See CONTRIBUTING.md (`python -m edb.new`).
+  - type: input
+    id: name_en
+    attributes:
+      label: Name in English
+      placeholder: "Cable fly"
+    validations:
+      required: true
+  - type: input
+    id: name_fr
+    attributes:
+      label: Nom en français (optional)
+      placeholder: "Écarté à la poulie"
+  - type: input
+    id: aliases
+    attributes:
+      label: Other names / synonyms
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      multiple: true
+      options: [Strength training, Powerlifting, Olympic weightlifting, Strongman, Calisthenics, Gymnastics, Kettlebell training, Functional training, Plyometrics, Core, Mobility, Stretching, Cardio, Rehabilitation (needs a reference), Other]
+    validations:
+      required: true
+  - type: textarea
+    id: equipment
+    attributes:
+      label: Equipment
+      description: "Main equipment, secondary equipment, optional equipment (see data/taxonomy/equipment.yaml)."
+      placeholder: "Main: cable station with two handles. Optional: none."
+    validations:
+      required: true
+  - type: textarea
+    id: muscles
+    attributes:
+      label: Muscles
+      description: "Primary = mainly targeted; secondary = clearly helping; stabilizers = hold a joint still."
+      placeholder: |
+        Primary: pectoralis major
+        Secondary: anterior deltoid
+        Stabilizers: rotator cuff
+    validations:
+      required: true
+  - type: textarea
+    id: instructions
+    attributes:
+      label: How to perform it (steps)
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: tips
+    attributes:
+      label: Tips and common mistakes
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (book, article, atlas)
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I wrote this myself and agree to publish it under CC BY 4.0.
+          required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/TheHackdes/open-exercise-db/blob/main/CONTRIBUTING.md
+    about: Read this first to add an exercise or a translation by pull request.

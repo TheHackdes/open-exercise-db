@@ -1,0 +1,5 @@
+# Every change needs a maintainer's review; anatomy and tooling are the sensitive parts.
+*                          @TheHackdes
+/data/taxonomy/            @TheHackdes
+/schema/                   @TheHackdes
+/tools/                    @TheHackdes

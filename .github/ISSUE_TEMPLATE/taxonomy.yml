@@ -1,0 +1,37 @@
+name: "New muscle, equipment or category"
+description: "Propose an addition to a taxonomy (muscles, equipment, categories, movement patterns...)."
+title: "[taxonomy] "
+labels: ["taxonomy"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Muscle or portion, Equipment, Category, Movement pattern, Other vocabulary]
+    validations:
+      required: true
+  - type: input
+    id: proposed_id
+    attributes:
+      label: Proposed id
+      description: "lowercase_with_underscores, in English (e.g. glute_ham_developer)"
+    validations:
+      required: true
+  - type: input
+    id: labels
+    attributes:
+      label: English and French names
+      placeholder: "Glute-ham developer / GHD (banc à ischio-jambiers)"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it needed? Which exercises would use it?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (required for anatomy)
+      description: "For a muscle or portion: an anatomy reference (Terminologia Anatomica, Gray's Anatomy...)."
