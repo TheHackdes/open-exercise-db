@@ -1,0 +1,19 @@
+# Text template — copy to i18n/en/exercises/<id>.yaml (and i18n/fr/exercises/<id>.yaml for French).
+# Write in your own words: never copy text from a website, a book or another dataset.
+# Only `name` and `status` are required in a translation; English must also give `instructions`.
+
+name: Cable fly
+aliases: [Cable chest fly, Standing cable fly]    # other common names (optional)
+description: >-
+  One or two sentences: what the exercise is and what it trains.
+instructions:                       # short imperative steps, in order
+  - Set both pulleys at shoulder height and hold one handle in each hand.
+  - Step forward, arms open, elbows slightly bent.
+  - Bring your hands together in front of your chest in a wide arc.
+  - Open your arms again under control.
+tips:
+  - Keep the same slight bend in the elbows from start to finish.
+common_mistakes:
+  - Turning the movement into a press by bending the elbows.
+status: draft                       # draft until a second person reviews it, then reviewed
+# based_on: "1a2b3c4d"              # translations only: written by `python -m edb.stamp fr <id>`

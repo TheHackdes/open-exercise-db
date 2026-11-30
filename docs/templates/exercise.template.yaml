@@ -1,0 +1,37 @@
+# Exercise template — copy to data/exercises/<id>.yaml (the file name must equal `id`).
+# Easier: run `python -m edb.new` which asks the questions and creates the three files for you.
+# Every id used below must exist in data/taxonomy/ (muscles.yaml, equipment.yaml, categories.yaml,
+# vocabularies.yaml). Texts (name, instructions...) do NOT go here: see exercise-text.template.yaml.
+
+id: cable-fly                      # english, lowercase, hyphens; permanent once published
+status: proposed                   # always "proposed" for a new contribution
+categories: [strength]             # one or more ids from categories.yaml
+difficulty: beginner               # beginner | intermediate | advanced | null
+tracking: [reps, weight]           # what an app records per set (vocabularies.yaml > tracking)
+biomechanics:
+  movement_pattern: shoulder_horizontal_adduction   # required
+  force: push                      # optional: push | pull | static | mixed
+  mechanics: isolation             # required: compound | isolation
+  laterality: bilateral            # required: bilateral | unilateral | alternating
+  kinetic_chain: open              # optional: open | closed
+  resistance: external_load        # required: external_load | bodyweight | elastic | none
+  contraction: [concentric, eccentric]   # optional
+  planes: [transverse]             # optional: sagittal | frontal | transverse
+  body_position: standing          # optional
+  joints: [shoulder]               # optional
+equipment:                         # at least one entry with role: primary
+  - {id: cable_station, role: primary}
+  - {id: cable_handle, role: secondary}
+  # - {id: bench_flat, role: optional}
+  # - {id: dip_station, role: primary, alternatives: [parallel_bars]}   # interchangeable equipment
+environment: []                    # e.g. [floor], [wall] when a space or support is needed
+muscles:                           # see docs/anatomy-classification.md
+  primary: [pectoralis_major]      # mainly targeted (at least one)
+  secondary: [deltoid_anterior]    # clearly contributing
+  stabilizers: [rotator_cuff]      # hold a joint in place; groups allowed here only
+variant_of: null                   # id of the exercise this one is a variation of
+media: []                          # reserved for future animations
+references: []                     # ids from data/references.yaml
+deprecated: null
+created: 2026-11-30                # today, YYYY-MM-DD
+modified: 2026-11-30
