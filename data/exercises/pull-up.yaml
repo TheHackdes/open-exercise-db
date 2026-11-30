@@ -1,0 +1,32 @@
+id: pull-up
+status: proposed
+categories: [calisthenics, strength]
+difficulty: intermediate
+tracking: [reps, added_weight, assistance_weight]
+biomechanics:
+  movement_pattern: vertical_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  # overhand grip: shoulder adduction in the frontal plane
+  planes: [frontal]
+  body_position: hanging
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: pull_up_bar, role: primary, alternatives: [gymnastic_rings]}
+  - {id: dip_belt, role: optional}          # to add weight
+  - {id: resistance_band, role: optional}   # for assistance
+environment: []
+muscles:
+  primary: [latissimus_dorsi]
+  secondary: [teres_major, biceps_brachii, brachialis, brachioradialis, trapezius_lower, trapezius_middle, rhomboids, deltoid_posterior]
+  stabilizers: [wrist_flexors, abdominals]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

@@ -1,0 +1,19 @@
+name: Tirage vertical à la poulie haute
+aliases:
+- Tirage vertical
+- Tirage poitrine
+- Lat pulldown
+description: Assis à un poste de poulie haute, on tire une barre large jusqu'au haut de la poitrine. Il travaille
+  les mêmes muscles que la traction, avec une charge réglable.
+instructions:
+- Réglez les cale-cuisses pour bien bloquer les jambes et saisissez la barre en pronation, plus large que les épaules.
+- Asseyez-vous bras tendus, buste légèrement incliné en arrière.
+- Tirez la barre jusqu'au haut de la poitrine en ramenant les coudes vers le bas et l'arrière.
+- Laissez remonter la barre en contrôlant jusqu'à bras tendus.
+tips:
+- Commencez chaque répétition en abaissant les omoplates.
+common_mistakes:
+- Tirer la barre derrière la nuque.
+- Balancer le buste d'avant en arrière pour déplacer la charge.
+status: draft
+based_on: "4243c067"

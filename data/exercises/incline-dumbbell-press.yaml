@@ -1,0 +1,32 @@
+id: incline-dumbbell-press
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # the incline turns part of the horizontal adduction into shoulder flexion
+  planes: [sagittal, transverse]
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: dumbbell, role: primary}
+  - {id: bench_adjustable, role: secondary}
+environment: []
+muscles:
+  # shoulder flexion component favours the clavicular head; anterior deltoid involvement rises with the incline
+  primary: [pectoralis_major_clavicular]
+  secondary: [pectoralis_major_sternocostal, deltoid_anterior, triceps_brachii]
+  stabilizers: [rotator_cuff]
+variant_of: barbell-bench-press
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

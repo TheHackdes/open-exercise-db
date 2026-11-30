@@ -1,0 +1,29 @@
+id: dumbbell-lateral-raise
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: shoulder_abduction
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: standing
+  joints: [shoulder, scapulothoracic]
+equipment:
+  - {id: dumbbell, role: primary}
+environment: []
+muscles:
+  primary: [deltoid_lateral]
+  # supraspinatus initiates abduction; upper trapezius and serratus anterior rotate the shoulder blade upward
+  secondary: [deltoid_anterior, supraspinatus, trapezius_upper, serratus_anterior]
+  stabilizers: []
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

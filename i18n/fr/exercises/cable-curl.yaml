@@ -1,0 +1,18 @@
+name: Curl à la poulie basse
+aliases:
+- Curl poulie
+- Curl biceps à la poulie
+description: Curl biceps avec une barre fixée à une poulie basse. Le câble maintient les muscles sous tension sur
+  toute l'amplitude, y compris en bas du mouvement.
+instructions:
+- Fixez une barre droite ou EZ à la poulie basse et saisissez-la paumes vers le haut, à largeur d'épaules.
+- Tenez-vous face à la machine, bras tendus, coudes le long du corps.
+- Fléchissez les coudes pour amener la barre vers la poitrine.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Reculez d'un pas pour que le câble reste devant le corps.
+common_mistakes:
+- Se pencher en arrière pour monter la charge.
+- Laisser les coudes avancer.
+status: draft
+based_on: "6d07015a"

@@ -1,0 +1,30 @@
+id: push-up
+status: proposed
+categories: [calisthenics, strength]
+difficulty: beginner
+tracking: [reps]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: bodyweight
+  contraction: [concentric, eccentric]
+  planes: [transverse, sagittal]
+  body_position: front_plank
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: bodyweight, role: primary}
+environment: [floor]
+muscles:
+  primary: [pectoralis_major]
+  # the free shoulder blades let serratus anterior work, unlike on a bench
+  secondary: [deltoid_anterior, triceps_brachii, serratus_anterior]
+  stabilizers: [abdominals, rotator_cuff]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

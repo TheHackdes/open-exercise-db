@@ -1,0 +1,33 @@
+id: barbell-bench-press
+status: proposed
+categories: [strength, powerlifting]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: horizontal_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  # horizontal adduction of the shoulder (transverse) + elbow extension; tucked elbows add shoulder flexion (sagittal)
+  planes: [transverse, sagittal]
+  body_position: supine
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: bench_flat, role: secondary}
+  - {id: power_rack, role: optional}   # or a bench with uprights / safety arms
+environment: []
+muscles:
+  # the whole pectoralis major works on a flat bench; no portion is clearly favoured
+  primary: [pectoralis_major]
+  secondary: [deltoid_anterior, triceps_brachii]
+  stabilizers: [rotator_cuff]
+variant_of: null
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30

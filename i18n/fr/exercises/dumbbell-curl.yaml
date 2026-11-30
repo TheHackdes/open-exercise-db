@@ -1,0 +1,19 @@
+name: Curl aux haltères
+aliases:
+- Curl haltères
+- Curl biceps haltères
+description: Flexion des coudes avec un haltère dans chaque main, paumes vers le haut. Un exercice d'isolation simple
+  pour le biceps et le brachial.
+instructions:
+- Tenez-vous debout, un haltère dans chaque main, bras tendus, paumes vers l'avant.
+- Coudes collés au corps, fléchissez-les pour amener les haltères vers les épaules.
+- Marquez un bref temps d'arrêt en haut.
+- Redescendez en contrôlant jusqu'à bras tendus.
+tips:
+- Vous pouvez partir paumes face aux cuisses et les tourner vers le haut pendant la montée.
+common_mistakes:
+- Balancer le buste pour monter la charge.
+- Avancer les coudes.
+- Raccourcir l'amplitude en bas du mouvement.
+status: draft
+based_on: "0c16621c"

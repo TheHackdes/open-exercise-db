@@ -1,0 +1,31 @@
+id: lat-pulldown
+status: proposed
+categories: [strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_pull
+  force: pull
+  mechanics: compound
+  laterality: bilateral
+  # the body is fixed and the bar moves: open chain, unlike the pull-up
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [frontal]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: lat_pulldown_machine, role: primary}
+  - {id: lat_bar, role: secondary}
+environment: []
+muscles:
+  primary: [latissimus_dorsi]
+  secondary: [teres_major, biceps_brachii, brachialis, brachioradialis, trapezius_lower, trapezius_middle, rhomboids, deltoid_posterior]
+  stabilizers: [wrist_flexors]
+variant_of: pull-up
+media: []
+references: []
+deprecated: null
+created: 2026-11-30
+modified: 2026-11-30
