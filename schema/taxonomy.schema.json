@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheHackdes/open-exercise-db/schema/taxonomy.schema.json",
+  "title": "Taxonomies (muscles, equipment, categories, vocabularies) and their translations",
+  "$defs": {
+    "taxId": {"type": "string", "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$", "maxLength": 64},
+    "note": {"type": "string", "minLength": 3},
+    "muscles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "level"],
+        "properties": {
+          "id": {"$ref": "#/$defs/taxId"},
+          "level": {"enum": ["region", "group", "muscle", "portion"]},
+          "parent": {"$ref": "#/$defs/taxId"},
+          "latin": {"type": "string", "description": "Terminologia Anatomica (TA2) Latin name"},
+          "model_regions": {
+            "description": "Reserved: names of the meshes/paths that represent this muscle in an anatomical model (see MEDIA_ROADMAP.md).",
+            "type": "array", "items": {"type": "string"}
+          },
+          "note": {"$ref": "#/$defs/note"}
+        }
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "category"],
+        "properties": {
+          "id": {"$ref": "#/$defs/taxId"},
+          "category": {"enum": ["none", "bodyweight", "free_weight", "machine", "cable", "elastic", "suspension", "support", "accessory", "cardio"]},
+          "parent": {"$ref": "#/$defs/taxId"},
+          "note": {"$ref": "#/$defs/note"}
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "properties": {
+          "id": {"$ref": "#/$defs/taxId"},
+          "parent": {"$ref": "#/$defs/taxId"},
+          "requires_reference": {"type": "boolean", "description": "Exercises in this category must have status: referenced"},
+          "note": {"$ref": "#/$defs/note"}
+        }
+      }
+    },
+    "vocabularies": {
+      "description": "Open vocabularies used by exercise fields: one list of ids per vocabulary.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["movement_pattern", "force", "mechanics", "laterality", "kinetic_chain", "resistance", "contraction", "plane", "body_position", "joint", "environment", "tracking"],
+      "patternProperties": {
+        "^[a-z_]+$": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id"],
+            "properties": {
+              "id": {"$ref": "#/$defs/taxId"},
+              "parent": {"$ref": "#/$defs/taxId"},
+              "note": {"$ref": "#/$defs/note"}
+            }
+          }
+        }
+      }
+    },
+    "label": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "synonyms": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "description": {"type": "string", "minLength": 1}
+      }
+    },
+    "labels": {
+      "description": "i18n/<lang>/taxonomy/{muscles,equipment,categories}.yaml: id -> label",
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/taxId"},
+      "additionalProperties": {"$ref": "#/$defs/label"}
+    },
+    "vocabulary_labels": {
+      "description": "i18n/<lang>/taxonomy/vocabularies.yaml: vocabulary -> id -> label",
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/labels"}
+    }
+  }
+}

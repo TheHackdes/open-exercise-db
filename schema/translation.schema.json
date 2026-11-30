@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheHackdes/open-exercise-db/schema/translation.schema.json",
+  "title": "Exercise translation",
+  "description": "i18n/<lang>/exercises/<id>.yaml. Only `name` is required; every other field may be missing and falls back to the reference language (en).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "status"],
+  "properties": {
+    "name": {"$ref": "#/$defs/text"},
+    "aliases": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "description": {"$ref": "#/$defs/text"},
+    "instructions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+    "tips": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "common_mistakes": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "status": {"enum": ["draft", "reviewed"]},
+    "based_on": {
+      "description": "Fingerprint of the English text this translation was written from (python -m edb.stamp). Absent in English files.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}$"
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "maxLength": 2000, "pattern": "^\\S(.*\\S)?$"}
+  }
+}

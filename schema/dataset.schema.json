@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheHackdes/open-exercise-db/schema/dataset.schema.json",
+  "title": "Dataset manifest (data/dataset.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "version", "schema_version", "license", "attribution", "reference_language", "languages"],
+  "properties": {
+    "name": {"type": "string"},
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "schema_version": {"type": "integer", "minimum": 1},
+    "license": {"type": "string"},
+    "attribution": {"type": "string"},
+    "homepage": {"type": "string", "format": "uri"},
+    "reference_language": {"type": "string", "pattern": "^[a-z]{2,3}$"},
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "required"],
+        "properties": {
+          "code": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"},
+          "required": {"type": "boolean", "description": "Every non-deprecated exercise must be translated into this language"},
+          "fallback": {"type": "string", "description": "Language to try before the reference language (e.g. fr-CA -> fr)"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheHackdes/open-exercise-db/schema/references.schema.json",
+  "title": "Bibliographic references",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "type", "citation"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"},
+      "type": {"enum": ["book", "article", "atlas", "standard", "dataset", "website"]},
+      "citation": {"type": "string", "minLength": 10},
+      "year": {"type": "integer", "minimum": 1500, "maximum": 2100},
+      "doi": {"type": "string", "pattern": "^10\\.\\d{4,9}/\\S+$"},
+      "isbn": {"type": "string", "pattern": "^[0-9X-]{10,17}$"},
+      "url": {"type": "string", "format": "uri"},
+      "license": {"type": "string"},
+      "note": {"type": "string"}
+    }
+  }
+}
