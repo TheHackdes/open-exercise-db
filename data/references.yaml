@@ -1,0 +1,26 @@
+# Bibliographic references. Cite them from exercises (`references: [id]`) or in documentation.
+# Only cite sources you have actually consulted. Never copy text from them: summarise in your own words.
+- id: fipat_ta2_2019
+  type: standard
+  citation: "Federative International Programme for Anatomical Terminology (FIPAT). Terminologia Anatomica, 2nd edition. 2019."
+  year: 2019
+  url: https://fipat.library.dal.ca/ta2/
+  note: Reference for the Latin names and the muscle/portion boundaries of data/taxonomy/muscles.yaml.
+- id: standring_grays_2020
+  type: book
+  citation: "Standring S (ed.). Gray's Anatomy: The Anatomical Basis of Clinical Practice, 42nd edition. Elsevier, 2020."
+  year: 2020
+- id: neumann_kinesiology_2017
+  type: book
+  citation: "Neumann DA. Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation, 3rd edition. Elsevier, 2017."
+  year: 2017
+- id: kendall_muscles_2005
+  type: book
+  citation: "Kendall FP, McCreary EK, Provance PG, Rodgers MM, Romani WA. Muscles: Testing and Function with Posture and Pain, 5th edition. Lippincott Williams & Wilkins, 2005."
+  year: 2005
+- id: free_exercise_db
+  type: dataset
+  citation: "yuhonas. Free Exercise DB (public domain exercise dataset), commit f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5."
+  url: https://github.com/yuhonas/free-exercise-db
+  license: Unlicense
+  note: Used only as an inventory of exercise names when choosing the initial exercises; no text or image was copied. See docs/design/SOURCES_AUDIT.md.

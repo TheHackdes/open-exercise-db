@@ -1,0 +1,217 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+movement_pattern:
+  horizontal_push:
+    name: Horizontal push
+  vertical_push:
+    name: Vertical push
+  horizontal_pull:
+    name: Horizontal pull
+  vertical_pull:
+    name: Vertical pull
+  squat:
+    name: Squat
+  hinge:
+    name: Hip hinge
+  lunge:
+    name: Lunge
+  carry:
+    name: Carry
+  triple_extension:
+    name: Triple extension
+  jump:
+    name: Jump
+  throw:
+    name: Throw
+  locomotion:
+    name: Locomotion
+  anti_extension:
+    name: Anti-extension
+  anti_rotation:
+    name: Anti-rotation
+  anti_lateral_flexion:
+    name: Anti-lateral flexion
+  spinal_flexion:
+    name: Spinal flexion
+  spinal_extension:
+    name: Spinal extension
+  spinal_lateral_flexion:
+    name: Lateral flexion
+  rotation:
+    name: Rotation
+  elbow_flexion:
+    name: Elbow flexion
+  elbow_extension:
+    name: Elbow extension
+  shoulder_flexion:
+    name: Shoulder flexion
+  shoulder_extension:
+    name: Shoulder extension
+  shoulder_abduction:
+    name: Shoulder abduction
+  shoulder_horizontal_adduction:
+    name: Horizontal adduction (fly)
+  shoulder_horizontal_abduction:
+    name: Horizontal abduction (reverse fly)
+  shoulder_external_rotation:
+    name: Shoulder external rotation
+  shoulder_internal_rotation:
+    name: Shoulder internal rotation
+  scapular_elevation:
+    name: Scapular elevation (shrug)
+  scapular_retraction:
+    name: Scapular retraction
+  hip_extension:
+    name: Hip extension
+  hip_flexion:
+    name: Hip flexion
+  hip_abduction:
+    name: Hip abduction
+  hip_adduction:
+    name: Hip adduction
+  knee_extension:
+    name: Knee extension
+  knee_flexion:
+    name: Knee flexion
+  ankle_plantar_flexion:
+    name: Plantar flexion
+  ankle_dorsiflexion:
+    name: Dorsiflexion
+  wrist_flexion:
+    name: Wrist flexion
+  wrist_extension:
+    name: Wrist extension
+  neck_flexion:
+    name: Neck flexion
+  neck_extension:
+    name: Neck extension
+  stretch:
+    name: Stretch
+  mobility_drill:
+    name: Mobility drill
+force:
+  push:
+    name: Push
+  pull:
+    name: Pull
+  static:
+    name: Static
+  mixed:
+    name: Mixed
+mechanics:
+  compound:
+    name: Compound
+  isolation:
+    name: Isolation
+laterality:
+  bilateral:
+    name: Bilateral
+  unilateral:
+    name: Unilateral
+  alternating:
+    name: Alternating
+kinetic_chain:
+  open:
+    name: Open chain
+  closed:
+    name: Closed chain
+resistance:
+  external_load:
+    name: External load
+  bodyweight:
+    name: Bodyweight
+  elastic:
+    name: Elastic
+  none:
+    name: None
+contraction:
+  concentric:
+    name: Concentric
+  eccentric:
+    name: Eccentric
+  isometric:
+    name: Isometric
+plane:
+  sagittal:
+    name: Sagittal
+  frontal:
+    name: Frontal
+  transverse:
+    name: Transverse
+body_position:
+  standing:
+    name: Standing
+  seated:
+    name: Seated
+  supine:
+    name: Lying on the back
+  prone:
+    name: Lying face down
+  side_lying:
+    name: Lying on the side
+  kneeling:
+    name: Kneeling
+  half_kneeling:
+    name: Half-kneeling
+  quadruped:
+    name: On all fours
+  bent_over:
+    name: Bent over
+  split_stance:
+    name: Split stance
+  hanging:
+    name: Hanging
+  arm_support:
+    name: Arm support
+  front_plank:
+    name: Front plank
+  side_plank:
+    name: Side plank
+joint:
+  shoulder:
+    name: Shoulder
+  scapulothoracic:
+    name: Shoulder blade
+  elbow:
+    name: Elbow
+  wrist:
+    name: Wrist
+  cervical_spine:
+    name: Neck (cervical spine)
+  thoracic_spine:
+    name: Upper back (thoracic spine)
+  lumbar_spine:
+    name: Lower back (lumbar spine)
+  hip:
+    name: Hip
+  knee:
+    name: Knee
+  ankle:
+    name: Ankle
+environment:
+  floor:
+    name: Floor space
+  wall:
+    name: Wall
+  overhead_anchor:
+    name: Overhead anchor
+  door_anchor:
+    name: Door anchor
+  open_space:
+    name: Open space
+  stairs:
+    name: Stairs
+  water:
+    name: Water
+tracking:
+  reps:
+    name: Repetitions
+  weight:
+    name: Weight
+  added_weight:
+    name: Added weight
+  assistance_weight:
+    name: Assistance
+  duration:
+    name: Duration
+  distance:
+    name: Distance

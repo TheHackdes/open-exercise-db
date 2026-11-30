@@ -1,0 +1,141 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+none:
+  name: Aucun équipement
+bodyweight:
+  name: Poids du corps
+barbell:
+  name: Barre droite
+ez_bar:
+  name: Barre EZ
+trap_bar:
+  name: Trap bar (barre hexagonale)
+  synonyms:
+  - Barre hexagonale
+dumbbell:
+  name: Haltère
+kettlebell:
+  name: Kettlebell
+weight_plate:
+  name: Disque de musculation
+medicine_ball:
+  name: Médecine-ball
+  synonyms:
+  - Medecine ball
+sandbag:
+  name: Sac lesté
+machine:
+  name: Machine
+machine_selectorized:
+  name: Machine guidée à plaques
+machine_plate_loaded:
+  name: Machine à charge libre (disques)
+machine_converging:
+  name: Machine convergente
+smith_machine:
+  name: Machine Smith
+  synonyms:
+  - Smith
+leg_press_machine:
+  name: Presse à cuisses
+hack_squat_machine:
+  name: Hack squat (machine)
+leg_extension_machine:
+  name: Machine à leg extension
+leg_curl_machine:
+  name: Machine à leg curl
+chest_press_machine:
+  name: Presse pectorale
+pec_deck_machine:
+  name: Pec deck (butterfly)
+  synonyms:
+  - Butterfly
+shoulder_press_machine:
+  name: Presse à épaules
+calf_raise_machine:
+  name: Machine à mollets
+hip_abduction_machine:
+  name: Machine à abducteurs/adducteurs
+assisted_pull_up_machine:
+  name: Machine de tractions assistées
+cable_station:
+  name: Poulie
+cable_high_pulley:
+  name: Poulie haute
+cable_low_pulley:
+  name: Poulie basse
+lat_pulldown_machine:
+  name: Poste de tirage vertical
+seated_cable_row_machine:
+  name: Poste de tirage horizontal
+cable_rope:
+  name: Corde (accessoire de poulie)
+cable_straight_bar:
+  name: Barre droite de poulie
+cable_v_handle:
+  name: Poignée triangle
+cable_handle:
+  name: Poignée simple
+lat_bar:
+  name: Barre de tirage
+resistance_band:
+  name: Élastique de résistance
+mini_band:
+  name: Mini-bande élastique
+suspension_trainer:
+  name: Sangles de suspension (TRX)
+  synonyms:
+  - TRX
+gymnastic_rings:
+  name: Anneaux
+bench_flat:
+  name: Banc plat
+bench_adjustable:
+  name: Banc inclinable
+bench_decline:
+  name: Banc décliné
+preacher_bench:
+  name: Pupitre à biceps
+hyperextension_bench:
+  name: Banc à lombaires
+power_rack:
+  name: Rack à squat
+  synonyms:
+  - Cage à squat
+pull_up_bar:
+  name: Barre de traction
+dip_station:
+  name: Station de dips
+parallel_bars:
+  name: Barres parallèles
+plyo_box:
+  name: Box de pliométrie
+stall_bars:
+  name: Espalier
+exercise_mat:
+  name: Tapis de sol
+landmine:
+  name: Landmine
+dip_belt:
+  name: Ceinture de lest
+ab_wheel:
+  name: Roue abdominale
+stability_ball:
+  name: Ballon de gym
+foam_roller:
+  name: Rouleau de massage
+jump_rope:
+  name: Corde à sauter
+battle_rope:
+  name: Corde ondulatoire
+climbing_rope:
+  name: Corde à grimper
+sled:
+  name: Traîneau
+parallettes:
+  name: Parallettes
+treadmill:
+  name: Tapis de course
+stationary_bike:
+  name: Vélo d'appartement
+rowing_machine:
+  name: Rameur

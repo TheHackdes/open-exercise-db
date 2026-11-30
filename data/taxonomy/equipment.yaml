@@ -1,0 +1,182 @@
+# Equipment taxonomy. `category` is a closed list (schema); ids are open: propose new ones by PR.
+# `parent` expresses "is a kind of" (e.g. cable_high_pulley is a kind of cable_station).
+# `none` = no equipment at all (e.g. mobility drill); `bodyweight` = the body is the resistance.
+
+# ---------------------------------------------------------------- no equipment
+- id: none
+  category: none
+- id: bodyweight
+  category: bodyweight
+
+# ---------------------------------------------------------------- free weights
+- id: barbell
+  category: free_weight
+- id: ez_bar
+  category: free_weight
+  parent: barbell
+- id: trap_bar
+  category: free_weight
+  parent: barbell
+- id: dumbbell
+  category: free_weight
+- id: kettlebell
+  category: free_weight
+- id: weight_plate
+  category: free_weight
+- id: medicine_ball
+  category: free_weight
+- id: sandbag
+  category: free_weight
+
+# ---------------------------------------------------------------- machines
+- id: machine
+  category: machine
+  note: Generic resistance machine; prefer a more specific id when one exists.
+- id: machine_selectorized
+  category: machine
+  parent: machine
+  note: Weight stack with a pin.
+- id: machine_plate_loaded
+  category: machine
+  parent: machine
+- id: machine_converging
+  category: machine
+  parent: machine
+  note: Arms move on converging/diverging paths (iso-lateral machines).
+- id: smith_machine
+  category: machine
+- id: leg_press_machine
+  category: machine
+  parent: machine
+- id: hack_squat_machine
+  category: machine
+  parent: machine
+- id: leg_extension_machine
+  category: machine
+  parent: machine
+- id: leg_curl_machine
+  category: machine
+  parent: machine
+- id: chest_press_machine
+  category: machine
+  parent: machine
+- id: pec_deck_machine
+  category: machine
+  parent: machine
+  note: Also used for reverse flyes (rear delts).
+- id: shoulder_press_machine
+  category: machine
+  parent: machine
+- id: calf_raise_machine
+  category: machine
+  parent: machine
+- id: hip_abduction_machine
+  category: machine
+  parent: machine
+  note: Usually the same machine adjusts for adduction.
+- id: assisted_pull_up_machine
+  category: machine
+  parent: machine
+
+# ---------------------------------------------------------------- cables
+- id: cable_station
+  category: cable
+  note: Any pulley station; use cable_high_pulley / cable_low_pulley when the height matters.
+- id: cable_high_pulley
+  category: cable
+  parent: cable_station
+- id: cable_low_pulley
+  category: cable
+  parent: cable_station
+- id: lat_pulldown_machine
+  category: cable
+  parent: cable_station
+  note: Seated station with thigh pads and a high pulley.
+- id: seated_cable_row_machine
+  category: cable
+  parent: cable_station
+  note: Seated station with foot plate and a low pulley.
+- id: cable_rope
+  category: accessory
+- id: cable_straight_bar
+  category: accessory
+- id: cable_v_handle
+  category: accessory
+- id: cable_handle
+  category: accessory
+  note: Single D-handle (stirrup).
+- id: lat_bar
+  category: accessory
+
+# ---------------------------------------------------------------- elastic and suspension
+- id: resistance_band
+  category: elastic
+- id: mini_band
+  category: elastic
+  parent: resistance_band
+  note: Small loop band placed around the legs.
+- id: suspension_trainer
+  category: suspension
+  note: TRX-type straps.
+- id: gymnastic_rings
+  category: suspension
+
+# ---------------------------------------------------------------- supports
+- id: bench_flat
+  category: support
+- id: bench_adjustable
+  category: support
+  note: Incline/flat (and sometimes decline) bench.
+- id: bench_decline
+  category: support
+- id: preacher_bench
+  category: support
+- id: hyperextension_bench
+  category: support
+  note: 45° or 90° back-extension bench.
+- id: power_rack
+  category: support
+  note: Rack or squat stands with safeties.
+- id: pull_up_bar
+  category: support
+- id: dip_station
+  category: support
+- id: parallel_bars
+  category: support
+- id: plyo_box
+  category: support
+- id: stall_bars
+  category: support
+- id: exercise_mat
+  category: support
+
+# ---------------------------------------------------------------- accessories
+- id: landmine
+  category: accessory
+- id: dip_belt
+  category: accessory
+  note: Belt for adding load to dips and pull-ups.
+- id: ab_wheel
+  category: accessory
+- id: stability_ball
+  category: accessory
+- id: foam_roller
+  category: accessory
+- id: jump_rope
+  category: accessory
+- id: battle_rope
+  category: accessory
+- id: climbing_rope
+  category: accessory
+- id: sled
+  category: accessory
+- id: parallettes
+  category: accessory
+
+# ---------------------------------------------------------------- cardio machines
+- id: treadmill
+  category: cardio
+- id: stationary_bike
+  category: cardio
+- id: rowing_machine
+  category: cardio

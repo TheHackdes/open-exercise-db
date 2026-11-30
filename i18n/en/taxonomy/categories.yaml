@@ -1,0 +1,29 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+strength:
+  name: Strength training
+powerlifting:
+  name: Powerlifting
+olympic_weightlifting:
+  name: Olympic weightlifting
+strongman:
+  name: Strongman
+calisthenics:
+  name: Calisthenics
+gymnastics:
+  name: Gymnastics
+kettlebell_training:
+  name: Kettlebell training
+functional_training:
+  name: Functional training
+plyometrics:
+  name: Plyometrics
+core:
+  name: Core
+mobility:
+  name: Mobility
+stretching:
+  name: Stretching
+cardio:
+  name: Cardio
+rehabilitation:
+  name: Rehabilitation

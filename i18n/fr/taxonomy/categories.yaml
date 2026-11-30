@@ -1,0 +1,29 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+strength:
+  name: Musculation
+powerlifting:
+  name: Force athlétique (powerlifting)
+olympic_weightlifting:
+  name: Haltérophilie
+strongman:
+  name: Strongman
+calisthenics:
+  name: Callisthénie / street workout
+gymnastics:
+  name: Gymnastique
+kettlebell_training:
+  name: Kettlebell
+functional_training:
+  name: Entraînement fonctionnel
+plyometrics:
+  name: Pliométrie
+core:
+  name: Gainage et sangle abdominale
+mobility:
+  name: Mobilité
+stretching:
+  name: Étirements
+cardio:
+  name: Cardio
+rehabilitation:
+  name: Rééducation

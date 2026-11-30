@@ -1,0 +1,25 @@
+# Exercise categories (disciplines / training families). An exercise lists one or more categories.
+# Equipment is NOT a category: "dumbbell exercises" are found by filtering on equipment.
+# `parent` builds sub-categories. `requires_reference: true` forces status: referenced.
+- id: strength
+  note: Resistance training for strength and hypertrophy (traditional gym training).
+- id: powerlifting
+  parent: strength
+- id: olympic_weightlifting
+- id: strongman
+  parent: strength
+- id: calisthenics
+  note: Bodyweight strength and street workout.
+- id: gymnastics
+- id: kettlebell_training
+- id: functional_training
+- id: plyometrics
+- id: core
+  note: Trunk strength and stability (planks, anti-rotation, crunch variations).
+- id: mobility
+- id: stretching
+  parent: mobility
+- id: cardio
+- id: rehabilitation
+  requires_reference: true
+  note: Only exercises whose description and classification are backed by a reference.

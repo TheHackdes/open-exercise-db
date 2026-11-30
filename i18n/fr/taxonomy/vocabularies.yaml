@@ -1,0 +1,217 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+movement_pattern:
+  horizontal_push:
+    name: Poussée horizontale
+  vertical_push:
+    name: Poussée verticale
+  horizontal_pull:
+    name: Tirage horizontal
+  vertical_pull:
+    name: Tirage vertical
+  squat:
+    name: Squat (flexion de genoux et de hanches)
+  hinge:
+    name: Charnière de hanche
+  lunge:
+    name: Fente
+  carry:
+    name: Porté
+  triple_extension:
+    name: Triple extension
+  jump:
+    name: Saut
+  throw:
+    name: Lancer
+  locomotion:
+    name: Déplacement
+  anti_extension:
+    name: Anti-extension
+  anti_rotation:
+    name: Anti-rotation
+  anti_lateral_flexion:
+    name: Anti-inclinaison latérale
+  spinal_flexion:
+    name: Flexion du tronc
+  spinal_extension:
+    name: Extension du tronc
+  spinal_lateral_flexion:
+    name: Inclinaison latérale du tronc
+  rotation:
+    name: Rotation du tronc
+  elbow_flexion:
+    name: Flexion du coude
+  elbow_extension:
+    name: Extension du coude
+  shoulder_flexion:
+    name: Flexion de l'épaule
+  shoulder_extension:
+    name: Extension de l'épaule
+  shoulder_abduction:
+    name: Abduction de l'épaule
+  shoulder_horizontal_adduction:
+    name: Adduction horizontale (écarté)
+  shoulder_horizontal_abduction:
+    name: Abduction horizontale (oiseau)
+  shoulder_external_rotation:
+    name: Rotation externe de l'épaule
+  shoulder_internal_rotation:
+    name: Rotation interne de l'épaule
+  scapular_elevation:
+    name: Élévation des épaules (haussement)
+  scapular_retraction:
+    name: Rétraction des omoplates
+  hip_extension:
+    name: Extension de hanche
+  hip_flexion:
+    name: Flexion de hanche
+  hip_abduction:
+    name: Abduction de hanche
+  hip_adduction:
+    name: Adduction de hanche
+  knee_extension:
+    name: Extension du genou
+  knee_flexion:
+    name: Flexion du genou
+  ankle_plantar_flexion:
+    name: Flexion plantaire
+  ankle_dorsiflexion:
+    name: Flexion dorsale de la cheville
+  wrist_flexion:
+    name: Flexion du poignet
+  wrist_extension:
+    name: Extension du poignet
+  neck_flexion:
+    name: Flexion du cou
+  neck_extension:
+    name: Extension du cou
+  stretch:
+    name: Étirement
+  mobility_drill:
+    name: Exercice de mobilité
+force:
+  push:
+    name: Poussée
+  pull:
+    name: Tirage
+  static:
+    name: Statique
+  mixed:
+    name: Mixte
+mechanics:
+  compound:
+    name: Polyarticulaire
+  isolation:
+    name: Isolation (monoarticulaire)
+laterality:
+  bilateral:
+    name: Bilatéral
+  unilateral:
+    name: Unilatéral
+  alternating:
+    name: Alterné
+kinetic_chain:
+  open:
+    name: Chaîne ouverte
+  closed:
+    name: Chaîne fermée
+resistance:
+  external_load:
+    name: Charge externe
+  bodyweight:
+    name: Poids du corps
+  elastic:
+    name: Élastique
+  none:
+    name: Aucune
+contraction:
+  concentric:
+    name: Concentrique
+  eccentric:
+    name: Excentrique
+  isometric:
+    name: Isométrique
+plane:
+  sagittal:
+    name: Sagittal
+  frontal:
+    name: Frontal
+  transverse:
+    name: Transversal
+body_position:
+  standing:
+    name: Debout
+  seated:
+    name: Assis
+  supine:
+    name: Allongé sur le dos
+  prone:
+    name: Allongé sur le ventre
+  side_lying:
+    name: Allongé sur le côté
+  kneeling:
+    name: À genoux
+  half_kneeling:
+    name: Un genou à terre
+  quadruped:
+    name: À quatre pattes
+  bent_over:
+    name: Buste penché
+  split_stance:
+    name: Fente (pieds décalés)
+  hanging:
+    name: Suspendu
+  arm_support:
+    name: En appui sur les bras
+  front_plank:
+    name: Planche faciale
+  side_plank:
+    name: Planche latérale
+joint:
+  shoulder:
+    name: Épaule
+  scapulothoracic:
+    name: Omoplate (scapulo-thoracique)
+  elbow:
+    name: Coude
+  wrist:
+    name: Poignet
+  cervical_spine:
+    name: Cou (rachis cervical)
+  thoracic_spine:
+    name: Haut du dos (rachis thoracique)
+  lumbar_spine:
+    name: Bas du dos (rachis lombaire)
+  hip:
+    name: Hanche
+  knee:
+    name: Genou
+  ankle:
+    name: Cheville
+environment:
+  floor:
+    name: Espace au sol
+  wall:
+    name: Mur
+  overhead_anchor:
+    name: Point d'ancrage en hauteur
+  door_anchor:
+    name: Ancrage de porte
+  open_space:
+    name: Grand espace
+  stairs:
+    name: Escalier
+  water:
+    name: Eau (piscine)
+tracking:
+  reps:
+    name: Répétitions
+  weight:
+    name: Charge
+  added_weight:
+    name: Lest
+  assistance_weight:
+    name: Assistance
+  duration:
+    name: Durée
+  distance:
+    name: Distance

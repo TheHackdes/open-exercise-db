@@ -1,0 +1,392 @@
+# Anatomical taxonomy: region > group > muscle > portion.
+# Rules: docs/anatomy-classification.md. Latin names follow Terminologia Anatomica 2 (TA2).
+# Exercises cite muscles or portions (groups are allowed for stabilizers only).
+# `model_regions` is reserved for future anatomical models (docs/design/MEDIA_ROADMAP.md).
+
+# ---------------------------------------------------------------- regions
+- id: head_neck
+  level: region
+- id: trunk
+  level: region
+- id: upper_limb
+  level: region
+  note: Includes the shoulder muscles acting on the arm (deltoid, rotator cuff).
+- id: lower_limb
+  level: region
+  note: Includes the hip muscles (gluteals, hip flexors, adductors).
+
+# ---------------------------------------------------------------- head and neck
+- id: neck
+  level: group
+  parent: head_neck
+- id: sternocleidomastoid
+  level: muscle
+  parent: neck
+  latin: Musculus sternocleidomastoideus
+- id: neck_extensors
+  level: muscle
+  parent: neck
+  note: Splenius and deep posterior neck muscles, treated as one functional unit because exercises cannot isolate them.
+
+# ---------------------------------------------------------------- trunk: chest
+- id: chest
+  level: group
+  parent: trunk
+- id: pectoralis_major
+  level: muscle
+  parent: chest
+  latin: Musculus pectoralis major
+- id: pectoralis_major_clavicular
+  level: portion
+  parent: pectoralis_major
+  latin: Pars clavicularis
+  note: Upper chest; relatively more involved in incline pressing and shoulder flexion.
+- id: pectoralis_major_sternocostal
+  level: portion
+  parent: pectoralis_major
+  latin: Pars sternocostalis
+- id: pectoralis_major_abdominal
+  level: portion
+  parent: pectoralis_major
+  latin: Pars abdominalis
+  note: Lowest fibres; kept because decline presses and dips are commonly said to bias them. Cite only when the movement clearly favours them.
+- id: pectoralis_minor
+  level: muscle
+  parent: chest
+  latin: Musculus pectoralis minor
+- id: serratus_anterior
+  level: muscle
+  parent: chest
+  latin: Musculus serratus anterior
+  note: Placed in the chest group for navigation; acts on the scapula (protraction, upward rotation).
+
+# ---------------------------------------------------------------- trunk: back
+- id: back
+  level: group
+  parent: trunk
+- id: latissimus_dorsi
+  level: muscle
+  parent: back
+  latin: Musculus latissimus dorsi
+- id: teres_major
+  level: muscle
+  parent: back
+  latin: Musculus teres major
+- id: trapezius
+  level: muscle
+  parent: back
+  latin: Musculus trapezius
+- id: trapezius_upper
+  level: portion
+  parent: trapezius
+  latin: Pars descendens
+- id: trapezius_middle
+  level: portion
+  parent: trapezius
+  latin: Pars transversa
+- id: trapezius_lower
+  level: portion
+  parent: trapezius
+  latin: Pars ascendens
+- id: rhomboids
+  level: muscle
+  parent: back
+  latin: Musculi rhomboidei (major et minor)
+  note: Rhomboid major and minor share the same action and cannot be separated by an exercise.
+- id: levator_scapulae
+  level: muscle
+  parent: back
+  latin: Musculus levator scapulae
+
+# ---------------------------------------------------------------- trunk: lower back
+- id: lower_back
+  level: group
+  parent: trunk
+- id: erector_spinae
+  level: muscle
+  parent: lower_back
+  latin: Musculus erector spinae
+  note: Iliocostalis, longissimus and spinalis are not split because no common exercise isolates them.
+- id: multifidus
+  level: muscle
+  parent: lower_back
+  latin: Musculi multifidi
+- id: quadratus_lumborum
+  level: muscle
+  parent: lower_back
+  latin: Musculus quadratus lumborum
+
+# ---------------------------------------------------------------- trunk: abdominals
+- id: abdominals
+  level: group
+  parent: trunk
+- id: rectus_abdominis
+  level: muscle
+  parent: abdominals
+  latin: Musculus rectus abdominis
+- id: external_oblique
+  level: muscle
+  parent: abdominals
+  latin: Musculus obliquus externus abdominis
+- id: internal_oblique
+  level: muscle
+  parent: abdominals
+  latin: Musculus obliquus internus abdominis
+- id: transversus_abdominis
+  level: muscle
+  parent: abdominals
+  latin: Musculus transversus abdominis
+
+# ---------------------------------------------------------------- upper limb: shoulder
+- id: shoulders
+  level: group
+  parent: upper_limb
+- id: deltoid
+  level: muscle
+  parent: shoulders
+  latin: Musculus deltoideus
+- id: deltoid_anterior
+  level: portion
+  parent: deltoid
+  latin: Pars clavicularis
+- id: deltoid_lateral
+  level: portion
+  parent: deltoid
+  latin: Pars acromialis
+- id: deltoid_posterior
+  level: portion
+  parent: deltoid
+  latin: Pars spinalis
+- id: rotator_cuff
+  level: group
+  parent: upper_limb
+  note: Cite this group as a stabilizer when the cuff stabilises the humeral head; cite a single muscle when it is a prime mover (e.g. external rotations).
+- id: supraspinatus
+  level: muscle
+  parent: rotator_cuff
+  latin: Musculus supraspinatus
+- id: infraspinatus
+  level: muscle
+  parent: rotator_cuff
+  latin: Musculus infraspinatus
+- id: teres_minor
+  level: muscle
+  parent: rotator_cuff
+  latin: Musculus teres minor
+- id: subscapularis
+  level: muscle
+  parent: rotator_cuff
+  latin: Musculus subscapularis
+
+# ---------------------------------------------------------------- upper limb: arm
+- id: upper_arm_anterior
+  level: group
+  parent: upper_limb
+  note: Elbow flexors of the arm (front of the upper arm).
+- id: biceps_brachii
+  level: muscle
+  parent: upper_arm_anterior
+  latin: Musculus biceps brachii
+- id: biceps_brachii_long_head
+  level: portion
+  parent: biceps_brachii
+  latin: Caput longum
+- id: biceps_brachii_short_head
+  level: portion
+  parent: biceps_brachii
+  latin: Caput breve
+- id: brachialis
+  level: muscle
+  parent: upper_arm_anterior
+  latin: Musculus brachialis
+- id: coracobrachialis
+  level: muscle
+  parent: upper_arm_anterior
+  latin: Musculus coracobrachialis
+- id: upper_arm_posterior
+  level: group
+  parent: upper_limb
+- id: triceps_brachii
+  level: muscle
+  parent: upper_arm_posterior
+  latin: Musculus triceps brachii
+- id: triceps_brachii_long_head
+  level: portion
+  parent: triceps_brachii
+  latin: Caput longum
+  note: Only head crossing the shoulder; relatively more stretched with the arm overhead.
+- id: triceps_brachii_lateral_head
+  level: portion
+  parent: triceps_brachii
+  latin: Caput laterale
+- id: triceps_brachii_medial_head
+  level: portion
+  parent: triceps_brachii
+  latin: Caput mediale
+
+# ---------------------------------------------------------------- upper limb: forearm
+- id: forearm
+  level: group
+  parent: upper_limb
+- id: brachioradialis
+  level: muscle
+  parent: forearm
+  latin: Musculus brachioradialis
+- id: wrist_flexors
+  level: muscle
+  parent: forearm
+  note: Anterior forearm compartment (flexor carpi radialis/ulnaris, palmaris longus, finger flexors) treated as one unit; grip work recruits it as a whole.
+- id: wrist_extensors
+  level: muscle
+  parent: forearm
+  note: Posterior forearm compartment (extensor carpi radialis/ulnaris, finger extensors) treated as one unit.
+
+# ---------------------------------------------------------------- lower limb: hip
+- id: glutes
+  level: group
+  parent: lower_limb
+- id: gluteus_maximus
+  level: muscle
+  parent: glutes
+  latin: Musculus gluteus maximus
+- id: gluteus_medius
+  level: muscle
+  parent: glutes
+  latin: Musculus gluteus medius
+- id: gluteus_minimus
+  level: muscle
+  parent: glutes
+  latin: Musculus gluteus minimus
+- id: tensor_fasciae_latae
+  level: muscle
+  parent: glutes
+  latin: Musculus tensor fasciae latae
+  note: Grouped with the gluteals because it shares hip abduction and the same innervation as gluteus medius/minimus.
+- id: hip_flexors
+  level: group
+  parent: lower_limb
+- id: iliopsoas
+  level: muscle
+  parent: hip_flexors
+  latin: Musculus iliopsoas
+- id: psoas_major
+  level: portion
+  parent: iliopsoas
+  latin: Musculus psoas major
+- id: iliacus
+  level: portion
+  parent: iliopsoas
+  latin: Musculus iliacus
+- id: adductors
+  level: group
+  parent: lower_limb
+- id: adductor_magnus
+  level: muscle
+  parent: adductors
+  latin: Musculus adductor magnus
+  note: Its posterior (ischial) part extends the hip; it is a significant contributor in squats and deadlifts.
+- id: adductor_longus
+  level: muscle
+  parent: adductors
+  latin: Musculus adductor longus
+- id: adductor_brevis
+  level: muscle
+  parent: adductors
+  latin: Musculus adductor brevis
+- id: pectineus
+  level: muscle
+  parent: adductors
+  latin: Musculus pectineus
+- id: gracilis
+  level: muscle
+  parent: adductors
+  latin: Musculus gracilis
+
+# ---------------------------------------------------------------- lower limb: thigh
+- id: thigh_anterior
+  level: group
+  parent: lower_limb
+- id: quadriceps_femoris
+  level: muscle
+  parent: thigh_anterior
+  latin: Musculus quadriceps femoris
+- id: rectus_femoris
+  level: portion
+  parent: quadriceps_femoris
+  latin: Musculus rectus femoris
+  note: Only head crossing the hip (also a hip flexor).
+- id: vastus_lateralis
+  level: portion
+  parent: quadriceps_femoris
+  latin: Musculus vastus lateralis
+- id: vastus_medialis
+  level: portion
+  parent: quadriceps_femoris
+  latin: Musculus vastus medialis
+- id: vastus_intermedius
+  level: portion
+  parent: quadriceps_femoris
+  latin: Musculus vastus intermedius
+- id: sartorius
+  level: muscle
+  parent: thigh_anterior
+  latin: Musculus sartorius
+- id: hamstrings
+  level: group
+  parent: lower_limb
+- id: biceps_femoris
+  level: muscle
+  parent: hamstrings
+  latin: Musculus biceps femoris
+- id: biceps_femoris_long_head
+  level: portion
+  parent: biceps_femoris
+  latin: Caput longum
+- id: biceps_femoris_short_head
+  level: portion
+  parent: biceps_femoris
+  latin: Caput breve
+  note: Does not cross the hip; works in knee flexion only.
+- id: semitendinosus
+  level: muscle
+  parent: hamstrings
+  latin: Musculus semitendinosus
+- id: semimembranosus
+  level: muscle
+  parent: hamstrings
+  latin: Musculus semimembranosus
+
+# ---------------------------------------------------------------- lower limb: leg
+- id: calves
+  level: group
+  parent: lower_limb
+- id: gastrocnemius
+  level: muscle
+  parent: calves
+  latin: Musculus gastrocnemius
+  note: Crosses the knee; relatively more involved with the knee straight.
+- id: gastrocnemius_medial_head
+  level: portion
+  parent: gastrocnemius
+  latin: Caput mediale
+- id: gastrocnemius_lateral_head
+  level: portion
+  parent: gastrocnemius
+  latin: Caput laterale
+- id: soleus
+  level: muscle
+  parent: calves
+  latin: Musculus soleus
+  note: Does not cross the knee; relatively more involved with the knee bent (seated calf raise).
+- id: shin
+  level: group
+  parent: lower_limb
+- id: tibialis_anterior
+  level: muscle
+  parent: shin
+  latin: Musculus tibialis anterior
+- id: fibularis_longus
+  level: muscle
+  parent: shin
+  latin: Musculus fibularis longus
+  note: Lateral compartment; grouped with the shin for navigation.

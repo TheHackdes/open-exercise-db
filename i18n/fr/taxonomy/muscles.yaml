@@ -1,0 +1,332 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+head_neck:
+  name: Tête et cou
+trunk:
+  name: Tronc
+  synonyms:
+  - Torse
+upper_limb:
+  name: Membre supérieur
+  synonyms:
+  - Haut du corps
+lower_limb:
+  name: Membre inférieur
+  synonyms:
+  - Bas du corps
+  - Jambes
+neck:
+  name: Cou
+  synonyms:
+  - Nuque
+sternocleidomastoid:
+  name: Sterno-cléido-mastoïdien
+  synonyms:
+  - SCM
+neck_extensors:
+  name: Extenseurs du cou
+  synonyms:
+  - Splénius
+chest:
+  name: Pectoraux
+  synonyms:
+  - Poitrine
+  - Pecs
+pectoralis_major:
+  name: Grand pectoral
+  synonyms:
+  - Pecs
+pectoralis_major_clavicular:
+  name: Grand pectoral, portion claviculaire
+  synonyms:
+  - Haut des pectoraux
+  - Faisceau claviculaire
+pectoralis_major_sternocostal:
+  name: Grand pectoral, portion sternocostale
+  synonyms:
+  - Milieu des pectoraux
+  - Faisceau sternal
+pectoralis_major_abdominal:
+  name: Grand pectoral, portion abdominale
+  synonyms:
+  - Bas des pectoraux
+pectoralis_minor:
+  name: Petit pectoral
+serratus_anterior:
+  name: Dentelé antérieur
+  synonyms:
+  - Grand dentelé
+back:
+  name: Dos
+latissimus_dorsi:
+  name: Grand dorsal
+  synonyms:
+  - Dorsaux
+teres_major:
+  name: Grand rond
+trapezius:
+  name: Trapèze
+  synonyms:
+  - Trapèzes
+trapezius_upper:
+  name: Trapèze, faisceau supérieur
+  synonyms:
+  - Haut des trapèzes
+  - Trapèze descendant
+trapezius_middle:
+  name: Trapèze, faisceau moyen
+  synonyms:
+  - Trapèze transverse
+trapezius_lower:
+  name: Trapèze, faisceau inférieur
+  synonyms:
+  - Trapèze ascendant
+rhomboids:
+  name: Rhomboïdes
+  synonyms:
+  - Grand et petit rhomboïdes
+levator_scapulae:
+  name: Élévateur de la scapula
+  synonyms:
+  - Angulaire de l'omoplate
+lower_back:
+  name: Bas du dos
+  synonyms:
+  - Lombaires
+erector_spinae:
+  name: Érecteurs du rachis
+  synonyms:
+  - Muscles spinaux
+  - Lombaires
+multifidus:
+  name: Multifide
+quadratus_lumborum:
+  name: Carré des lombes
+abdominals:
+  name: Abdominaux
+  synonyms:
+  - Abdos
+rectus_abdominis:
+  name: Grand droit de l'abdomen
+  synonyms:
+  - Droit de l'abdomen
+external_oblique:
+  name: Oblique externe
+  synonyms:
+  - Grand oblique
+internal_oblique:
+  name: Oblique interne
+  synonyms:
+  - Petit oblique
+transversus_abdominis:
+  name: Transverse de l'abdomen
+  synonyms:
+  - Transverse
+shoulders:
+  name: Épaules
+  synonyms:
+  - Deltoïdes
+deltoid:
+  name: Deltoïde
+deltoid_anterior:
+  name: Deltoïde antérieur
+  synonyms:
+  - Faisceau antérieur du deltoïde
+deltoid_lateral:
+  name: Deltoïde latéral
+  synonyms:
+  - Deltoïde moyen
+  - Faisceau latéral du deltoïde
+deltoid_posterior:
+  name: Deltoïde postérieur
+  synonyms:
+  - Arrière d'épaule
+  - Faisceau postérieur du deltoïde
+rotator_cuff:
+  name: Coiffe des rotateurs
+supraspinatus:
+  name: Supra-épineux
+  synonyms:
+  - Sus-épineux
+infraspinatus:
+  name: Infra-épineux
+  synonyms:
+  - Sous-épineux
+teres_minor:
+  name: Petit rond
+subscapularis:
+  name: Subscapulaire
+  synonyms:
+  - Sous-scapulaire
+upper_arm_anterior:
+  name: Avant du bras
+  synonyms:
+  - Biceps
+biceps_brachii:
+  name: Biceps brachial
+  synonyms:
+  - Biceps
+biceps_brachii_long_head:
+  name: Biceps brachial, chef long
+  synonyms:
+  - Longue portion du biceps
+biceps_brachii_short_head:
+  name: Biceps brachial, chef court
+  synonyms:
+  - Courte portion du biceps
+brachialis:
+  name: Brachial
+  synonyms:
+  - Brachial antérieur
+coracobrachialis:
+  name: Coracobrachial
+upper_arm_posterior:
+  name: Arrière du bras
+  synonyms:
+  - Triceps
+triceps_brachii:
+  name: Triceps brachial
+  synonyms:
+  - Triceps
+triceps_brachii_long_head:
+  name: Triceps brachial, chef long
+  synonyms:
+  - Longue portion du triceps
+triceps_brachii_lateral_head:
+  name: Triceps brachial, chef latéral
+  synonyms:
+  - Vaste externe du triceps
+triceps_brachii_medial_head:
+  name: Triceps brachial, chef médial
+  synonyms:
+  - Vaste interne du triceps
+forearm:
+  name: Avant-bras
+brachioradialis:
+  name: Brachioradial
+  synonyms:
+  - Long supinateur
+wrist_flexors:
+  name: Fléchisseurs du poignet et des doigts
+  synonyms:
+  - Fléchisseurs de l'avant-bras
+wrist_extensors:
+  name: Extenseurs du poignet et des doigts
+  synonyms:
+  - Extenseurs de l'avant-bras
+glutes:
+  name: Fessiers
+gluteus_maximus:
+  name: Grand fessier
+gluteus_medius:
+  name: Moyen fessier
+gluteus_minimus:
+  name: Petit fessier
+tensor_fasciae_latae:
+  name: Tenseur du fascia lata
+  synonyms:
+  - TFL
+hip_flexors:
+  name: Fléchisseurs de la hanche
+iliopsoas:
+  name: Ilio-psoas
+  synonyms:
+  - Psoas-iliaque
+psoas_major:
+  name: Grand psoas
+iliacus:
+  name: Iliaque
+adductors:
+  name: Adducteurs
+  synonyms:
+  - Intérieur de la cuisse
+adductor_magnus:
+  name: Grand adducteur
+adductor_longus:
+  name: Long adducteur
+  synonyms:
+  - Moyen adducteur
+adductor_brevis:
+  name: Court adducteur
+  synonyms:
+  - Petit adducteur
+pectineus:
+  name: Pectiné
+gracilis:
+  name: Gracile
+  synonyms:
+  - Droit interne
+thigh_anterior:
+  name: Avant de la cuisse
+  synonyms:
+  - Quadriceps
+quadriceps_femoris:
+  name: Quadriceps
+  synonyms:
+  - Quadriceps fémoral
+  - Quadri
+rectus_femoris:
+  name: Droit fémoral
+  synonyms:
+  - Droit antérieur
+vastus_lateralis:
+  name: Vaste latéral
+  synonyms:
+  - Vaste externe
+vastus_medialis:
+  name: Vaste médial
+  synonyms:
+  - Vaste interne
+vastus_intermedius:
+  name: Vaste intermédiaire
+  synonyms:
+  - Crural
+sartorius:
+  name: Sartorius
+  synonyms:
+  - Couturier
+hamstrings:
+  name: Ischio-jambiers
+  synonyms:
+  - Ischios
+biceps_femoris:
+  name: Biceps fémoral
+  synonyms:
+  - Biceps crural
+biceps_femoris_long_head:
+  name: Biceps fémoral, chef long
+biceps_femoris_short_head:
+  name: Biceps fémoral, chef court
+semitendinosus:
+  name: Semi-tendineux
+semimembranosus:
+  name: Semi-membraneux
+calves:
+  name: Mollets
+  synonyms:
+  - Triceps sural
+gastrocnemius:
+  name: Gastrocnémien
+  synonyms:
+  - Jumeaux
+gastrocnemius_medial_head:
+  name: Gastrocnémien, chef médial
+  synonyms:
+  - Jumeau interne
+gastrocnemius_lateral_head:
+  name: Gastrocnémien, chef latéral
+  synonyms:
+  - Jumeau externe
+soleus:
+  name: Soléaire
+shin:
+  name: Jambe, loge antéro-latérale
+  synonyms:
+  - Tibias
+tibialis_anterior:
+  name: Tibial antérieur
+  synonyms:
+  - Jambier antérieur
+fibularis_longus:
+  name: Long fibulaire
+  synonyms:
+  - Long péronier latéral

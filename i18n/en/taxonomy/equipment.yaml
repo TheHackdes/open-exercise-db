@@ -1,0 +1,142 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+none:
+  name: No equipment
+bodyweight:
+  name: Bodyweight
+barbell:
+  name: Barbell
+ez_bar:
+  name: EZ bar
+trap_bar:
+  name: Trap bar
+  synonyms:
+  - Hex bar
+dumbbell:
+  name: Dumbbell
+kettlebell:
+  name: Kettlebell
+weight_plate:
+  name: Weight plate
+medicine_ball:
+  name: Medicine ball
+  synonyms:
+  - Med ball
+sandbag:
+  name: Sandbag
+machine:
+  name: Machine
+machine_selectorized:
+  name: Selectorized machine
+machine_plate_loaded:
+  name: Plate-loaded machine
+machine_converging:
+  name: Converging machine
+smith_machine:
+  name: Smith machine
+  synonyms:
+  - Smith
+leg_press_machine:
+  name: Leg press
+hack_squat_machine:
+  name: Hack squat machine
+leg_extension_machine:
+  name: Leg extension machine
+leg_curl_machine:
+  name: Leg curl machine
+chest_press_machine:
+  name: Chest press machine
+pec_deck_machine:
+  name: Pec deck
+  synonyms:
+  - Butterfly machine
+shoulder_press_machine:
+  name: Shoulder press machine
+calf_raise_machine:
+  name: Calf raise machine
+hip_abduction_machine:
+  name: Hip abduction/adduction machine
+assisted_pull_up_machine:
+  name: Assisted pull-up machine
+cable_station:
+  name: Cable station
+cable_high_pulley:
+  name: High pulley
+cable_low_pulley:
+  name: Low pulley
+lat_pulldown_machine:
+  name: Lat pulldown station
+seated_cable_row_machine:
+  name: Seated cable row station
+cable_rope:
+  name: Rope attachment
+cable_straight_bar:
+  name: Straight bar attachment
+cable_v_handle:
+  name: V-handle
+cable_handle:
+  name: Single handle
+lat_bar:
+  name: Lat bar
+resistance_band:
+  name: Resistance band
+mini_band:
+  name: Mini band
+suspension_trainer:
+  name: Suspension trainer
+  synonyms:
+  - TRX
+gymnastic_rings:
+  name: Gymnastic rings
+bench_flat:
+  name: Flat bench
+bench_adjustable:
+  name: Adjustable bench
+bench_decline:
+  name: Decline bench
+preacher_bench:
+  name: Preacher bench
+hyperextension_bench:
+  name: Back extension bench
+power_rack:
+  name: Power rack
+  synonyms:
+  - Squat rack
+  - Squat stands
+pull_up_bar:
+  name: Pull-up bar
+dip_station:
+  name: Dip station
+parallel_bars:
+  name: Parallel bars
+plyo_box:
+  name: Plyo box
+stall_bars:
+  name: Stall bars
+exercise_mat:
+  name: Exercise mat
+landmine:
+  name: Landmine
+dip_belt:
+  name: Dip belt
+ab_wheel:
+  name: Ab wheel
+stability_ball:
+  name: Stability ball
+foam_roller:
+  name: Foam roller
+jump_rope:
+  name: Jump rope
+battle_rope:
+  name: Battle rope
+climbing_rope:
+  name: Climbing rope
+sled:
+  name: Sled
+parallettes:
+  name: Parallettes
+treadmill:
+  name: Treadmill
+stationary_bike:
+  name: Stationary bike
+rowing_machine:
+  name: Rowing machine

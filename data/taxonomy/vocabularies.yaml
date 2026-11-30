@@ -1,0 +1,139 @@
+# Open vocabularies used by exercise fields. Add a value by PR (with its en + fr labels).
+# Field -> vocabulary: biomechanics.movement_pattern -> movement_pattern, biomechanics.planes -> plane,
+# biomechanics.joints -> joint, environment -> environment, tracking -> tracking; others share their name.
+
+movement_pattern:
+  # multi-joint patterns
+  - id: horizontal_push
+  - id: vertical_push
+  - id: horizontal_pull
+  - id: vertical_pull
+  - id: squat
+  - id: hinge
+  - id: lunge
+  - id: carry
+  - id: triple_extension
+    note: Explosive hip/knee/ankle extension (Olympic lifts, jumps).
+  - id: jump
+  - id: throw
+  - id: locomotion
+  # trunk
+  - id: anti_extension
+  - id: anti_rotation
+  - id: anti_lateral_flexion
+  - id: spinal_flexion
+  - id: spinal_extension
+  - id: spinal_lateral_flexion
+  - id: rotation
+  # single-joint patterns
+  - id: elbow_flexion
+  - id: elbow_extension
+  - id: shoulder_flexion
+  - id: shoulder_extension
+  - id: shoulder_abduction
+  - id: shoulder_horizontal_adduction
+  - id: shoulder_horizontal_abduction
+  - id: shoulder_external_rotation
+  - id: shoulder_internal_rotation
+  - id: scapular_elevation
+  - id: scapular_retraction
+  - id: hip_extension
+  - id: hip_flexion
+  - id: hip_abduction
+  - id: hip_adduction
+  - id: knee_extension
+  - id: knee_flexion
+  - id: ankle_plantar_flexion
+  - id: ankle_dorsiflexion
+  - id: wrist_flexion
+  - id: wrist_extension
+  - id: neck_flexion
+  - id: neck_extension
+  # mobility
+  - id: stretch
+  - id: mobility_drill
+
+force:
+  - id: push
+  - id: pull
+  - id: static
+  - id: mixed
+
+mechanics:
+  - id: compound
+  - id: isolation
+
+laterality:
+  - id: bilateral
+  - id: unilateral
+  - id: alternating
+
+kinetic_chain:
+  - id: open
+    note: The distal segment (hand/foot) moves freely (e.g. leg extension, bench press).
+  - id: closed
+    note: The distal segment is fixed against the ground or a bar (e.g. squat, pull-up, push-up).
+
+resistance:
+  - id: external_load
+  - id: bodyweight
+  - id: elastic
+  - id: none
+
+contraction:
+  - id: concentric
+  - id: eccentric
+  - id: isometric
+
+plane:
+  - id: sagittal
+  - id: frontal
+  - id: transverse
+
+body_position:
+  - id: standing
+  - id: seated
+  - id: supine
+  - id: prone
+  - id: side_lying
+  - id: kneeling
+  - id: half_kneeling
+  - id: quadruped
+  - id: bent_over
+  - id: split_stance
+  - id: hanging
+  - id: arm_support
+    note: Body supported on straight arms (dips, support holds).
+  - id: front_plank
+  - id: side_plank
+
+joint:
+  - id: shoulder
+  - id: scapulothoracic
+  - id: elbow
+  - id: wrist
+  - id: cervical_spine
+  - id: thoracic_spine
+  - id: lumbar_spine
+  - id: hip
+  - id: knee
+  - id: ankle
+
+environment:
+  - id: floor
+  - id: wall
+  - id: overhead_anchor
+  - id: door_anchor
+  - id: open_space
+  - id: stairs
+  - id: water
+
+tracking:
+  - id: reps
+  - id: weight
+  - id: added_weight
+    note: Load added to the body (belt, vest) for bodyweight exercises.
+  - id: assistance_weight
+    note: Assistance (band, machine counterweight) subtracted from bodyweight.
+  - id: duration
+  - id: distance

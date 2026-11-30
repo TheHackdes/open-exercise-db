@@ -1,0 +1,14 @@
+# Dataset manifest. `version` follows SemVer (see docs/design/ARCHITECTURE.md § Versioning);
+# `schema_version` changes only when the shape of the distributed files changes.
+name: Open Exercise DB
+version: 0.1.0
+schema_version: 1
+license: CC-BY-4.0
+attribution: "Open Exercise DB contributors (https://github.com/TheHackdes/open-exercise-db), CC BY 4.0"
+homepage: https://github.com/TheHackdes/open-exercise-db
+reference_language: en
+languages:
+  - code: en
+    required: true
+  - code: fr
+    required: true

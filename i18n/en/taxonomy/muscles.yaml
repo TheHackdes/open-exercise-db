@@ -1,0 +1,284 @@
+# Labels of data/taxonomy/ ids in this language. Keys are ids; never rename a key.
+head_neck:
+  name: Head and neck
+trunk:
+  name: Trunk
+  synonyms:
+  - Torso
+upper_limb:
+  name: Upper limb
+  synonyms:
+  - Upper body
+lower_limb:
+  name: Lower limb
+  synonyms:
+  - Lower body
+  - Legs
+neck:
+  name: Neck
+sternocleidomastoid:
+  name: Sternocleidomastoid
+  synonyms:
+  - SCM
+neck_extensors:
+  name: Neck extensors
+  synonyms:
+  - Splenius
+chest:
+  name: Chest
+  synonyms:
+  - Pecs
+pectoralis_major:
+  name: Pectoralis major
+  synonyms:
+  - Pecs
+pectoralis_major_clavicular:
+  name: Pectoralis major, clavicular head
+  synonyms:
+  - Upper chest
+  - Clavicular pec
+pectoralis_major_sternocostal:
+  name: Pectoralis major, sternocostal head
+  synonyms:
+  - Mid chest
+  - Sternal pec
+pectoralis_major_abdominal:
+  name: Pectoralis major, abdominal part
+  synonyms:
+  - Lower chest
+pectoralis_minor:
+  name: Pectoralis minor
+serratus_anterior:
+  name: Serratus anterior
+  synonyms:
+  - Boxer's muscle
+back:
+  name: Back
+latissimus_dorsi:
+  name: Latissimus dorsi
+  synonyms:
+  - Lats
+teres_major:
+  name: Teres major
+trapezius:
+  name: Trapezius
+  synonyms:
+  - Traps
+trapezius_upper:
+  name: Trapezius, upper part
+  synonyms:
+  - Upper traps
+trapezius_middle:
+  name: Trapezius, middle part
+  synonyms:
+  - Middle traps
+trapezius_lower:
+  name: Trapezius, lower part
+  synonyms:
+  - Lower traps
+rhomboids:
+  name: Rhomboids
+  synonyms:
+  - Rhomboid major and minor
+levator_scapulae:
+  name: Levator scapulae
+lower_back:
+  name: Lower back
+  synonyms:
+  - Lumbar muscles
+erector_spinae:
+  name: Erector spinae
+  synonyms:
+  - Spinal erectors
+multifidus:
+  name: Multifidus
+quadratus_lumborum:
+  name: Quadratus lumborum
+  synonyms:
+  - QL
+abdominals:
+  name: Abdominals
+  synonyms:
+  - Abs
+rectus_abdominis:
+  name: Rectus abdominis
+  synonyms:
+  - Six-pack
+external_oblique:
+  name: External oblique
+  synonyms:
+  - Obliques
+internal_oblique:
+  name: Internal oblique
+transversus_abdominis:
+  name: Transversus abdominis
+  synonyms:
+  - TVA
+shoulders:
+  name: Shoulders
+  synonyms:
+  - Delts
+deltoid:
+  name: Deltoid
+  synonyms:
+  - Delts
+deltoid_anterior:
+  name: Anterior deltoid
+  synonyms:
+  - Front delt
+deltoid_lateral:
+  name: Lateral deltoid
+  synonyms:
+  - Side delt
+  - Middle deltoid
+deltoid_posterior:
+  name: Posterior deltoid
+  synonyms:
+  - Rear delt
+rotator_cuff:
+  name: Rotator cuff
+supraspinatus:
+  name: Supraspinatus
+infraspinatus:
+  name: Infraspinatus
+teres_minor:
+  name: Teres minor
+subscapularis:
+  name: Subscapularis
+upper_arm_anterior:
+  name: Front of upper arm
+  synonyms:
+  - Biceps
+biceps_brachii:
+  name: Biceps brachii
+  synonyms:
+  - Biceps
+biceps_brachii_long_head:
+  name: Biceps brachii, long head
+biceps_brachii_short_head:
+  name: Biceps brachii, short head
+brachialis:
+  name: Brachialis
+coracobrachialis:
+  name: Coracobrachialis
+upper_arm_posterior:
+  name: Back of upper arm
+  synonyms:
+  - Triceps
+triceps_brachii:
+  name: Triceps brachii
+  synonyms:
+  - Triceps
+triceps_brachii_long_head:
+  name: Triceps brachii, long head
+triceps_brachii_lateral_head:
+  name: Triceps brachii, lateral head
+triceps_brachii_medial_head:
+  name: Triceps brachii, medial head
+forearm:
+  name: Forearm
+brachioradialis:
+  name: Brachioradialis
+wrist_flexors:
+  name: Wrist and finger flexors
+  synonyms:
+  - Forearm flexors
+wrist_extensors:
+  name: Wrist and finger extensors
+  synonyms:
+  - Forearm extensors
+glutes:
+  name: Glutes
+  synonyms:
+  - Gluteals
+gluteus_maximus:
+  name: Gluteus maximus
+gluteus_medius:
+  name: Gluteus medius
+gluteus_minimus:
+  name: Gluteus minimus
+tensor_fasciae_latae:
+  name: Tensor fasciae latae
+  synonyms:
+  - TFL
+hip_flexors:
+  name: Hip flexors
+iliopsoas:
+  name: Iliopsoas
+  synonyms:
+  - Psoas
+psoas_major:
+  name: Psoas major
+iliacus:
+  name: Iliacus
+adductors:
+  name: Adductors
+  synonyms:
+  - Inner thigh
+adductor_magnus:
+  name: Adductor magnus
+adductor_longus:
+  name: Adductor longus
+adductor_brevis:
+  name: Adductor brevis
+pectineus:
+  name: Pectineus
+gracilis:
+  name: Gracilis
+thigh_anterior:
+  name: Front of thigh
+  synonyms:
+  - Quads
+quadriceps_femoris:
+  name: Quadriceps
+  synonyms:
+  - Quads
+  - Quadriceps femoris
+rectus_femoris:
+  name: Rectus femoris
+vastus_lateralis:
+  name: Vastus lateralis
+vastus_medialis:
+  name: Vastus medialis
+  synonyms:
+  - VMO
+vastus_intermedius:
+  name: Vastus intermedius
+sartorius:
+  name: Sartorius
+hamstrings:
+  name: Hamstrings
+  synonyms:
+  - Hams
+biceps_femoris:
+  name: Biceps femoris
+biceps_femoris_long_head:
+  name: Biceps femoris, long head
+biceps_femoris_short_head:
+  name: Biceps femoris, short head
+semitendinosus:
+  name: Semitendinosus
+semimembranosus:
+  name: Semimembranosus
+calves:
+  name: Calves
+  synonyms:
+  - Triceps surae
+gastrocnemius:
+  name: Gastrocnemius
+gastrocnemius_medial_head:
+  name: Gastrocnemius, medial head
+gastrocnemius_lateral_head:
+  name: Gastrocnemius, lateral head
+soleus:
+  name: Soleus
+shin:
+  name: Shin
+  synonyms:
+  - Front of the lower leg
+tibialis_anterior:
+  name: Tibialis anterior
+fibularis_longus:
+  name: Fibularis longus
+  synonyms:
+  - Peroneus longus
