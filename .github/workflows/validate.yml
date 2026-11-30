@@ -40,11 +40,11 @@ jobs:
         run: python -m edb.build
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
       - name: Explorer site builds and its tests pass
         run: |
           python -m edb.site
-          node --test site/tests/
+          node --test site/tests/*.test.js
       - uses: actions/upload-artifact@v4
         with:
           name: exercise-db-preview

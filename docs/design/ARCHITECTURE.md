@@ -111,7 +111,7 @@ build ; recherche plein texte **MiniSearch** (MIT, copiée dans `site/vendor/`) 
 accents, sur les noms, synonymes, muscles et matériel des deux langues. Polices auto-hébergées (OFL), aucun CDN ni
 traceur (vérifié par `tests/test_site.py`). Filtres et fiche ouverte dans l'URL (`#m=chest&t=machine&ex=dip`),
 donc partageables. Déploiement par GitHub Actions (`pages.yml`) à chaque push sur `main` ; la CI des PR construit
-le site et lance `node --test site/tests/`.
+le site et lance `node --test site/tests/*.test.js`.
 
 ## 8. Choix écartés (et pourquoi)
 

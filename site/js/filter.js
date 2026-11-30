@@ -1,4 +1,4 @@
-// Faceted filtering. Pure functions: no DOM, tested with `node --test site/tests/`.
+// Faceted filtering. Pure functions: no DOM, tested with `node --test site/tests/*.test.js`.
 
 export const emptyFilters = () => ({
   muscles: [],

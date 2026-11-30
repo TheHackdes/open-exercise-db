@@ -1,5 +1,5 @@
 {
   "private": true,
   "type": "module",
-  "description": "Static explorer for Open Exercise DB (no build step). Tests: node --test site/tests/"
+  "description": "Static explorer for Open Exercise DB (no build step). Tests: node --test site/tests/*.test.js"
 }

@@ -27,7 +27,7 @@ jobs:
           cache: pip
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
       - name: Install tooling
         run: pip install -e ".[dev]"
       - name: Validate the data
@@ -35,7 +35,7 @@ jobs:
       - name: Build the site
         run: python -m edb.site
       - name: Site tests (filters, search, URL state)
-        run: node --test site/tests/
+        run: node --test site/tests/*.test.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
