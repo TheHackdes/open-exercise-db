@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Open Exercise DB"
+type: dataset
+authors:
+  - alias: TheHackdes
+  - name: "Open Exercise DB contributors"
+repository-code: "https://github.com/TheHackdes/open-exercise-db"
+license: CC-BY-4.0
+version: 0.1.0
+keywords: [exercise, fitness, strength training, anatomy, dataset, open data]
