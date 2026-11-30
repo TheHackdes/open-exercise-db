@@ -273,7 +273,8 @@ function row(e) {
   return h("li", { class: "row" }, h("a", { href, "aria-current": state.open === e.id ? "true" : null, dataset: { id: e.id } },
     h("span", { class: "row__name" }, nameOf(e), alias && alias !== nameOf(e) ? h("span", { class: "row__alias" }, alias) : null),
     h("span", { class: "row__sub" }, h("b", {}, primary.join(" · ")), mainEq.length ? h("span", { class: "row__eq" }, ` — ${mainEq.join(", ")}`) : null),
-    h("span", { class: "row__meta" }, statusTag(e), h("span", { class: "tag" }, label("categories", e.categories[0])), levelBars(e.difficulty))));
+    h("span", { class: "row__meta" }, e.media?.length ? h("span", { class: "tag tag--anim" }, `▶ ${t("animated")}`) : null,
+      statusTag(e), h("span", { class: "tag" }, label("categories", e.categories[0])), levelBars(e.difficulty))));
 }
 
 function emptyState() {
@@ -319,6 +320,48 @@ function muscleLink(id, role) {
 function exerciseLink(id) {
   const e = byId.get(id);
   return e ? h("a", { class: "ghost-btn", href: serializeHash({ ...state, open: id }) }, nameOf(e)) : null;
+}
+
+const reduceMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function mediaBlock(e) {
+  const list = (e.media ?? []).filter((m) => m.kind === "animation" || m.kind === "video");
+  if (!list.length) return null;
+  let current = list.find((m) => m.main) ?? list[0];
+  const video = h("video", {
+    class: "anim__video", loop: true, muted: true, playsinline: true, preload: "metadata",
+    width: "720", height: "720", "aria-label": `${t("animation")} — ${nameOf(e)}`,
+  });
+  video.muted = true;
+  const toggle = h("button", { type: "button", class: "anim__play", "aria-label": t("pause") });
+  const sync = () => {
+    toggle.textContent = video.paused ? "▶" : "❚❚";
+    toggle.setAttribute("aria-label", video.paused ? t("play") : t("pause"));
+  };
+  video.addEventListener("play", sync);
+  video.addEventListener("pause", sync);
+  toggle.addEventListener("click", () => (video.paused ? video.play() : video.pause()));
+  const load = (m) => {
+    current = m;
+    video.poster = m.poster ?? "";
+    // WebM keeps the transparency; MP4 is the universal fallback (same background colour as the frame)
+    const sources = [...(m.alternates ?? []).filter((p) => p.endsWith(".webm")), m.path].map((src) =>
+      h("source", { src, type: src.endsWith(".webm") ? "video/webm" : "video/mp4" }));
+    video.replaceChildren(...sources);
+    video.load();
+    if (!reduceMotion()) video.play().catch(() => {});
+    sync();
+    for (const b of views?.querySelectorAll("button") ?? []) b.setAttribute("aria-pressed", String(b.dataset.id === m.id));
+  };
+  const views = list.length > 1 ? h("div", { class: "seg anim__views", role: "group", "aria-label": t("view") },
+    list.map((m) => h("button", { type: "button", dataset: { id: m.id }, onclick: () => load(m) }, t(`angle_${m.angle ?? "other"}`)))) : null;
+  const legend = h("ul", { class: "anim__legend" }, ROLES.filter((r) => e.muscles[r]?.length).map((r) =>
+    h("li", { class: `dot dot--${r}` }, t(r))));
+  load(current);
+  return h("figure", { class: "anim" },
+    h("div", { class: "anim__stage" }, video, toggle),
+    h("figcaption", { class: "anim__bar" }, legend, views),
+    h("p", { class: "anim__note" }, t("animationNote"), " ", current.license ? `· ${current.license}` : ""));
 }
 
 function section(title, ...content) {
@@ -370,6 +413,7 @@ function detailContent(e) {
       isFallback(e) ? h("p", { class: "callout" }, t("untranslated")) : null,
       e.deprecated ? h("p", { class: "callout callout--warn" }, `${t("deprecated")} (${e.deprecated.since}). `,
         e.deprecated.replaced_by ? [t("replacedBy"), " ", exerciseLink(e.deprecated.replaced_by)] : null) : null,
+      mediaBlock(e),
       text(e, "description") ? h("p", { class: "detail__desc" }, text(e, "description")) : null,
       section(t("muscles"), h("div", { class: "muscles" }, ROLES.filter((r) => e.muscles[r]?.length).map((r) =>
         h("div", { class: "muscles__row" }, h("span", { class: "muscles__role" }, t(r)),

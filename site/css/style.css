@@ -34,6 +34,10 @@
   --scrim: rgb(20 21 16 / 0.45);
   --shadow: 0 18px 50px rgb(27 29 23 / 0.18);
 
+  --m-primary: #e0412f;       /* same colours as animation/style.yaml */
+  --m-secondary: #f08a3c;
+  --m-stabilizers: #f2c94c;
+  --render-bg: #f5f3ec;
   --radius: 6px;
   --radius-pill: 999px;
   --top-h: 64px;
@@ -289,6 +293,27 @@ details.more[open] > summary::before { content: "−"; }
 }
 .m:hover { text-decoration: underline; }
 .m--primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 600; }
+.m::before, .dot::before {
+  content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px;
+  vertical-align: 0; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.18);
+}
+.m--primary::before, .dot--primary::before { background: var(--m-primary); }
+.m--secondary::before, .dot--secondary::before { background: var(--m-secondary); }
+.m--stabilizers::before, .dot--stabilizers::before { background: var(--m-stabilizers); }
+
+/* animation: the frame keeps the render background in both themes so WebM and MP4 look identical */
+.anim { margin: 22px 0 0; }
+.anim__stage { position: relative; background: var(--render-bg); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+.anim__video { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.anim__play {
+  position: absolute; right: 10px; bottom: 10px; width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+  border: 0; background: rgb(27 29 23 / 0.72); color: #fff; font-size: 13px; line-height: 1;
+}
+.anim__play:hover { background: rgb(27 29 23 / 0.9); }
+.anim__bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; margin-top: 10px; }
+.anim__legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--ink-2); }
+.anim__note { margin-top: 6px; font-size: 12px; color: var(--muted); }
+.tag--anim { background: var(--ink); color: var(--bg); }
 .m--secondary { background: var(--accent-soft); border-color: var(--accent-soft); }
 .m--stabilizers { border: 1.5px dashed var(--line-strong); color: var(--ink-2); }
 

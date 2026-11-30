@@ -77,6 +77,13 @@ docs/                     documents de conception, catalogue, modèles
 media/                    réservé aux futures animations (licences séparées)
 ```
 
+## Animations
+
+Les exercices peuvent avoir une courte animation en boucle, **générée par code** (même mannequin et même matériel
+partout), avec les muscles sollicités colorés sur le corps : voir [animation/README.md](animation/README.md). Les
+fichiers sont dans `media/`, leurs métadonnées dans le champ `media` (JSON) et la table `media` (SQLite). Premier
+exercice animé : le développé couché à la barre.
+
 ## Site de consultation
 
 [https://thehackdes.github.io/open-exercise-db/](https://thehackdes.github.io/open-exercise-db/#lang=fr) est un site statique généré à partir des mêmes données que les fichiers de release et

@@ -1,0 +1,26 @@
+# Barbell bench press: lying on a flat bench, the bar goes from lockout above the shoulders to the lower chest.
+# Lists are the RIGHT side (-X); the left side is mirrored. hands = wrists (IK targets), elbows/knees = IK poles
+# in armature space (they follow the body). Pelvis rot [-90, 0, 0] = lying on the back, head towards +Y.
+exercise: barbell-bench-press
+duration_s: 3.0
+views: [three_quarter, top]
+view_dirs:                              # plates hide every lateral view of the chest: look from above instead
+  three_quarter: [0.55, -0.7, 0.75]     # from the feet side
+  top: [-0.35, 0.6, 1.0]                # from above the head
+props:
+  - {id: bench, type: bench_flat, attach: {at: [0, 0.12, 0]}}
+  - {id: bar, type: barbell, attach: {grip_mid: true, offset: [0, 0, 0.045]}}
+keys:
+  - t: 0                                  # lockout, bar above the shoulders
+    pelvis: {loc: [0, -0.15, 0.555], rot: [-90, 0, 0]}
+    spine: [-6, 0, 0]                     # slight arch
+    hands: [-0.28, 0.31, 1.04]
+    feet: [-0.27, -0.66, 0.10]
+    elbows: [-0.65, 0.35, 0.45]
+    knees: [-0.30, -0.65, -0.35]
+  - t: 0.12
+    hands: [-0.28, 0.31, 1.04]
+  - t: 0.55                               # bar on the lower chest (slow lowering)
+    hands: [-0.28, 0.20, 0.645]
+  - t: 0.62
+    hands: [-0.28, 0.20, 0.645]

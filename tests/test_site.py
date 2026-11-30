@@ -51,3 +51,15 @@ def test_site_is_self_contained(tmp_path):
         assert not re.search(r"""(src|href)=["']https?://(?!github\.com/TheHackdes)""", text), page
         assert not re.search(r"""(import\s.*from\s|url\()\s*["']?https?://""", text), page
     json.loads((tmp_path / "data/catalog.json").read_text(encoding="utf-8"))
+
+
+def test_media_are_published_with_the_site(tmp_path, document):
+    build_site(ROOT, tmp_path)
+    for ex in document["exercises"]:
+        for m in ex.get("media", []):
+            for rel in [m["path"], *m.get("alternates", []), m.get("poster")]:
+                if rel:
+                    assert (tmp_path / rel).is_file(), rel
+    catalog = json.loads((tmp_path / "data/catalog.json").read_text(encoding="utf-8"))
+    bench = next(e for e in catalog["exercises"] if e["id"] == "barbell-bench-press")
+    assert [m["angle"] for m in bench["media"]] == ["three_quarter", "top"]

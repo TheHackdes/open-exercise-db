@@ -74,6 +74,7 @@ def build_catalog(doc: dict) -> dict:
             "bio": ex["biomechanics"],
             "tracking": ex["tracking"],
             "environment": ex.get("environment", []),
+            "media": ex.get("media", []),
             "i18n": ex["i18n"],
         })
     return {
@@ -94,6 +95,11 @@ def build_site(root: Path, out: Path) -> Path:
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(root / SITE_SRC, out, ignore=shutil.ignore_patterns("tests", "*.md", "package.json"))
+    for ex in doc["exercises"]:   # copy only the media files that the data references
+        for m in ex.get("media", []):
+            for rel in [m["path"], *m.get("alternates", []), *([m["poster"]] if m.get("poster") else [])]:
+                (out / rel).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(root / rel, out / rel)
     (out / "data").mkdir(exist_ok=True)
     (out / "data" / "catalog.json").write_text(
         json.dumps(build_catalog(doc), ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")

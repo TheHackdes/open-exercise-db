@@ -32,6 +32,8 @@ jobs:
           else
             python -m edb.validate
           fi
+      - name: Animation motions are valid and media up to date (no Blender needed)
+        run: python -m edb.anim check
       - name: Tests (schemas, rules, build, JSON/SQLite consistency)
         run: pytest -q
       - name: Catalog is up to date

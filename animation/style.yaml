@@ -1,0 +1,21 @@
+# Rendering style shared by every animation (same look for every exercise).
+engine: workbench          # workbench (fast, clean) | cycles (fallback)
+size: 720                  # square output, pixels
+fps: 24
+default_views: [side, three_quarter]
+views:                     # direction from the subject towards the camera (elevation included)
+  side: [1, 0, 0.12]
+  three_quarter: [0.75, -0.65, 0.35]
+  front: [0, -1, 0.12]
+  back: [0, 1, 0.15]
+background: "#F5F3EC"      # MP4 background (WebM keeps transparency)
+colors:
+  body: "#D9D3C7"
+  muscle_idle: "#C4B5A2"
+  primary: "#E0412F"
+  secondary: "#F08A3C"
+  stabilizers: "#F2C94C"
+  metal: "#8C939B"
+  dark: "#2B2E33"
+  upholstery: "#34495E"
+  rubber: "#1F2124"

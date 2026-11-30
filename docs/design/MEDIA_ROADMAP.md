@@ -1,6 +1,7 @@
 # Évolution vers les médias et la représentation anatomique
 
-Rien de ce document n'est développé en v0.1. Objectif : ajouter des animations sans refondre les données.
+**État (v0.2.0)** : le pipeline d'animation procédurale est en place (§ 7) et le développé couché à la barre est le
+premier exercice animé. Les autres exercices suivront, un fichier de mouvement à la fois.
 
 ## 1. Besoin
 
@@ -62,3 +63,24 @@ publiés comme fichiers séparés de la release (archive `media-vX.Y.Z.zip`) pou
 2. Remplir `model_regions` pour tous les muscles cités par au moins un exercice (test à ajouter : tout muscle
    cité a au moins une région).
 3. Ajouter à la validation : existence des fichiers `media/…`, présence de la licence, taille maximale.
+
+## 7. Réalisation : mannequin procédural (v0.2.0)
+
+Plutôt qu'un modèle anatomique importé (licences BY-SA, rig à refaire) ou une vidéo générée par IA (personnage et
+matériel qui changent d'une vidéo à l'autre), les animations sont **générées par code** :
+
+- `animation/rig.yaml` : squelette d'un mannequin de 1,80 m ; `animation/muscles.yaml` : un « ventre » ellipsoïdal
+  par muscle ou portion de la taxonomie, tendu entre origine et insertion (contrainte *Stretch To*) ;
+  `animation/props.yaml` : matériel en primitives ; `animation/motions/<id>.yaml` : quelques poses-clés, le reste
+  par cinématique inverse et interpolation.
+- `python -m edb.anim render <id>` : plan de scène calculé et testé en Python (`tools/edb/anim/`), instancié par
+  Blender en ligne de commande (`tools/blender/build_scene.py`, moteur Workbench), encodé par ffmpeg en MP4
+  (H.264, fond `#F5F3EC`), WebM (VP9 avec transparence) et poster WebP, 720 × 720, 24 i/s, dans `media/<id>/`.
+- Les couleurs viennent des rôles musculaires des données (principal rouge, secondaire orange, stabilisateur
+  jaune) : changer la classification puis relancer le rendu suffit. `spec_hash` dans `generated_by` permet de
+  savoir si une vidéo est à jour (`python -m edb.anim check`, exécuté par la CI).
+- Les métadonnées vont dans `media:` de l'exercice (chemin MP4, `alternates` WebM, `poster`, angle, licence
+  CC BY 4.0, `generated_by`) et donc dans `exercise-db.json` et la table `media` de `exercise-db.sqlite` ; le site
+  copie les fichiers et les affiche dans la fiche.
+- Limites assumées : style schématique, muscles profonds dessinés seulement quand ils sont cités (projection),
+  mains sans doigts, pas de rotation fine de l'avant-bras.

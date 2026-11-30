@@ -30,9 +30,11 @@ jobs:
           if [ -n "$PREVIOUS" ]; then python -m edb.validate --baseline "$PREVIOUS"; else python -m edb.validate; fi
       - run: pytest -q
       - run: python -m edb.build
+      - name: Media archive
+        run: zip -qr "dist/media-$GITHUB_REF_NAME.zip" media
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/exercise-db.json dist/exercise-db.sqlite dist/SHA256SUMS \
+          gh release create "$GITHUB_REF_NAME" dist/exercise-db.json dist/exercise-db.sqlite dist/SHA256SUMS "dist/media-$GITHUB_REF_NAME.zip" \
             --title "$GITHUB_REF_NAME" --notes "See CHANGELOG.md. Data: CC BY 4.0 — verify with: sha256sum -c SHA256SUMS"

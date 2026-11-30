@@ -1,0 +1,133 @@
+# Muscle bellies of the mannequin, LEFT side only (the right side is mirrored).
+# Keys are ids of data/taxonomy/muscles.yaml at the muscle or portion level; never a muscle together with one of
+# its portions. A belly is an ellipsoid stretched from `from` to `to`; it shortens and bulges with the movement.
+# Anchor: {bone, t (0 head .. 1 tail), around (0 front, 90 lateral, 180 back, 270 medial), depth (1 = on the surface)}
+# For clavicle.L, around 90 is the TOP of the shoulder. width / thickness: belly half-sizes in metres.
+# layer: deep -> drawn only when the exercise cites it (schematic projection: it lies under other muscles).
+
+# ---------------------------------------------------------------- trunk, front
+pectoralis_major_clavicular:
+  - {from: {bone: chest, t: 0.95, around: 22}, to: {bone: upper_arm, t: 0.14, around: 15}, width: 0.034, thickness: 0.020}
+pectoralis_major_sternocostal:
+  - {from: {bone: chest, t: 0.68, around: 8}, to: {bone: upper_arm, t: 0.12, around: 5}, width: 0.050, thickness: 0.026}
+pectoralis_major_abdominal:
+  - {from: {bone: chest, t: 0.32, around: 14}, to: {bone: upper_arm, t: 0.10, around: 0}, width: 0.028, thickness: 0.018}
+pectoralis_minor:
+  - {from: {bone: chest, t: 0.55, around: 35}, to: {bone: chest, t: 0.95, around: 60}, width: 0.025, thickness: 0.010, layer: deep}
+serratus_anterior:
+  - {from: {bone: chest, t: 0.25, around: 72}, to: {bone: chest, t: 0.75, around: 115}, width: 0.035, thickness: 0.012}
+rectus_abdominis:
+  - {from: {bone: pelvis, t: 0.55, around: 9}, to: {bone: chest, t: 0.35, around: 9}, width: 0.042, thickness: 0.018}
+external_oblique:
+  - {from: {bone: pelvis, t: 0.95, around: 58}, to: {bone: chest, t: 0.35, around: 52}, width: 0.050, thickness: 0.015}
+internal_oblique:
+  - {from: {bone: pelvis, t: 0.85, around: 70}, to: {bone: chest, t: 0.10, around: 40}, width: 0.040, thickness: 0.010, layer: deep}
+transversus_abdominis:
+  - {from: {bone: spine, t: 0.05, around: 60}, to: {bone: spine, t: 0.85, around: 60}, width: 0.040, thickness: 0.008, layer: deep}
+sternocleidomastoid:
+  - {from: {bone: chest, t: 0.99, around: 15}, to: {bone: head, t: 0.12, around: 120}, width: 0.014, thickness: 0.012}
+
+# ---------------------------------------------------------------- trunk, back
+trapezius_upper:
+  - {from: {bone: neck, t: 0.35, around: 170}, to: {bone: clavicle, t: 0.85, around: 135}, width: 0.035, thickness: 0.020}
+trapezius_middle:
+  - {from: {bone: chest, t: 0.85, around: 178}, to: {bone: clavicle, t: 0.95, around: 180}, width: 0.040, thickness: 0.012}
+trapezius_lower:
+  - {from: {bone: chest, t: 0.05, around: 176}, to: {bone: chest, t: 0.80, around: 150}, width: 0.035, thickness: 0.010}
+rhomboids:
+  - {from: {bone: chest, t: 0.80, around: 178}, to: {bone: chest, t: 0.55, around: 150}, width: 0.028, thickness: 0.008, layer: deep}
+levator_scapulae:
+  - {from: {bone: neck, t: 0.70, around: 120}, to: {bone: chest, t: 0.95, around: 150}, width: 0.012, thickness: 0.008, layer: deep}
+latissimus_dorsi:
+  - {from: {bone: spine, t: 0.30, around: 165}, to: {bone: upper_arm, t: 0.15, around: 270}, width: 0.060, thickness: 0.014}
+  - {from: {bone: pelvis, t: 0.90, around: 130}, to: {bone: upper_arm, t: 0.15, around: 270}, width: 0.040, thickness: 0.012}
+teres_major:
+  - {from: {bone: chest, t: 0.55, around: 140}, to: {bone: upper_arm, t: 0.12, around: 240}, width: 0.020, thickness: 0.015}
+infraspinatus:
+  - {from: {bone: chest, t: 0.68, around: 150}, to: {bone: upper_arm, t: 0.03, around: 150}, width: 0.034, thickness: 0.012}
+teres_minor:
+  - {from: {bone: chest, t: 0.60, around: 128}, to: {bone: upper_arm, t: 0.05, around: 170}, width: 0.014, thickness: 0.011}
+supraspinatus:
+  - {from: {bone: chest, t: 0.97, around: 160}, to: {bone: clavicle, t: 1.0, around: 100}, width: 0.016, thickness: 0.010, layer: deep}
+subscapularis:
+  - {from: {bone: chest, t: 0.70, around: 150, depth: 0.7}, to: {bone: upper_arm, t: 0.05, around: 300}, width: 0.030, thickness: 0.010, layer: deep}
+erector_spinae:
+  - {from: {bone: pelvis, t: 0.60, around: 170}, to: {bone: chest, t: 0.90, around: 172}, width: 0.030, thickness: 0.020}
+multifidus:
+  - {from: {bone: pelvis, t: 0.40, around: 178}, to: {bone: spine, t: 0.90, around: 178}, width: 0.015, thickness: 0.010, layer: deep}
+quadratus_lumborum:
+  - {from: {bone: pelvis, t: 0.80, around: 140}, to: {bone: spine, t: 0.95, around: 140}, width: 0.020, thickness: 0.010, layer: deep}
+
+# ---------------------------------------------------------------- shoulder and arm
+deltoid_anterior:
+  - {from: {bone: clavicle, t: 0.60, around: 0}, to: {bone: upper_arm, t: 0.42, around: 25}, width: 0.030, thickness: 0.022}
+deltoid_lateral:
+  - {from: {bone: clavicle, t: 1.0, around: 90}, to: {bone: upper_arm, t: 0.42, around: 90}, width: 0.032, thickness: 0.022}
+deltoid_posterior:
+  - {from: {bone: clavicle, t: 0.70, around: 180}, to: {bone: upper_arm, t: 0.40, around: 155}, width: 0.030, thickness: 0.020}
+biceps_brachii:
+  - {from: {bone: upper_arm, t: 0.15, around: 5}, to: {bone: forearm, t: 0.10, around: 0}, width: 0.026, thickness: 0.025}
+brachialis:
+  - {from: {bone: upper_arm, t: 0.50, around: 45}, to: {bone: forearm, t: 0.12, around: 10}, width: 0.020, thickness: 0.014}
+triceps_brachii_long_head:
+  - {from: {bone: upper_arm, t: 0.05, around: 205}, to: {bone: forearm, t: 0.0, around: 180}, width: 0.022, thickness: 0.020}
+triceps_brachii_lateral_head:
+  - {from: {bone: upper_arm, t: 0.20, around: 140}, to: {bone: forearm, t: 0.0, around: 170}, width: 0.022, thickness: 0.019}
+triceps_brachii_medial_head:
+  - {from: {bone: upper_arm, t: 0.55, around: 225}, to: {bone: forearm, t: 0.0, around: 190}, width: 0.017, thickness: 0.012}
+brachioradialis:
+  - {from: {bone: upper_arm, t: 0.75, around: 80}, to: {bone: forearm, t: 0.90, around: 60}, width: 0.019, thickness: 0.017}
+wrist_flexors:
+  - {from: {bone: forearm, t: 0.05, around: 280}, to: {bone: forearm, t: 0.85, around: 310}, width: 0.021, thickness: 0.014}
+wrist_extensors:
+  - {from: {bone: forearm, t: 0.05, around: 115}, to: {bone: forearm, t: 0.85, around: 140}, width: 0.019, thickness: 0.014}
+
+# ---------------------------------------------------------------- hip and thigh
+gluteus_maximus:
+  - {from: {bone: pelvis, t: 0.60, around: 160}, to: {bone: thigh, t: 0.25, around: 150}, width: 0.065, thickness: 0.030}
+gluteus_medius:
+  - {from: {bone: pelvis, t: 0.88, around: 105}, to: {bone: thigh, t: 0.02, around: 90}, width: 0.045, thickness: 0.018}
+gluteus_minimus:
+  - {from: {bone: pelvis, t: 0.75, around: 95}, to: {bone: thigh, t: 0.02, around: 80}, width: 0.030, thickness: 0.010, layer: deep}
+tensor_fasciae_latae:
+  - {from: {bone: pelvis, t: 0.80, around: 50}, to: {bone: thigh, t: 0.30, around: 70}, width: 0.022, thickness: 0.014}
+iliopsoas:
+  - {from: {bone: spine, t: 0.10, around: 30}, to: {bone: thigh, t: 0.10, around: 300}, width: 0.025, thickness: 0.015, layer: deep}
+sartorius:
+  - {from: {bone: pelvis, t: 0.75, around: 40}, to: {bone: shin, t: 0.10, around: 270}, width: 0.014, thickness: 0.010}
+rectus_femoris:
+  - {from: {bone: pelvis, t: 0.45, around: 30}, to: {bone: shin, t: 0.0, around: 0}, width: 0.036, thickness: 0.030}
+vastus_lateralis:
+  - {from: {bone: thigh, t: 0.10, around: 80}, to: {bone: shin, t: 0.0, around: 35}, width: 0.042, thickness: 0.030}
+vastus_medialis:
+  - {from: {bone: thigh, t: 0.45, around: 300}, to: {bone: shin, t: 0.0, around: 330}, width: 0.038, thickness: 0.030}
+vastus_intermedius:
+  - {from: {bone: thigh, t: 0.20, around: 10}, to: {bone: thigh, t: 0.90, around: 0}, width: 0.030, thickness: 0.015, layer: deep}
+adductor_longus:
+  - {from: {bone: pelvis, t: 0.15, around: 300, depth: 0.5}, to: {bone: thigh, t: 0.55, around: 280}, width: 0.028, thickness: 0.018}
+adductor_magnus:
+  - {from: {bone: pelvis, t: 0.05, around: 200, depth: 0.5}, to: {bone: thigh, t: 0.90, around: 245}, width: 0.042, thickness: 0.024}
+adductor_brevis:
+  - {from: {bone: pelvis, t: 0.10, around: 330, depth: 0.5}, to: {bone: thigh, t: 0.35, around: 270}, width: 0.022, thickness: 0.010, layer: deep}
+pectineus:
+  - {from: {bone: pelvis, t: 0.25, around: 340, depth: 0.6}, to: {bone: thigh, t: 0.15, around: 300}, width: 0.016, thickness: 0.010, layer: deep}
+gracilis:
+  - {from: {bone: pelvis, t: 0.05, around: 280, depth: 0.4}, to: {bone: shin, t: 0.12, around: 260}, width: 0.014, thickness: 0.010}
+biceps_femoris_long_head:
+  - {from: {bone: pelvis, t: 0.10, around: 170}, to: {bone: shin, t: 0.05, around: 125}, width: 0.028, thickness: 0.024}
+biceps_femoris_short_head:
+  - {from: {bone: thigh, t: 0.50, around: 140}, to: {bone: shin, t: 0.05, around: 115}, width: 0.020, thickness: 0.010, layer: deep}
+semitendinosus:
+  - {from: {bone: pelvis, t: 0.10, around: 182}, to: {bone: shin, t: 0.10, around: 230}, width: 0.024, thickness: 0.020}
+semimembranosus:
+  - {from: {bone: thigh, t: 0.20, around: 205}, to: {bone: shin, t: 0.05, around: 220}, width: 0.028, thickness: 0.018}
+
+# ---------------------------------------------------------------- leg
+gastrocnemius:
+  - {from: {bone: thigh, t: 0.95, around: 180}, to: {bone: shin, t: 0.70, around: 180}, width: 0.045, thickness: 0.032}
+soleus:
+  - {from: {bone: shin, t: 0.25, around: 180}, to: {bone: shin, t: 0.92, around: 180}, width: 0.044, thickness: 0.018}
+tibialis_anterior:
+  - {from: {bone: shin, t: 0.10, around: 30}, to: {bone: shin, t: 0.85, around: 10}, width: 0.019, thickness: 0.015}
+fibularis_longus:
+  - {from: {bone: shin, t: 0.10, around: 100}, to: {bone: shin, t: 0.80, around: 110}, width: 0.014, thickness: 0.010}

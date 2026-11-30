@@ -5,7 +5,14 @@ All notable changes to the dataset and its format. Versions follow the rules of
 
 ## [Unreleased]
 
+## [0.2.0] — 2026-11-30
+
 ### Added
+- Procedurally generated animations (`animation/`, `python -m edb.anim check|render`): same mannequin and equipment
+  for every exercise, worked muscles coloured from the data. First one: `barbell-bench-press` (two views,
+  MP4 + WebM + WebP poster), recorded in `media` (JSON) and the `media` table (SQLite), shown on the explorer site.
+- Schema: optional `alternates` and `poster` in media entries (backward compatible). Validation: media files must
+  exist, unique media ids, at most one main media.
 - Explorer site on GitHub Pages: full-text search (fr/en, typo-tolerant), filters by equipment type, muscle
   (with hierarchy), discipline, level, mechanics, laterality and movement pattern; shareable URLs.
 

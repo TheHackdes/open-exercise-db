@@ -243,3 +243,28 @@ def test_removed_id_against_baseline(tmp_path):
     ds = rules.run(load(tmp_path))
     rules.check_removed_ids(ds, {"exercises": {"push-up", "old-one"}, "muscles": set()})
     assert any("'old-one' existed in the baseline" in m for m in messages(ds))
+
+
+MEDIA = {"id": "side", "kind": "animation", "path": "media/push-up/side.mp4", "license": "CC-BY-4.0",
+         "author": "Open Exercise DB contributors", "poster": "media/push-up/side.webp",
+         "alternates": ["media/push-up/side.webm"], "main": True, "angle": "side",
+         "generated_by": {"tool": "blender", "version": "5.3.0"}}
+
+
+def test_media_files_must_exist(tmp_path):
+    write_repo(tmp_path, exercises=[variant(PUSH_UP, media=[MEDIA]), BENCH])
+    errors = messages(validate(tmp_path))
+    for path in ("media/push-up/side.mp4", "media/push-up/side.webp", "media/push-up/side.webm"):
+        assert any(f"media file not found: {path}" in m for m in errors), errors
+    for path in ("side.mp4", "side.webp", "side.webm"):
+        (tmp_path / "media/push-up").mkdir(parents=True, exist_ok=True)
+        (tmp_path / "media/push-up" / path).write_bytes(b"x")
+    assert messages(validate(tmp_path)) == []
+
+
+def test_media_ids_unique_and_single_main(tmp_path):
+    second = {**MEDIA, "path": "media/push-up/side.mp4"}
+    write_repo(tmp_path, exercises=[variant(PUSH_UP, media=[MEDIA, second]), BENCH])
+    errors = messages(validate(tmp_path))
+    assert any("duplicate media id 'side'" in m for m in errors)
+    assert any("more than one main media" in m for m in errors)

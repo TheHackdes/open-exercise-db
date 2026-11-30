@@ -357,6 +357,22 @@ def check_placeholders(ds: Dataset) -> None:
                 ds.error(tr_path(lang, ex_id), "placeholder text left (TODO / À COMPLÉTER)")
 
 
+def check_media(ds: Dataset) -> None:
+    """Media entries point to files of the repository; ids are unique and at most one is the main media."""
+    for ex_id, ex in ds.exercises.items():
+        media = ex.get("media") or []
+        seen: set[str] = set()
+        for m in media:
+            if m["id"] in seen:
+                ds.error(ex_path(ex_id), f"duplicate media id {m['id']!r}")
+            seen.add(m["id"])
+            for path in [m["path"], *m.get("alternates", []), *([m["poster"]] if m.get("poster") else [])]:
+                if ".." in path.split("/") or not (ds.root / path).is_file():
+                    ds.error(ex_path(ex_id), f"media file not found: {path}")
+        if sum(1 for m in media if m.get("main")) > 1:
+            ds.error(ex_path(ex_id), "more than one main media")
+
+
 RULES: tuple[Callable[[Dataset], None], ...] = (
     check_taxonomy_tree,
     check_muscle_levels,
@@ -372,6 +388,7 @@ RULES: tuple[Callable[[Dataset], None], ...] = (
     check_duplicate_names,
     check_probable_duplicates,
     check_placeholders,
+    check_media,
 )
 
 
