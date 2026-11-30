@@ -2,6 +2,8 @@
 
 **Une base de données d'exercices physiques ouverte, multilingue et anatomiquement détaillée — utilisable hors ligne par n'importe quelle application.**
 
+**[Parcourir les exercices en ligne →](https://thehackdes.github.io/open-exercise-db/#lang=fr)** (recherche, filtres par muscle et par matériel)
+
 [English](README.md) · [Catalogue](docs/catalog/CATALOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md) · Données : CC BY 4.0 · Outils : MIT
 
 Open Exercise DB décrit des exercices (musculation, callisthénie, haltérophilie, kettlebell, gainage, mobilité…)
@@ -74,6 +76,12 @@ tools/edb/                validation, génération, création d'exercice (Python
 docs/                     documents de conception, catalogue, modèles
 media/                    réservé aux futures animations (licences séparées)
 ```
+
+## Site de consultation
+
+[https://thehackdes.github.io/open-exercise-db/](https://thehackdes.github.io/open-exercise-db/#lang=fr) est un site statique généré à partir des mêmes données que les fichiers de release et
+redéployé à chaque push sur `main` (`.github/workflows/pages.yml`). Sources dans `site/` (HTML/CSS/JS sans
+étape de build) ; aperçu local : `python -m edb.site && python -m http.server -d _site`.
 
 ## Contribuer
 

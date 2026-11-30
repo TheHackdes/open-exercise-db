@@ -2,6 +2,8 @@
 
 **An open, multilingual and anatomically detailed database of physical exercises — usable offline by any app, in any language.**
 
+**[Browse the exercises online →](https://thehackdes.github.io/open-exercise-db/)** (search, filter by muscle and equipment)
+
 [Français](README.fr.md) · [Catalog](docs/catalog/CATALOG.md) · [Contributing](CONTRIBUTING.md) · Data: CC BY 4.0 · Tooling: MIT
 
 Open Exercise DB describes exercises (strength training, calisthenics, weightlifting, kettlebell, core, mobility...)
@@ -91,6 +93,12 @@ Each exercise is one small YAML file for the data plus one file per language for
 be proposed on its own and Git diffs stay readable. A build turns the sources into the JSON and SQLite files;
 tests check that both contain exactly the same data. Details: [docs/design/ARCHITECTURE.md](docs/design/ARCHITECTURE.md)
 and [docs/design/DATA_MODEL.md](docs/design/DATA_MODEL.md).
+
+## Explorer site
+
+[https://thehackdes.github.io/open-exercise-db/](https://thehackdes.github.io/open-exercise-db/) is a static site generated from the same data as the release files and deployed on every
+push to `main` (`.github/workflows/pages.yml`). Sources in `site/` (plain HTML/CSS/JS, no build step);
+preview locally with `python -m edb.site && python -m http.server -d _site`.
 
 ## Contribute
 

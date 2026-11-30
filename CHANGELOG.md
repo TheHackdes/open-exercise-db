@@ -5,6 +5,10 @@ All notable changes to the dataset and its format. Versions follow the rules of
 
 ## [Unreleased]
 
+### Added
+- Explorer site on GitHub Pages: full-text search (fr/en, typo-tolerant), filters by equipment type, muscle
+  (with hierarchy), discipline, level, mechanics, laterality and movement pattern; shareable URLs.
+
 ## [0.1.0] — not yet published
 
 ### Added

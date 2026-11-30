@@ -73,6 +73,15 @@ git tag v0.1.0 && git push origin v0.1.0
 | T6.4 | Correspondance `repdb:` → `edb:` et migration de l'historique | T6.1 | P2 | L | historique intact sur une sauvegarde réelle |
 | T6.5 | Crédits CC BY 4.0 (À propos, THIRD_PARTY_NOTICES) | T6.1 | P1 | S | — |
 
+## Phase 6 bis — Site de consultation (GitHub Pages)
+
+| Id | Tâche | Fichiers | Prio | Cplx | Critère d'acceptation / tests | État |
+|---|---|---|---|---|---|---|
+| TS.1 | Générateur du site + `catalog.json` | `tools/edb/site.py`, `tests/test_site.py` | P1 | S | catalogue = document, site sans ressource externe | ✅ |
+| TS.2 | Filtres à facettes, recherche, état d'URL | `site/js/{filter,search,state,i18n}.js`, `site/tests/` | P1 | M | `node --test site/tests/` | ✅ |
+| TS.3 | Interface fr/en, clair/sombre, mobile | `site/index.html`, `site/css/`, `site/js/app.js` | P1 | M | vérification navigateur 1280×800 et 390×844 | ✅ |
+| TS.4 | Déploiement Pages + contrôle en PR | `.github/workflows/{pages,validate}.yml` | P1 | S | site en ligne | ⏳ (activer Pages : Bart) |
+
 ## Phase 7 — Évolutions
 
 Médias (voir [MEDIA_ROADMAP](MEDIA_ROADMAP.md)), langues supplémentaires, robot de conversion issue → PR,

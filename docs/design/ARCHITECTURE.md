@@ -102,7 +102,18 @@ Python ≥ 3.12, `pyyaml`, `jsonschema` ; `pytest`, `ruff` en développement. Mo
 GitHub Actions : `validate.yml` (PR et `main`), `release.yml` (tag : vérifie que le tag = version, publie les
 fichiers). Aucune dépendance à un service propriétaire en dehors de l'hébergement GitHub, remplaçable.
 
-## 7. Choix écartés (et pourquoi)
+## 7. Site de consultation
+
+`https://thehackdes.github.io/open-exercise-db/` : site **statique** généré par `python -m edb.site` à partir du même
+document que le JSON et le SQLite (`tools/edb/site.py` → `_site/data/catalog.json`, hiérarchies de muscles et de
+matériel pré-étendues pour que les filtres soient de simples recherches). HTML/CSS/JS sans framework ni étape de
+build ; recherche plein texte **MiniSearch** (MIT, copiée dans `site/vendor/`) : préfixes, fautes de frappe, sans
+accents, sur les noms, synonymes, muscles et matériel des deux langues. Polices auto-hébergées (OFL), aucun CDN ni
+traceur (vérifié par `tests/test_site.py`). Filtres et fiche ouverte dans l'URL (`#m=chest&t=machine&ex=dip`),
+donc partageables. Déploiement par GitHub Actions (`pages.yml`) à chaque push sur `main` ; la CI des PR construit
+le site et lance `node --test site/tests/`.
+
+## 8. Choix écartés (et pourquoi)
 
 - **Poids musculaires numériques** (ex. 0,7 / 0,3) : impossibles à justifier rigoureusement à grande échelle ;
   trois rôles qualitatifs suffisent aux applications. Réévaluable plus tard via un champ facultatif.

@@ -48,7 +48,7 @@ les cas demandés.
 Propriétés biomécaniques retenues parce qu'elles servent à filtrer ou à paramétrer une application
 (schéma moteur, polyarticulaire, latéralité, type de résistance, mesures). Plans, chaîne cinétique, articulations
 et position sont facultatifs : utiles pour l'analyse et les futurs médias, mais pas indispensables à une saisie.
-L'amplitude chiffrée et les poids musculaires ont été écartés ([ARCHITECTURE §7](ARCHITECTURE.md)).
+L'amplitude chiffrée et les poids musculaires ont été écartés ([ARCHITECTURE §8](ARCHITECTURE.md)).
 
 ### Matériel : principal, secondaire, optionnel, variantes
 

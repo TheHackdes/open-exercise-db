@@ -8,7 +8,7 @@ LINK = re.compile(r"\]\(([^)\s]+)\)")
 
 
 def markdown_files():
-    skip = {".venv", ".git", "dist", "node_modules"}
+    skip = {".venv", ".git", ".hermes", "dist", "_site", "node_modules"}
     for path in ROOT.rglob("*.md"):
         if not skip & set(path.relative_to(ROOT).parts):
             yield path

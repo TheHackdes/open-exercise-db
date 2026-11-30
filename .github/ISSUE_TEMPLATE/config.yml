@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Browse the exercises
+    url: https://thehackdes.github.io/open-exercise-db/
+    about: Search the database and check whether an exercise already exists before proposing it.
   - name: How to contribute
     url: https://github.com/TheHackdes/open-exercise-db/blob/main/CONTRIBUTING.md
     about: Read this first to add an exercise or a translation by pull request.

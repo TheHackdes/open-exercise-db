@@ -62,6 +62,9 @@ Données : `id`, `status`, `categories`, `tracking`, `biomechanics.{movement_pat
 `equipment` (≥ 1 `primary`), `muscles.primary` (≥ 1), `created`, `modified`.
 Texte anglais : `name`, `instructions`, `status`. Autres langues : `name`, `status`.
 
+Pour voir votre modification dans le site de consultation : `python -m edb.site && python -m http.server -d _site`,
+puis ouvrez <http://localhost:8000>.
+
 ## 4. Classer les muscles
 
 Lisez [docs/anatomy-classification.md](docs/anatomy-classification.md). En bref :

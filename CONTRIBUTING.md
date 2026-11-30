@@ -63,6 +63,9 @@ Data: `id`, `status`, `categories`, `tracking`, `biomechanics.{movement_pattern,
 `equipment` (≥ 1 `primary`), `muscles.primary` (≥ 1), `created`, `modified`.
 English text: `name`, `instructions`, `status`. Other languages: `name`, `status`.
 
+To preview your change in the explorer site: `python -m edb.site && python -m http.server -d _site`, then open
+<http://localhost:8000>.
+
 ## 4. Classify the muscles
 
 Read [docs/anatomy-classification.md](docs/anatomy-classification.md). In short:
