@@ -2,21 +2,39 @@
 # Units: metres. Z up. The character faces -Y; its LEFT side is +X. Angles in degrees, Blender XYZ Euler.
 # Coordinates are in armature space (origin = hip centre). Bones ending in .L are mirrored to .R (x -> -x).
 # rx / ry: half-width (lateral) and half-depth (front-back) of the body segment drawn around the bone.
+# shape: taper (limb; tail_scale = radius at the tail / radius at the head), ellipsoid (length_factor > 1 overlaps
+# the neighbours), none (drawn only by `volumes`). Muscles (muscles.yaml) are added on top of this core.
 height: 1.80
 standing_pelvis: [0, 0, 0.98]
 bones:
-  - {name: pelvis,      head: [0, 0, -0.10],        tail: [0, 0, 0.12],          rx: 0.160, ry: 0.105}
-  - {name: spine,       head: [0, 0, 0.12],         tail: [0, 0, 0.30],          rx: 0.140, ry: 0.095, parent: pelvis}
-  - {name: chest,       head: [0, 0, 0.30],         tail: [0, 0, 0.50],          rx: 0.165, ry: 0.105, parent: spine}
-  - {name: neck,        head: [0, 0, 0.50],         tail: [0, 0, 0.60],          rx: 0.055, ry: 0.055, parent: chest}
-  - {name: head,        head: [0, 0, 0.60],         tail: [0, 0, 0.82],          rx: 0.078, ry: 0.098, parent: neck}
+  - {name: pelvis,      head: [0, 0, -0.10],        tail: [0, 0, 0.12],          rx: 0.160, ry: 0.105, shape: ellipsoid, length_factor: 1.05}
+  - {name: spine,       head: [0, 0, 0.12],         tail: [0, 0, 0.30],          rx: 0.128, ry: 0.090, parent: pelvis, shape: ellipsoid, length_factor: 1.5}
+  - {name: chest,       head: [0, 0, 0.30],         tail: [0, 0, 0.50],          rx: 0.160, ry: 0.105, parent: spine, shape: ellipsoid, length_factor: 1.2}
+  - {name: neck,        head: [0, 0, 0.50],         tail: [0, 0, 0.62],          rx: 0.052, ry: 0.056, parent: chest, shape: taper, tail_scale: 0.9}
+  - {name: head,        head: [0, 0, 0.62],         tail: [0, 0, 0.84],          rx: 0.076, ry: 0.094, parent: neck, shape: ellipsoid}
   - {name: clavicle.L,  head: [0.03, 0, 0.46],      tail: [0.19, 0.01, 0.47],    rx: 0.035, ry: 0.035, parent: chest, segment: false}
-  - {name: upper_arm.L, head: [0.19, 0.01, 0.47],   tail: [0.22, 0.04, 0.18],    rx: 0.046, ry: 0.046, parent: clavicle.L}
-  - {name: forearm.L,   head: [0.22, 0.04, 0.18],   tail: [0.23, -0.02, -0.07],  rx: 0.038, ry: 0.034, parent: upper_arm.L}
-  - {name: hand.L,      head: [0.23, -0.02, -0.07], tail: [0.235, -0.04, -0.16], rx: 0.034, ry: 0.016, parent: forearm.L}
-  - {name: thigh.L,     head: [0.10, 0, -0.04],     tail: [0.11, -0.03, -0.48],  rx: 0.078, ry: 0.078, parent: pelvis}
-  - {name: shin.L,      head: [0.11, -0.03, -0.48], tail: [0.11, 0.0, -0.90],    rx: 0.052, ry: 0.052, parent: thigh.L}
-  - {name: foot.L,      head: [0.11, 0.0, -0.90],   tail: [0.12, -0.17, -0.97],  rx: 0.042, ry: 0.028, parent: shin.L}
+  - {name: upper_arm.L, head: [0.19, 0.01, 0.47],   tail: [0.22, 0.04, 0.18],    rx: 0.046, ry: 0.046, parent: clavicle.L, tail_scale: 0.74}
+  - {name: forearm.L,   head: [0.22, 0.04, 0.18],   tail: [0.23, -0.02, -0.07],  rx: 0.040, ry: 0.036, parent: upper_arm.L, tail_scale: 0.62}
+  - {name: hand.L,      head: [0.23, -0.02, -0.07], tail: [0.235, -0.04, -0.16], rx: 0.020, ry: 0.034, parent: forearm.L, shape: none}
+  - {name: thigh.L,     head: [0.10, 0, -0.04],     tail: [0.11, -0.03, -0.48],  rx: 0.094, ry: 0.090, parent: pelvis, tail_scale: 0.6}
+  - {name: shin.L,      head: [0.11, -0.03, -0.48], tail: [0.11, 0.0, -0.90],    rx: 0.052, ry: 0.054, parent: thigh.L, tail_scale: 0.56}
+  - {name: foot.L,      head: [0.11, 0.0, -0.90],   tail: [0.12, -0.17, -0.97],  rx: 0.042, ry: 0.030, parent: shin.L, shape: none}
+# Sculpting volumes: ellipsoids attached to a bone. Centre = segment surface point {t, around, depth} (depth 0 = on
+# the bone axis); radii along (lateral, front, bone axis); rot rotates them in that frame. Volumes on .L bones are
+# mirrored; central ones are drawn once (add `mirror: true` to mirror a volume of a central bone).
+volumes:
+  - {name: shoulder_line, bone: chest, t: 0.93, radii: [0.185, 0.078, 0.055]}          # shoulder girdle width
+  - {name: ribcage,       bone: chest, t: 0.55, radii: [0.150, 0.110, 0.150]}
+  - {name: waist,         bone: spine, t: 0.35, radii: [0.122, 0.088, 0.110]}
+  - {name: hips,          bone: pelvis, t: 0.40, radii: [0.170, 0.110, 0.100]}
+  - {name: jaw,           bone: head, t: 0.22, around: 0, depth: 0.22, radii: [0.060, 0.062, 0.055]}
+  - {name: back_of_head,  bone: head, t: 0.62, around: 180, depth: 0.25, radii: [0.074, 0.080, 0.090]}
+  - {name: palm,          bone: hand, t: 0.30, radii: [0.017, 0.042, 0.052]}
+  - {name: fingers,       bone: hand, t: 0.85, around: 0, depth: 0.15, radii: [0.015, 0.040, 0.050], rot: [-8, 0, 0]}
+  - {name: thumb,         bone: hand, t: 0.30, around: 0, depth: 1.5, radii: [0.013, 0.014, 0.034], rot: [25, 0, 0]}
+  - {name: heel,          bone: foot, t: 0.08, around: 180, depth: 0.6, radii: [0.034, 0.032, 0.048]}
+  - {name: foot_body,     bone: foot, t: 0.55, around: 180, depth: 0.2, radii: [0.044, 0.030, 0.120]}
+  - {name: toes,          bone: foot, t: 0.98, around: 180, depth: 0.55, radii: [0.042, 0.020, 0.045]}
 ik:   # pole_angle_deg validated with Blender 5.3 (bones with roll 0): the joint bends towards the pole
   arm: {bone: forearm, chain: 2, target: hands, pole: elbows, pole_rest: [0.30, 0.50, 0.05], pole_angle_deg: 90}
   leg: {bone: shin, chain: 2, target: feet, pole: knees, pole_rest: [0.15, -0.60, -0.45], pole_angle_deg: -90}

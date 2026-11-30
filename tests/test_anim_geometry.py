@@ -70,3 +70,13 @@ def test_zero_vector_rejected():
     with pytest.raises(ValueError):
         frame((0, 0, 0))
     assert math.isclose(length((3, 4, 0)), 5)
+
+
+def test_mirror_matrix_maps_points_to_their_mirror():
+    from edb.anim.geometry import mirror_matrix
+    m = [[0.1, 0.02, 0.0, 0.3], [0.0, 0.2, 0.01, 0.1], [0.03, 0.0, 0.05, 0.9], [0, 0, 0, 1]]
+    mm = mirror_matrix(m)
+    p = (0.5, -0.2, 0.7)
+    q = [sum(m[i][k] * v for k, v in enumerate((*p, 1.0))) for i in range(3)]
+    qm = [sum(mm[i][k] * v for k, v in enumerate((-p[0], p[1], p[2], 1.0))) for i in range(3)]
+    assert close(qm, (-q[0], q[1], q[2]))

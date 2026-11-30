@@ -31,7 +31,11 @@ def load_model(root: Path) -> Model:
     bones: dict[str, dict] = {}
     for b in rig["bones"]:
         entry = {"head": tuple(b["head"]), "tail": tuple(b["tail"]), "rx": b["rx"], "ry": b["ry"],
-                 "parent": b.get("parent"), "segment": b.get("segment", True)}
+                 "parent": b.get("parent"), "segment": b.get("segment", True),
+                 # body shape: taper (limb, `tail_scale` = radius at the tail / at the head), ellipsoid
+                 # (`length_factor` > 1 makes neighbours overlap) or none (only `volumes` draw it)
+                 "shape": b.get("shape", "taper"), "tail_scale": b.get("tail_scale", 1.0),
+                 "length_factor": b.get("length_factor", 1.0)}
         bones[b["name"]] = entry
         if b["name"].endswith(".L"):
             bones[mirror_name(b["name"])] = {**entry, "head": mirror_x(entry["head"]), "tail": mirror_x(entry["tail"]),

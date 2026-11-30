@@ -10,8 +10,8 @@ views:                     # direction from the subject towards the camera (elev
   back: [0, 1, 0.15]
 background: "#F5F3EC"      # MP4 background (WebM keeps transparency)
 colors:
-  body: "#D9D3C7"
-  muscle_idle: "#C4B5A2"
+  body: "#E8DAC3"
+  muscle_idle: "#D7C2A3"
   primary: "#E0412F"
   secondary: "#F08A3C"
   stabilizers: "#F2C94C"
@@ -19,3 +19,10 @@ colors:
   dark: "#2B2E33"
   upholstery: "#34495E"
   rubber: "#1F2124"
+belly_scale: {width: 1.35, thickness: 1.2}   # fuller muscles than the anatomical half-sizes
+shading:                   # Workbench look: warm studio light, relief from cavity, no outline between pieces
+  studio_light: paint.sl
+  outline: false
+  specular: true
+  cavity_ridge: 1.0
+  cavity_valley: 1.5

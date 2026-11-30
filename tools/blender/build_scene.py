@@ -37,17 +37,22 @@ def unit_mesh(kind):
     if name in bpy.data.meshes:
         return bpy.data.meshes[name]
     bm = bmesh.new()
-    if kind == "cylinder":      # radius 1, z 0..1
-        bmesh.ops.create_cone(bm, cap_ends=True, segments=40, radius1=1, radius2=1, depth=1,
+    if kind == "cylinder" or kind.startswith("taper:"):   # radius 1 at z 0, radius k at z 1
+        k = float(kind.split(":")[1]) if ":" in kind else 1.0
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=40, radius1=1, radius2=k, depth=1,
                               matrix=Matrix.Translation((0, 0, 0.5)))
     elif kind == "box":         # -0.5..0.5
         bmesh.ops.create_cube(bm, size=1)
     elif kind == "sphere":      # radius 1
         bmesh.ops.create_uvsphere(bm, u_segments=40, v_segments=20, radius=1)
-    elif kind == "belly":       # ellipsoid spanning local y 0..1, radius 1 in x and z
-        bmesh.ops.create_uvsphere(bm, u_segments=28, v_segments=16, radius=1)
+    elif kind == "belly":       # muscle belly spanning local y 0..1: full in the middle, tapering to rounded ends
+        bmesh.ops.create_uvsphere(bm, u_segments=32, v_segments=20, radius=1)
         for v in bm.verts:
-            v.co.y = (v.co.y + 1) / 2
+            y = max(-1.0, min(1.0, v.co.y))
+            r = (1 - y * y) ** 0.5
+            k = (r ** 0.55) / r if r > 1e-6 else 0.0      # fuller profile than an ellipse (spindle -> muscle)
+            v.co.x, v.co.z = v.co.x * k, v.co.z * k
+            v.co.y = (y + 1) / 2
     me = bpy.data.meshes.new(name)
     bm.to_mesh(me)
     bm.free()
@@ -187,11 +192,15 @@ if plan["engine"] == "cycles":
 else:
     r.engine = "BLENDER_WORKBENCH"
     sh = scene.display.shading
+    look = plan.get("shading", {})
     sh.light, sh.color_type = "STUDIO", "OBJECT"
-    sh.show_cavity, sh.cavity_type = True, "WORLD"
-    sh.cavity_ridge_factor, sh.cavity_valley_factor = 0.6, 1.2
-    sh.show_object_outline, sh.object_outline_color = True, (0.16, 0.15, 0.13)
-    sh.show_specular_highlight = False
+    sh.studio_light = look.get("studio_light", "Default")
+    sh.show_cavity, sh.cavity_type = True, look.get("cavity_type", "WORLD")
+    sh.cavity_ridge_factor = look.get("cavity_ridge", 0.6)
+    sh.cavity_valley_factor = look.get("cavity_valley", 1.2)
+    sh.show_object_outline = look.get("outline", True)
+    sh.object_outline_color = (0.16, 0.15, 0.13)
+    sh.show_specular_highlight = look.get("specular", False)
     scene.display.render_aa = "16"
 
 if args.frame:

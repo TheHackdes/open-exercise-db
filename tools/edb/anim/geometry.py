@@ -139,6 +139,16 @@ def to_world(p, loc, rot) -> Vec:
     return add(loc, mat3_vec(euler_xyz_deg(rot), p))
 
 
+def mirror_matrix(m):
+    """Mirror image (x -> -x) of an affine 4x4 transform, keeping a positive determinant: S @ M @ S."""
+    out = [row[:] for row in m]
+    for j in range(4):
+        out[0][j] = -out[0][j]
+    for i in range(4):
+        out[i][0] = -out[i][0]
+    return out
+
+
 def look_at(eye, target, up=(0.0, 0.0, 1.0)):
     """Camera matrix: local -Z looks at target, local +Y is as close as possible to `up`."""
     z = normalize(sub(eye, target))

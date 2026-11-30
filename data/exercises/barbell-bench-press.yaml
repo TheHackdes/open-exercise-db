@@ -39,9 +39,9 @@ media:
     generated_by:
       tool: blender
       version: 5.3.0
-      model: oedb-mannequin-1
+      model: oedb-mannequin-2
       rig: animation/rig.yaml
-      params: {spec: animation/motions/barbell-bench-press.yaml, spec_hash: 17495c955f497e13, engine: workbench, fps: 24,
+      params: {spec: animation/motions/barbell-bench-press.yaml, spec_hash: 3f77c7b32b407dcb, engine: workbench, fps: 24,
         size: 720, duration_s: 3.0}
   - id: top
     kind: animation
@@ -55,9 +55,9 @@ media:
     generated_by:
       tool: blender
       version: 5.3.0
-      model: oedb-mannequin-1
+      model: oedb-mannequin-2
       rig: animation/rig.yaml
-      params: {spec: animation/motions/barbell-bench-press.yaml, spec_hash: 17495c955f497e13, engine: workbench, fps: 24,
+      params: {spec: animation/motions/barbell-bench-press.yaml, spec_hash: 3f77c7b32b407dcb, engine: workbench, fps: 24,
         size: 720, duration_s: 3.0}
 references: []
 deprecated: null

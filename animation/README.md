@@ -6,11 +6,14 @@ stabilizers in yellow — straight from `muscles:` in `data/exercises/<id>.yaml`
 
 | File | Content |
 |---|---|
-| `rig.yaml` | skeleton (bones, segment radii) and inverse-kinematics settings |
+| `rig.yaml` | skeleton, body shape (tapered limbs, trunk ellipsoids, sculpting `volumes`) and inverse kinematics |
 | `muscles.yaml` | muscle bellies, keyed by taxonomy id, stretched between an origin and an insertion |
 | `props.yaml` | equipment built from cylinders, boxes and spheres |
-| `style.yaml` | colours, size, frame rate, camera directions |
+| `style.yaml` | colours, size, frame rate, camera directions, muscle fullness (`belly_scale`), Workbench look |
 | `motions/<exercise-id>.yaml` | the movement: a few key poses (pelvis, spine, hands, feet, elbow/knee directions) |
+
+On central bones (pelvis, spine, chest, neck, head) a muscle anchor's `around` must stay within 0-180 (its own
+left side); 181-359 is the other side of the body.
 
 Conventions: metres, Z up, the character faces −Y and its left side is +X. A list of coordinates in a motion is the
 **right** side; the left side is mirrored. Hands and feet are inverse-kinematics targets (wrists and ankles);

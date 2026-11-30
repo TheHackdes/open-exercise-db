@@ -42,3 +42,13 @@ def test_unreachable_hand_is_reported():
 def test_plan_is_deterministic():
     spec = load_spec(ROOT, "barbell-bench-press")
     assert build_plan(ROOT, spec)["spec_hash"] == build_plan(ROOT, spec)["spec_hash"]
+
+
+def test_body_is_built_from_shapes_and_mirrored_volumes():
+    plan = build_plan(ROOT, curl_spec())
+    shapes = {s["bone"]: s["shape"] for s in plan["segments"] if s.get("volume") is None}
+    assert shapes["thigh.L"].startswith("taper:") and shapes["chest"] == "sphere"
+    vols = {s["volume"]: s for s in plan["segments"] if s.get("volume")}
+    left, right = vols["thumb.L"], vols["thumb.R"]
+    assert right["bone"] == "hand.R"
+    assert abs(left["matrix"][0][3] + right["matrix"][0][3]) < 1e-9 and left["matrix"][0][3] > 0

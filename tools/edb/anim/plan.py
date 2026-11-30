@@ -15,10 +15,12 @@ from edb.anim.geometry import (
     cross,
     cylinder_matrix,
     dot,
+    euler_xyz_deg,
     frame,
     length,
     look_at,
     mat4,
+    mirror_matrix,
     mirror_x,
     mul,
     normalize,
@@ -32,9 +34,7 @@ from edb.anim.geometry import (
 from edb.anim.model import ROLES, Model, expand_highlights, load_model, mirror_name
 from edb.build import load_valid
 
-MODEL_NAME = "oedb-mannequin-1"
-# bones drawn as ellipsoids; value = half-length factor (>1 makes neighbouring pieces overlap)
-ROUNDED = {"pelvis": 1.15, "spine": 1.6, "chest": 1.25, "neck": 1.3, "head": 1.0, "hand": 1.1, "foot": 1.1}
+MODEL_NAME = "oedb-mannequin-2"
 
 
 class ReachError(ValueError):
@@ -155,6 +155,55 @@ def _camera(direction, points, margin=1.12):
     return {"matrix": look_at(add(center, mul(d, 8.0)), center), "ortho_scale": round(max(scale, 1.0), 4)}
 
 
+def _volume_matrix(model: Model, v: dict, side: str):
+    """Ellipsoid attached to a bone: centre on/inside the segment surface, radii along (lateral, front, axis)."""
+    bone = _bone_name(model, v["bone"])
+    b = model.bones[bone]
+    center = surface_point(b["head"], b["tail"], v.get("t", 0.5), v.get("around", 0), b["rx"], b["ry"],
+                           v.get("depth", 0.0))
+    lat, f, a = frame(sub(b["tail"], b["head"]))
+    if lat[0] < 0:
+        lat = mul(lat, -1)
+    r = euler_xyz_deg(v.get("rot", (0, 0, 0)))   # rotation in the (lateral, front, axis) frame
+    basis = [lat, f, a]
+    cols = []
+    for j, radius in enumerate(v["radii"]):
+        local = (r[0][j], r[1][j], r[2][j])
+        cols.append(mul(add(add(mul(basis[0], local[0]), mul(basis[1], local[1])), mul(basis[2], local[2])), radius))
+    m = mat4(cols, center)
+    if side == "R":
+        return mirror_name(bone), mirror_matrix(m)
+    return bone, m
+
+
+def body_segments(model: Model) -> tuple[list[dict], list[dict]]:
+    """The mannequin body: tapered limbs, overlapping trunk ellipsoids, sculpting volumes (rig.yaml)."""
+    segments, joints = [], []
+    for n, b in model.bones.items():
+        if not b["segment"] or b["shape"] == "none":
+            continue
+        if b["shape"] == "ellipsoid":
+            half = length(sub(b["tail"], b["head"])) / 2 * b["length_factor"]
+            lat, f, a = frame(sub(b["tail"], b["head"]))
+            center = mul(add(b["head"], b["tail"]), 0.5)
+            segments.append({"bone": n, "shape": "sphere",
+                             "matrix": mat4((mul(lat, b["rx"]), mul(f, b["ry"]), mul(a, half)), center)})
+            continue
+        k = round(b["tail_scale"], 2)
+        segments.append({"bone": n, "shape": f"taper:{k}",
+                         "matrix": segment_matrix(b["head"], b["tail"], b["rx"], b["ry"])})
+        joints.append({"bone": n, "center": b["tail"], "radius": round(min(b["rx"], b["ry"]) * k, 4)})
+        if b["parent"] in (None, "pelvis") or model.bones[b["parent"]]["segment"] is False:
+            joints.append({"bone": n, "center": b["head"], "radius": round(max(b["rx"], b["ry"]), 4)})
+    for v in model.rig.get("volumes", []):
+        sides = ("L", "R") if v["bone"] + ".L" in model.bones or v.get("mirror") else ("L",)
+        for side in sides:
+            bone, m = _volume_matrix(model, v, side)
+            name = f"{v['name']}.{side}" if len(sides) == 2 else v["name"]
+            segments.append({"bone": bone, "shape": "sphere", "matrix": m, "volume": name})
+    return segments, joints
+
+
 def build_plan(root: Path, spec: dict) -> dict:
     model = load_model(root)
     problems = reach_problems(spec, model)
@@ -166,6 +215,7 @@ def build_plan(root: Path, spec: dict) -> dict:
     roles = expand_highlights(exercise["muscles"], ds.muscles, set(model.muscles))
 
     bellies = []
+    bs = style.get("belly_scale", {})
     for mid, parts in sorted(model.muscles.items()):
         color = roles.get(mid, "muscle_idle")
         for i, part in enumerate(parts):
@@ -175,27 +225,12 @@ def build_plan(root: Path, spec: dict) -> dict:
                 bellies.append({
                     "name": f"{mid}{'' if i == 0 else f'_{i}'}.{side}", "muscle": mid, "color": color,
                     "from_bone": fb, "to_bone": tb, "to_point": tp, "rest_length": round(length(sub(tp, fp)), 5),
-                    "matrix": belly_matrix(fp, tp, normalize(add(fn, tn)), part["width"], part["thickness"]),
+                    "matrix": belly_matrix(fp, tp, normalize(add(fn, tn)), part["width"] * bs.get("width", 1),
+                                           part["thickness"] * bs.get("thickness", 1)),
                     "hidden": part.get("layer") == "deep" and color == "muscle_idle"})
 
     bones = [{"name": n, "head": b["head"], "tail": b["tail"], "parent": b["parent"]} for n, b in model.bones.items()]
-    segments, joints = [], []
-    for n, b in model.bones.items():
-        if not b["segment"]:
-            continue
-        if n.split(".")[0] in ROUNDED:   # trunk, head, hands, feet: overlapping ellipsoids (mannequin look)
-            r = ROUNDED[n.split(".")[0]]
-            half = length(sub(b["tail"], b["head"])) / 2 * r
-            lat, f, a = frame(sub(b["tail"], b["head"]))
-            center = mul(add(b["head"], b["tail"]), 0.5)
-            segments.append({"bone": n, "shape": "sphere",
-                             "matrix": mat4((mul(lat, b["rx"]), mul(f, b["ry"]), mul(a, half)), center)})
-        else:                            # limbs: cylinders with a sphere at each joint
-            segments.append({"bone": n, "shape": "cylinder",
-                             "matrix": segment_matrix(b["head"], b["tail"], b["rx"], b["ry"])})
-            joints.append({"bone": n, "center": b["tail"], "radius": round(min(b["rx"], b["ry"]), 4)})
-            if b["parent"] in (None, "pelvis") or model.bones[b["parent"]]["segment"] is False:
-                joints.append({"bone": n, "center": b["head"], "radius": round(max(b["rx"], b["ry"]), 4)})
+    segments, joints = body_segments(model)
 
     fps = style["fps"]
     frames = round(spec["duration_s"] * fps)
@@ -235,7 +270,8 @@ def build_plan(root: Path, spec: dict) -> dict:
 
     plan = {
         "exercise": spec["exercise"], "model": MODEL_NAME, "fps": fps, "frames": frames, "size": style["size"],
-        "engine": style["engine"], "colors": {k: hex_to_linear(v) for k, v in style["colors"].items()},
+        "engine": style["engine"], "shading": style.get("shading", {}),
+        "colors": {k: hex_to_linear(v) for k, v in style["colors"].items()},
         "bones": bones, "segments": segments, "joints": joints, "bellies": bellies,
         "ik": {"chains": chains, "flat": [f"{b}.{s}" for b in model.rig.get("flat_feet", []) for s in ("L", "R")]},
         "hands_attach": spec["hands"]["attach"] if isinstance(spec.get("hands"), dict) else None,
