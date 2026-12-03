@@ -9,7 +9,7 @@
   JSON + SQLite files you ship inside your app — no server, no account, no API key.
 </p>
 
-<p align="center">
+<div align="center">
 
 [![Validate](https://img.shields.io/github/actions/workflow/status/TheHackdes/open-exercise-db/validate.yml?branch=main&label=validate)](https://github.com/TheHackdes/open-exercise-db/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/TheHackdes/open-exercise-db?color=c5f23a&labelColor=1b1d17)](https://github.com/TheHackdes/open-exercise-db/releases/latest)
@@ -17,7 +17,7 @@
 [![Data licence](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 [![Code licence](https://img.shields.io/badge/code-MIT-lightgrey)](LICENSE)
 
-</p>
+</div>
 
 <p align="center">
   <a href="https://thehackdes.github.io/open-exercise-db/"><b>Browse the exercises →</b></a> ·
