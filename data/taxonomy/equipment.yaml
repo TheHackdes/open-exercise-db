@@ -73,6 +73,10 @@
 - id: calf_raise_machine
   category: machine
   parent: machine
+- id: ab_crunch_machine
+  category: machine
+  parent: machine
+  note: Seated machine with chest or shoulder pads that resists trunk flexion.
 - id: hip_abduction_machine
   category: machine
   parent: machine

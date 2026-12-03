@@ -55,6 +55,8 @@ shoulder_press_machine:
   name: Shoulder press machine
 calf_raise_machine:
   name: Calf raise machine
+ab_crunch_machine:
+  name: Ab crunch machine
 hip_abduction_machine:
   name: Hip abduction/adduction machine
 assisted_pull_up_machine:

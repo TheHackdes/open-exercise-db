@@ -5,6 +5,16 @@ All notable changes to the dataset and its format. Versions follow the rules of
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-03
+
+### Added
+- Exercises `machine-crunch`, `seated-barbell-overhead-press` and `barbell-standing-calf-raise` (proposed, texts draft).
+- Equipment `ab_crunch_machine` (machine › ab crunch machine), with English and French labels.
+
+### Changed
+- README (en/fr) redesigned: logo, live badges (CI, release, exercise count, licences), contents table, when to use
+  something else, pinned-download example.
+
 ## [0.2.1] — 2026-11-30
 
 ### Changed

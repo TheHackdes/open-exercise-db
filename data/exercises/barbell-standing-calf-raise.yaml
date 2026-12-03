@@ -1,0 +1,33 @@
+id: barbell-standing-calf-raise
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: ankle_plantar_flexion
+  force: push
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: closed
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: standing
+  joints: [ankle]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: power_rack, role: secondary}     # to take and rack the bar on the upper back
+  - {id: weight_plate, role: optional}    # under the forefoot for a deeper stretch
+environment: []
+muscles:
+  # straight knee: gastrocnemius does most of the work, soleus helps
+  primary: [gastrocnemius]
+  secondary: [soleus]
+  # free bar on the back: the trunk and the ankle evertors/invertors keep the balance
+  stabilizers: [abdominals, erector_spinae, fibularis_longus, tibialis_anterior]
+variant_of: standing-calf-raise
+media: []
+references: []
+deprecated: null
+created: 2026-12-03
+modified: 2026-12-03

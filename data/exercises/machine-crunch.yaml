@@ -1,0 +1,30 @@
+id: machine-crunch
+status: proposed
+categories: [core, strength]
+difficulty: beginner
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: spinal_flexion
+  force: pull
+  mechanics: isolation
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [thoracic_spine, lumbar_spine]
+equipment:
+  - {id: ab_crunch_machine, role: primary}
+environment: []
+muscles:
+  primary: [rectus_abdominis]
+  secondary: [external_oblique, internal_oblique]
+  # the hands only hold the handles; the hip flexors take over if the pelvis is allowed to move
+  stabilizers: [iliopsoas]
+variant_of: crunch
+media: []
+references: []
+deprecated: null
+created: 2026-12-03
+modified: 2026-12-03

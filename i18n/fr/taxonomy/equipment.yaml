@@ -55,6 +55,8 @@ shoulder_press_machine:
   name: Presse à épaules
 calf_raise_machine:
   name: Machine à mollets
+ab_crunch_machine:
+  name: Machine à abdominaux
 hip_abduction_machine:
   name: Machine à abducteurs/adducteurs
 assisted_pull_up_machine:

@@ -1,0 +1,32 @@
+id: seated-barbell-overhead-press
+status: proposed
+categories: [strength]
+difficulty: intermediate
+tracking: [reps, weight]
+biomechanics:
+  movement_pattern: vertical_push
+  force: push
+  mechanics: compound
+  laterality: bilateral
+  kinetic_chain: open
+  resistance: external_load
+  contraction: [concentric, eccentric]
+  planes: [sagittal]
+  body_position: seated
+  joints: [shoulder, scapulothoracic, elbow]
+equipment:
+  - {id: barbell, role: primary}
+  - {id: bench_adjustable, role: primary}   # back rest upright or nearly upright
+  - {id: power_rack, role: optional}        # to take the bar from shoulder height
+environment: []
+muscles:
+  primary: [deltoid_anterior]
+  secondary: [deltoid_lateral, triceps_brachii, pectoralis_major_clavicular, trapezius_upper, serratus_anterior]
+  # the back rest supports the trunk: less demand on the legs and lower back than standing
+  stabilizers: [rotator_cuff, abdominals]
+variant_of: barbell-overhead-press
+media: []
+references: []
+deprecated: null
+created: 2026-12-03
+modified: 2026-12-03
